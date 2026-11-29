@@ -1,8 +1,4 @@
-import {
-  locationCatalog,
-  serviceCatalog,
-  serviceLocationCombinations,
-} from "@/lib/content";
+import { locationCatalog, serviceCatalog } from "@/lib/content";
 
 export const CLINIC_URL = "https://www.uzmdrmuratcokay.com.tr";
 export const BLOG_URL = "https://www.yalovamedikalestetik.com.tr";
@@ -252,26 +248,10 @@ const locationRecords: InternalLink[] = locationCatalog.map((location) => ({
   keywords: [location.name],
 }));
 
-const hybridRecords: InternalLink[] = serviceLocationCombinations.map((item) => {
-  const service = serviceCatalog.find((entry) => entry.slug === item.serviceSlug);
-  const location = locationCatalog.find((entry) => entry.slug === item.locationSlug);
-  return {
-    id: `hybrid-${item.servicePathSlug}-${item.locationSlug}`,
-    title: `${location?.name ?? item.locationSlug} ${service?.baslik ?? item.serviceSlug}`,
-    url: `${CLINIC_URL}/hizmetler/${item.servicePathSlug}/${item.locationSlug}`,
-    path: `/hizmetler/${item.servicePathSlug}/${item.locationSlug}`,
-    site: "clinic" as const,
-    kind: "hybrid" as const,
-    category: service ? serviceCategory(service.slug) : "site",
-    keywords: [service?.baslik ?? "", location?.name ?? ""],
-  };
-});
-
 export const linkCatalog: InternalLink[] = [
   ...pageRecords,
   ...serviceRecords,
   ...locationRecords,
-  ...hybridRecords,
   ...blogRecords,
 ];
 
@@ -456,9 +436,6 @@ export function clinicKnownPaths() {
     "/arama",
     ...serviceCatalog.map((service) => `/hizmetler/${service.slug}`),
     ...locationCatalog.map((location) => `/bolgeler/${location.slug}`),
-    ...serviceLocationCombinations.map(
-      (item) => `/hizmetler/${item.servicePathSlug}/${item.locationSlug}`,
-    ),
   ];
 }
 
@@ -467,7 +444,7 @@ export function validateInternalLinks() {
   const clinicPaths = new Set(clinicKnownPaths());
   const ids = new Set<string>();
 
-  for (const item of [...serviceRecords, ...locationRecords, ...hybridRecords, ...pageRecords]) {
+  for (const item of [...serviceRecords, ...locationRecords, ...pageRecords]) {
     if (item.site !== "clinic") continue;
     if (ids.has(item.id)) errors.push(`Yinelenen id: ${item.id}`);
     ids.add(item.id);

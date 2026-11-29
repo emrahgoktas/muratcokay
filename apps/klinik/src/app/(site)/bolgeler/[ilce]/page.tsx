@@ -229,7 +229,7 @@ export default async function LocationPage({ params }: LocationPageProps) {
               {locationServicePages.map((item) => (
                 <Link
                   key={item.servicePathSlug}
-                  href={`/hizmetler/${item.servicePathSlug}/${item.locationSlug}`}
+                  href={`/hizmetler/${item.serviceSlug}`}
                   className="rounded-2xl border bg-background p-5 font-semibold text-primary transition-all hover:-translate-y-1 hover:shadow-md"
                 >
                   {location.name} {item.service.baslik} hakkında bilgi alın

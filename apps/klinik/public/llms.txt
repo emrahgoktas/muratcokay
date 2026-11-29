@@ -56,7 +56,7 @@ Klinik Yalova Merkez'dedir. Aşağıdaki sayfalar ilçe/bölge ulaşımı ve ran
 - [Orhangazi](https://www.uzmdrmuratcokay.com.tr/bolgeler/orhangazi): Bursa sınırından Yalova Merkez'e bölgesel ulaşım.
 - [Gemlik](https://www.uzmdrmuratcokay.com.tr/bolgeler/gemlik): Orhangazi bağlantısı üzerinden şehirler arası planlama.
 
-Hizmet + bölge birleşik sayfalar `/hizmetler/{hizmet-slug}/{ilce-slug}` kalıbındadır. Örnek: [Çınarcık botulinum toksini uygulaması](https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks/cinarcik).
+İlçe ulaşımı [bölge sayfalarında](https://www.uzmdrmuratcokay.com.tr/bolgeler) anlatılır. Eski `/hizmetler/{hizmet}/{ilçe}` kopyaları ilgili hizmet sayfasına yönlenir.
 
 ## Sık sorulan sorular
 

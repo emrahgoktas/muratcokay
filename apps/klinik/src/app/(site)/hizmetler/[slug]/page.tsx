@@ -30,7 +30,8 @@ import { LinkifiedText } from "@/components/seo/LinkifiedText";
 import { ServiceClinicMedia } from "@/components/sections/ServiceClinicMedia";
 import { RelatedContent } from "@/components/seo/RelatedContent";
 import { ScientificSources } from "@/components/seo/ScientificSources";
-import { doctor, neutralBrandAnchor, sites } from "@muratcokay/content";
+import { doctor, sites } from "@muratcokay/content";
+import { targetH1 } from "@muratcokay/seo/target-h1";
 import { CrossSiteLink } from "@muratcokay/ui";
 
 import { serviceBlogGuides, serviceBlogTargets } from "@/lib/seo/internal-links";
@@ -40,6 +41,18 @@ import { servicePageGraph } from "@/lib/seo/schema";
 type ServiceDetailPageProps = {
   params: Promise<{ slug: string }>;
 };
+
+const exactInfoCardAnchors: Record<string, string> = {
+  "https://www.yalovamedikalestetik.com.tr/yazilar/varis-hemoroid-suluk-tedavisinin-yeri":
+    "Varis ve hemoroid sülük tedavisinin yeri",
+  "https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-varis-destegi-alan-yerler":
+    "Varis desteği detay",
+};
+
+function infoCardAnchor(href: string, fallback: string) {
+  const key = href.replace(/\/+$/, "");
+  return exactInfoCardAnchors[key] ?? targetH1(href) ?? fallback;
+}
 
 async function getServiceBySlug(slug: string) {
   // Sanity bağlantısı kurulduğunda bu placeholder sorgu CMS sorgusuyla değiştirilecek.
@@ -92,6 +105,10 @@ export default async function ServiceDetailPage({
   const situations = serviceSituations[service.slug];
   const blogLocal = serviceBlogTargets[service.slug];
   const blogGuide = serviceBlogGuides[service.slug];
+  const guideAnchor = infoCardAnchor(blogGuide.url, blogGuide.title);
+  const localAnchor = blogLocal
+    ? infoCardAnchor(blogLocal.url, blogLocal.title)
+    : null;
   const relatedServices = serviceCatalog
     .filter(
       (relatedService) =>
@@ -261,7 +278,7 @@ export default async function ServiceDetailPage({
               {serviceAreas.map((item) => (
                 <Link
                   key={item.locationSlug}
-                  href={`/hizmetler/${item.servicePathSlug}/${item.locationSlug}`}
+                  href={`/bolgeler/${item.locationSlug}`}
                   className="rounded-2xl border bg-surface p-5 font-semibold text-primary transition-all hover:-translate-y-1 hover:shadow-md"
                 >
                   {item.location.name} {service.baslik} hakkında yerel bilgi
@@ -310,7 +327,10 @@ export default async function ServiceDetailPage({
                 href={`/hizmetler/${relatedService.slug}`}
                 className="group flex min-h-36 flex-col rounded-2xl border bg-background p-5 transition-all hover:-translate-y-1 hover:shadow-md"
               >
-                <span className="font-semibold">{relatedService.baslik}</span>
+                <span className="font-semibold">
+                  {targetH1(`/hizmetler/${relatedService.slug}`) ??
+                    relatedService.baslik}
+                </span>
                 <span className="mt-auto flex items-center justify-end gap-2 text-sm font-medium text-primary">
                   {siteContent.actions.detailedInformation}
                   <ArrowRight
@@ -328,9 +348,7 @@ export default async function ServiceDetailPage({
               <span className="text-xs font-semibold tracking-wide text-secondary uppercase">
                 {serviceDetailTemplate.blogGuideLabel}
               </span>
-              <span className="mt-2 font-semibold">
-                {neutralBrandAnchor(blogGuide.title, blogGuide.url)}
-              </span>
+              <span className="mt-2 font-semibold">{guideAnchor}</span>
               <span className="mt-auto flex items-center justify-end gap-2 text-sm font-medium text-primary">
                 {siteContent.actions.detailedInformation}
                 <ArrowRight
@@ -348,9 +366,7 @@ export default async function ServiceDetailPage({
                 <span className="text-xs font-semibold tracking-wide text-secondary uppercase">
                   {serviceDetailTemplate.blogLabel}
                 </span>
-                <span className="mt-2 font-semibold">
-                  {neutralBrandAnchor(blogLocal.title, blogLocal.url)}
-                </span>
+                <span className="mt-2 font-semibold">{localAnchor}</span>
                 <span className="mt-auto flex items-center justify-end gap-2 text-sm font-medium text-primary">
                   {siteContent.actions.detailedInformation}
                   <ArrowRight
@@ -410,7 +426,10 @@ export default async function ServiceDetailPage({
           />
           <p className="text-sm leading-6">{serviceDetailTemplate.warning}</p>
         </div>
-        <CrossSiteCta href={blogGuide.url} label={blogGuide.title} />
+        <CrossSiteCta
+          href={blogGuide.url}
+          label={infoCardAnchor(blogGuide.url, blogGuide.title)}
+        />
       </section>
       <RelatedContent
         currentPath={`/hizmetler/${service.slug}`}

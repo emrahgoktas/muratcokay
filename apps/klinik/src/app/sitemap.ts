@@ -3,7 +3,6 @@ import type { MetadataRoute } from "next";
 import {
   locationCatalog,
   serviceCatalog,
-  serviceLocationCombinations,
   siteContent,
 } from "@/lib/content";
 import {
@@ -59,14 +58,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.75,
       images: [absoluteMediaUrl(siteUrl, mediaCatalog.termal)],
-    })),
-    ...serviceLocationCombinations.map((combination) => ({
-      url: `${siteUrl}/hizmetler/${combination.servicePathSlug}/${combination.locationSlug}`,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-      images: [
-        absoluteMediaUrl(siteUrl, mediaForService(combination.servicePathSlug)),
-      ],
     })),
   ];
 }

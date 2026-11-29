@@ -5,6 +5,7 @@ import {
   neutralBrandAnchor,
   sites,
 } from "@muratcokay/content";
+import { targetH1 } from "@muratcokay/seo/target-h1";
 import { ButtonLink, CrossSiteLink } from "@muratcokay/ui";
 
 import { ClinicMap } from "@/components/clinic-map";
@@ -281,11 +282,19 @@ export default function HomePage() {
                     </p>
                     {links ? (
                       <div className="mt-5 grid gap-2 text-sm font-semibold text-[#f3e6d0]">
-                        <CrossSiteLink href={links.clinic.url} currentSite={sites.nis}>
-                          {`${links.clinic.anchor} →`}
+                        <CrossSiteLink
+                          href={links.clinic.url}
+                          currentSite={sites.nis}
+                          literal
+                        >
+                          {targetH1(links.clinic.url) ?? links.clinic.anchor}
                         </CrossSiteLink>
-                        <CrossSiteLink href={links.blog.url} currentSite={sites.nis}>
-                          {`${links.blog.anchor} →`}
+                        <CrossSiteLink
+                          href={links.blog.url}
+                          currentSite={sites.nis}
+                          literal
+                        >
+                          {targetH1(links.blog.url) ?? links.blog.anchor}
                         </CrossSiteLink>
                       </div>
                     ) : null}

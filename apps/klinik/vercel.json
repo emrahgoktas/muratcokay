@@ -22,11 +22,195 @@
       "statusCode": 301
     },
     {
+      "source": "/hizmetler/fibromiyalji-tedavisi/yalova-merkez",
+      "destination": "/hizmetler/fibromiyalji",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/fibromiyalji-tedavisi/yalova-merkez/",
+      "destination": "/hizmetler/fibromiyalji",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/fibromiyalji-tedavisi/cinarcik",
+      "destination": "/hizmetler/fibromiyalji",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/fibromiyalji-tedavisi/cinarcik/",
+      "destination": "/hizmetler/fibromiyalji",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/fibromiyalji-tedavisi/termal",
+      "destination": "/hizmetler/fibromiyalji",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/fibromiyalji-tedavisi/termal/",
+      "destination": "/hizmetler/fibromiyalji",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/hacamat/yalova-merkez",
+      "destination": "/hizmetler/hacamat",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/hacamat/yalova-merkez/",
+      "destination": "/hizmetler/hacamat",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/hacamat/cinarcik",
+      "destination": "/hizmetler/hacamat",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/hacamat/cinarcik/",
+      "destination": "/hizmetler/hacamat",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/hacamat/ciftlikkoy",
+      "destination": "/hizmetler/hacamat",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/hacamat/ciftlikkoy/",
+      "destination": "/hizmetler/hacamat",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/botoks-uygulamasi/yalova-merkez",
+      "destination": "/hizmetler/botoks",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/botoks-uygulamasi/yalova-merkez/",
+      "destination": "/hizmetler/botoks",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/botoks-uygulamasi/termal",
+      "destination": "/hizmetler/botoks",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/botoks-uygulamasi/termal/",
+      "destination": "/hizmetler/botoks",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/sac-dokulmesi-tedavisi/yalova-merkez",
+      "destination": "/hizmetler/sac-dokulmesi-tedavisi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/sac-dokulmesi-tedavisi/yalova-merkez/",
+      "destination": "/hizmetler/sac-dokulmesi-tedavisi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/kilo-verme-destegi/yalova-merkez",
+      "destination": "/hizmetler/kilo-verme-destegi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/kilo-verme-destegi/yalova-merkez/",
+      "destination": "/hizmetler/kilo-verme-destegi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/kilo-verme-destegi/cinarcik",
+      "destination": "/hizmetler/kilo-verme-destegi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/kilo-verme-destegi/cinarcik/",
+      "destination": "/hizmetler/kilo-verme-destegi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/akupunktur/yalova-merkez",
+      "destination": "/hizmetler/akupunktur",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/akupunktur/yalova-merkez/",
+      "destination": "/hizmetler/akupunktur",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/suluk-tedavisi/yalova-merkez",
+      "destination": "/hizmetler/suluk-tedavisi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/suluk-tedavisi/yalova-merkez/",
+      "destination": "/hizmetler/suluk-tedavisi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/ozon-tedavisi/yalova-merkez",
+      "destination": "/hizmetler/ozon-tedavisi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/ozon-tedavisi/yalova-merkez/",
+      "destination": "/hizmetler/ozon-tedavisi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/sivi-yuz-germe/yalova-merkez",
+      "destination": "/hizmetler/sivi-yuz-germe",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/sivi-yuz-germe/yalova-merkez/",
+      "destination": "/hizmetler/sivi-yuz-germe",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/sivi-yuz-germe/termal",
+      "destination": "/hizmetler/sivi-yuz-germe",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/sivi-yuz-germe/termal/",
+      "destination": "/hizmetler/sivi-yuz-germe",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/bel-fitiklari/yalova-merkez",
+      "destination": "/hizmetler/bel-fitiklari-omurga-sagligi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/bel-fitiklari/yalova-merkez/",
+      "destination": "/hizmetler/bel-fitiklari-omurga-sagligi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/bel-fitiklari/cinarcik",
+      "destination": "/hizmetler/bel-fitiklari-omurga-sagligi",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/bel-fitiklari/cinarcik/",
+      "destination": "/hizmetler/bel-fitiklari-omurga-sagligi",
+      "statusCode": 301
+    },
+    {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "uzmdrmuratcokay.com.tr" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "uzmdrmuratcokay.com.tr"
+        }
+      ],
       "destination": "https://www.uzmdrmuratcokay.com.tr/:path*",
       "statusCode": 308
     }
   ]
 }
-
