@@ -17,17 +17,22 @@ import {
   locationCatalog,
   serviceCatalog,
   serviceDetailTemplate,
+  serviceDocumentTitles,
   serviceLocationCombinations,
   serviceSituations,
   siteContent,
 } from "@/lib/content";
 import { mediaForService } from "@/lib/media/catalog";
 import { CrossSiteCta } from "@/components/seo/CrossSiteCta";
+import { HealthReviewNotice } from "@/components/seo/HealthReviewNotice";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { LinkifiedText } from "@/components/seo/LinkifiedText";
 import { ServiceClinicMedia } from "@/components/sections/ServiceClinicMedia";
 import { RelatedContent } from "@/components/seo/RelatedContent";
 import { ScientificSources } from "@/components/seo/ScientificSources";
+import { doctor, neutralBrandAnchor, sites } from "@muratcokay/content";
+import { CrossSiteLink } from "@muratcokay/ui";
+
 import { serviceBlogGuides, serviceBlogTargets } from "@/lib/seo/internal-links";
 import { withSocialMeta } from "@/lib/seo/metadata";
 import { servicePageGraph } from "@/lib/seo/schema";
@@ -55,13 +60,18 @@ export async function generateMetadata({
     return { title: siteContent.pages.services.title };
   }
 
+  const documentCopy = serviceDocumentTitles[service.slug];
+  const titleCore = documentCopy?.title ?? service.baslik;
+
   return withSocialMeta({
     title: {
-      absolute: `${service.baslik} | Yalova | ${siteContent.brand.name}`,
+      absolute: `${titleCore} | Yalova | ${doctor.name}`,
     },
-    description: `${service.baslik} hakkında bilgilendirme. Yalova Merkez'de uzman hekim eşliğinde değerlendirme.`,
+    description:
+      documentCopy?.description ??
+      `${service.baslik} hakkında bilgilendirme. Yalova Merkez'de uzman hekim eşliğinde değerlendirme.`,
     path: `/hizmetler/${service.slug}`,
-    imageTitle: `${service.baslik} | Yalova`,
+    imageTitle: `${titleCore} | Yalova`,
   });
 }
 
@@ -75,6 +85,8 @@ export default async function ServiceDetailPage({
     notFound();
   }
 
+  const documentCopy = serviceDocumentTitles[service.slug];
+  const heading = documentCopy?.title ?? service.baslik;
   const process = siteContent.pages.services.detail;
   const categoryLabel = siteContent.services.ui.badges[service.kategori];
   const situations = serviceSituations[service.slug];
@@ -105,7 +117,12 @@ export default async function ServiceDetailPage({
 
   return (
     <>
-      <JsonLd data={servicePageGraph(service)} />
+      <JsonLd
+        data={servicePageGraph({
+          ...service,
+          baslik: heading,
+        })}
+      />
       <nav
         aria-label="Breadcrumb"
         className="mx-auto max-w-5xl px-4 py-5 sm:px-6 lg:px-8"
@@ -131,7 +148,7 @@ export default async function ServiceDetailPage({
             <ChevronRight className="size-4" />
           </li>
           <li className="font-medium text-foreground" aria-current="page">
-            {service.baslik}
+            {heading}
           </li>
         </ol>
       </nav>
@@ -148,8 +165,9 @@ export default async function ServiceDetailPage({
             {categoryLabel}
           </span>
           <h1 className="mt-4 text-4xl font-bold tracking-tight text-primary sm:text-5xl">
-            {service.baslik}
+            {heading}
           </h1>
+          <HealthReviewNotice updatedOn={service.sonGuncelleme} />
           <p className="mt-6 max-w-3xl text-lg leading-8 text-mutedText">
             <LinkifiedText
               text={`${service.kisaAciklama} ${serviceDetailTemplate.introSuffix}`}
@@ -302,14 +320,17 @@ export default async function ServiceDetailPage({
                 </span>
               </Link>
             ))}
-            <Link
+            <CrossSiteLink
               href={blogGuide.url}
+              currentSite={sites.klinik}
               className="group flex min-h-36 flex-col rounded-2xl border border-secondary/30 bg-background p-5 transition-all hover:-translate-y-1 hover:shadow-md"
             >
               <span className="text-xs font-semibold tracking-wide text-secondary uppercase">
                 {serviceDetailTemplate.blogGuideLabel}
               </span>
-              <span className="mt-2 font-semibold">{blogGuide.title}</span>
+              <span className="mt-2 font-semibold">
+                {neutralBrandAnchor(blogGuide.title, blogGuide.url)}
+              </span>
               <span className="mt-auto flex items-center justify-end gap-2 text-sm font-medium text-primary">
                 {siteContent.actions.detailedInformation}
                 <ArrowRight
@@ -317,23 +338,28 @@ export default async function ServiceDetailPage({
                   className="size-4 transition-transform group-hover:translate-x-1"
                 />
               </span>
-            </Link>
-            <Link
-              href={blogLocal.url}
-              className="group flex min-h-36 flex-col rounded-2xl border border-secondary/30 bg-background p-5 transition-all hover:-translate-y-1 hover:shadow-md"
-            >
-              <span className="text-xs font-semibold tracking-wide text-secondary uppercase">
-                {serviceDetailTemplate.blogLabel}
-              </span>
-              <span className="mt-2 font-semibold">{blogLocal.title}</span>
-              <span className="mt-auto flex items-center justify-end gap-2 text-sm font-medium text-primary">
-                {siteContent.actions.detailedInformation}
-                <ArrowRight
-                  aria-hidden="true"
-                  className="size-4 transition-transform group-hover:translate-x-1"
-                />
-              </span>
-            </Link>
+            </CrossSiteLink>
+            {blogLocal && blogLocal.url !== blogGuide.url ? (
+              <CrossSiteLink
+                href={blogLocal.url}
+                currentSite={sites.klinik}
+                className="group flex min-h-36 flex-col rounded-2xl border border-secondary/30 bg-background p-5 transition-all hover:-translate-y-1 hover:shadow-md"
+              >
+                <span className="text-xs font-semibold tracking-wide text-secondary uppercase">
+                  {serviceDetailTemplate.blogLabel}
+                </span>
+                <span className="mt-2 font-semibold">
+                  {neutralBrandAnchor(blogLocal.title, blogLocal.url)}
+                </span>
+                <span className="mt-auto flex items-center justify-end gap-2 text-sm font-medium text-primary">
+                  {siteContent.actions.detailedInformation}
+                  <ArrowRight
+                    aria-hidden="true"
+                    className="size-4 transition-transform group-hover:translate-x-1"
+                  />
+                </span>
+              </CrossSiteLink>
+            ) : null}
           </div>
         </div>
       </section>

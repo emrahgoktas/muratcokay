@@ -1,3 +1,5 @@
+import { contentReviewDate } from "@muratcokay/content";
+
 import { commonSources, createCluster, createPillar } from "./compose";
 
 export const pillar = createPillar({
@@ -5,14 +7,13 @@ export const pillar = createPillar({
   title: "Medikal Estetik Rehberi",
   description:
     "Yalova'da botoks, dolgu, sıvı yüz germe, lazer, mezoterapi ve saç dökülmesi yaklaşımlarını bilimsel sınırlar ve etik bilgilendirme dilinde anlatan kapsamlı rehber.",
-  lastUpdated: "2026-10-06",
+  lastUpdated: contentReviewDate,
   clusterSlugs: [
     "sivi-yuz-germe-hacim-vermeden-sikilasma",
     "dogal-gorunumlu-dolgu-uygulamalari",
     "sac-dokulmesinde-mezoterapi-prp",
     "yuz-lekeleri-matlik-bilimsel-yaklasimlar",
     "botoks-kimler-icin-uygundur",
-    "yalovada-botoks-yapan-yerler",
     "yalovada-dolgu-yapan-yerler",
     "yalovada-sivi-yuz-germe-yapan-yerler",
     "yalovada-leke-tedavisi-yapan-yerler",
@@ -143,7 +144,7 @@ export const clusters = [
     category: "estetik",
     description:
       "Hacim artırmadan cilt kalitesi ve sıkılık görünümünü konuşan yaklaşımların kapsamı, adaylık ve sınırları.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["sıvı yüz germe", "cilt kalitesi"],
     introduction: [
       "Sıvı yüz germe ifadesi, cerrahi germenin yumuşak bir kopyası gibi anlaşılmamalıdır. Bu yazı, Yalova'da hacim vermeden sıkılaşma arayan kişilere yöntemin ne olduğunu ve ne olmadığını anlatır.",
@@ -240,7 +241,7 @@ export const clusters = [
     category: "estetik",
     description:
       "Yüz anatomisine saygılı, ölçülü dolgu planlaması, adaylık ölçütleri ve olası etkiler hakkında genel bilgi.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["dolgu", "yüz anatomisi"],
     introduction: [
       "Doğal görünümlü dolgu, daha fazla ürün kullanmak değil; yüzün kendi oranlarına saygı duymaktır. Bu yazı Yalova'daki okura planlama mantığını anlatır.",
@@ -337,7 +338,7 @@ export const clusters = [
     category: "estetik",
     description:
       "Saç dökülmesinin olası nedenleri ile mezoterapi ve PRP yaklaşımlarının değerlendirme sırası.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["saç dökülmesi", "mezoterapi", "PRP"],
     introduction: [
       "Saç dökülmesi tek nedenli değildir. Bu yazı, Yalova'da mezoterapi ve PRP duyan kişilere önce neden araştırmasının geldiğini anlatır.",
@@ -434,7 +435,7 @@ export const clusters = [
     category: "estetik",
     description:
       "Yüzde leke ve mat görünümün olası nedenleri, güneş koruması ve hekim değerlendirmesiyle konuşulan yaklaşımlar.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["yüz lekeleri", "matlık", "güneş"],
     introduction: [
       "Leke ve matlık, tek bir cilt tipinin sorunu değildir. Güneş, bariyer bozulması, hormonal dönem ve yaşlanma sık kesişir. Bu yazı Yalova'daki okura sıra öğretir: önce tür, sonra koruma, sonra işlem.",
@@ -526,12 +527,12 @@ export const clusters = [
   }),
   createCluster({
     slug: "botoks-kimler-icin-uygundur",
-    title: "Botoks: Kimler İçin Uygundur?",
+    title: "Botulinum Toksini Uygulaması: Kimler İçin Uygundur?",
     pillarSlug: "medikal-estetik",
     category: "estetik",
     description:
       "Botulinum toksini uygulamalarında adaylık, uygun olmayan durumlar, beklenti ve Yalova'da değerlendirme süreci.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["botoks", "mimik"],
     introduction: [
       "Botoks sözcüğü günlük dilde genelleşmiştir; tıbbi karşılığı ise belirli kas gruplarına yönelik geçici bir yaklaşımdır. Bu yazı, kimler için konuşulabileceğini ve kimler için ertelenmesi gerektiğini anlatır.",

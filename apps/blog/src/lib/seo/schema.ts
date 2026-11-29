@@ -74,10 +74,11 @@ export function generatePhysicianSchema(): JsonLdNode {
   return {
     "@type": "Physician",
     "@id": schemaIds.physician,
-    name: site.authorName,
+    name: doctor.fullName,
+    honorificPrefix: doctor.honorificPrefix,
     url: site.authorProfile.url,
     image: absoluteUrl(mediaCatalog.portrait.publicPath),
-    jobTitle: "Medikal Estetik ve GETAT Uzmanı",
+    jobTitle: doctor.jobTitle,
     description: doctor.biographyParagraphs.join(" "),
     worksFor: { "@id": schemaIds.organization },
     sameAs: [
@@ -92,10 +93,11 @@ export function generatePersonSchema(): JsonLdNode {
   return {
     "@type": "Person",
     "@id": schemaIds.person,
-    name: site.authorName,
+    name: doctor.fullName,
+    honorificPrefix: doctor.honorificPrefix,
     url: absoluteUrl("/yazar/"),
     image: absoluteUrl(mediaCatalog.portrait.publicPath),
-    jobTitle: "Uzm. Dr.",
+    jobTitle: doctor.jobTitle,
     description: doctor.biographyParagraphs.join(" "),
     worksFor: { "@id": schemaIds.organization },
     sameAs: [schemaIds.physician, site.authorProfile.url],

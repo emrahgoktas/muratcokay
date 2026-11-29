@@ -57,6 +57,16 @@
       "statusCode": 308
     },
     {
+      "source": "/yazilar/yalovada-botoks-yapan-yerler",
+      "destination": "/yazilar/botoks-kimler-icin-uygundur/",
+      "statusCode": 301
+    },
+    {
+      "source": "/yazilar/yalovada-botoks-yapan-yerler/",
+      "destination": "/yazilar/botoks-kimler-icin-uygundur/",
+      "statusCode": 301
+    },
+    {
       "source": "/yazilar/sivi-yuz-germe-nedir/",
       "destination": "/yazilar/sivi-yuz-germe-hacim-vermeden-sikilasma/",
       "permanent": true

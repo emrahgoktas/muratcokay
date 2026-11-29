@@ -18,7 +18,7 @@ const crumbs = [
 ---
 
 <BaseLayout
-  title="Yazar: Uzm. Dr. Yaşar Murat Çokay"
+  title={`Yazar: ${doctor.nameLong}`}
   description="Yalova Medikal Estetik ve Bütüncül Sağlık Rehberi yazar profili. İçerikler genel bilgilendirme amaçlıdır."
 >
   <script
@@ -31,7 +31,7 @@ const crumbs = [
       <div class="page-hero__copy">
         <Breadcrumb items={crumbs} />
         <p class="kicker">Yazar</p>
-        <h1>{site.authorName}</h1>
+        <h1>{doctor.nameLong}</h1>
         {
           doctor.biographyParagraphs.map((paragraph) => (
             <p>{paragraph}</p>

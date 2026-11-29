@@ -30,20 +30,20 @@ export const kaynaklar: Record<ServiceSlug, readonly BilimselKaynak[]> = {
         "A multicenter, double-blind, randomized, placebo-controlled study of botulinum toxin type A for glabellar lines",
       yil: "2002",
       yayin: "Journal of the American Academy of Dermatology / PubMed",
-      url: "https://pubmed.ncbi.nlm.nih.gov/12063483/",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12063480/",
     },
     {
       baslik:
         "Global Aesthetics Consensus: Botulinum Toxin Type A — evidence-based review",
       yil: "2016",
       yayin: "Plastic and Reconstructive Surgery / PubMed",
-      url: "https://pubmed.ncbi.nlm.nih.gov/26910686/",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26910696/",
     },
     {
-      baslik: "Botulinum toxin",
+      baslik: "Botulinum toxin overview",
       yil: "2024",
       yayin: "American Academy of Dermatology",
-      url: "https://www.aad.org/public/cosmetic/injectables/botulinum-toxin",
+      url: "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-overview",
     },
   ],
   dolgu: [
@@ -144,6 +144,20 @@ export const kaynaklar: Record<ServiceSlug, readonly BilimselKaynak[]> = {
       yil: "2012",
       yayin: "Türk Tabipleri Birliği",
       url: "https://www.ttb.org.tr/kollar/hukuk/mevzuat",
+    },
+  ],
+  "cilt-alti-subdermal-lazer": [
+    {
+      baslik: "PMID 38886198",
+      yil: "2024",
+      yayin: "Aesthetic Plastic Surgery / PubMed",
+      url: "https://pubmed.ncbi.nlm.nih.gov/38886198/",
+    },
+    {
+      baslik: "Laser treatment overview",
+      yil: "2024",
+      yayin: "American Academy of Dermatology",
+      url: "https://www.aad.org/public/cosmetic/younger-looking/lasers-lights-overview",
     },
   ],
   lazer: [
@@ -466,6 +480,12 @@ export const serviceSituations: Record<ServiceSlug, readonly string[]> = {
     "Uygulama bölgesine özgü ihtiyaçların belirlenmesi",
     "Tamamlayıcı bakım seçeneklerinin değerlendirilmesi",
   ],
+  "cilt-alti-subdermal-lazer": [
+    "Cilt altı lazer uygulamasına uygunluğun değerlendirilmesi",
+    "Cilt yapısı ve uygulama bölgesinin incelenmesi",
+    "Güneş maruziyeti ve cilt tipinin ele alınması",
+    "İşlem sonrası izlemin hekim tarafından planlanması",
+  ],
   lazer: [
     "Cilt tipi ve uygulama alanının değerlendirilmesi",
     "Leke ve ton farklılıklarının incelenmesi",
@@ -579,6 +599,10 @@ export const serviceBlogLinks: Record<
   mezoterapi: {
     url: "https://www.yalovamedikalestetik.com.tr/yazilar/sac-dokulmesinde-mezoterapi-ve-prp/",
     anchor: "Yalova mezoterapi ve PRP yaklaşımları",
+  },
+  "cilt-alti-subdermal-lazer": {
+    url: "https://www.yalovamedikalestetik.com.tr/rehberler/medikal-estetik/",
+    anchor: "Medikal Estetik Rehberi",
   },
   lazer: {
     url: "https://www.yalovamedikalestetik.com.tr/yazilar/yuzde-leke-ve-matlik-icin-bilimsel-yaklasimlar/",
@@ -1072,10 +1096,40 @@ export const serviceLocationPageContent = {
     "Bu içerik genel bilgilendirme amaçlıdır; kişiye özel tıbbi tavsiye veya sonuç vaadi değildir.",
 } as const;
 
+export const serviceDocumentTitles: Partial<
+  Record<ServiceSlug, { title: string; description: string }>
+> = {
+  botoks: {
+    title: "Botulinum Toksini Uygulaması",
+    description:
+      "Botulinum toksini uygulamasının kapsamı, değerlendirme ve sınırları hakkında genel bilgi. Tanı veya sonuç vaadi değildir.",
+  },
+  "cilt-alti-subdermal-lazer": {
+    title: "Cilt Altı (Subdermal) Lazer",
+    description:
+      "Cilt altı (subdermal) lazer uygulamasının kapsamı ve değerlendirme çerçevesi hakkında genel bilgi. Tanı veya sonuç vaadi değildir.",
+  },
+  "ozon-tedavisi": {
+    title: "Ozon Tedavisi Nedir?",
+    description:
+      "Ozon tedavisinin ne olduğu, değerlendirme çerçevesi ve sınırları hakkında genel bilgi. Tanı veya sonuç vaadi değildir.",
+  },
+  akupunktur: {
+    title: "Akupunktur Nedir?",
+    description:
+      "Akupunkturun ne olduğu, hangi durumlarda konuşulabileceği ve sınırları hakkında genel bilgi. Tanı veya sonuç vaadi değildir.",
+  },
+  hacamat: {
+    title: "Hacamat Nedir?",
+    description:
+      "Hacamatın ne olduğu, yetki ve hijyen çerçevesi hakkında genel bilgi. Tanı veya sonuç vaadi değildir.",
+  },
+};
+
 export const siteContent = {
   brand: {
-    name: "Uzm. Dr. Yaşar Murat Çokay",
-    siteName: "Uzm. Dr. Yaşar Murat Çokay",
+    name: doctor.name,
+    siteName: doctor.name,
     domain: "uzmdrmuratcokay.com.tr",
     tagline: "Medikal Estetik & Bütüncül Sağlık",
     biography: doctor.biographyParagraphs.join(" "),
@@ -1123,8 +1177,7 @@ export const siteContent = {
     mainNavigation: "Ana menü",
     quickContact: "Hızlı iletişim",
     openMenu: "Menüyü aç",
-    doctorPhotoPlaceholder:
-      "Yalova medikal estetik ve GETAT uzmanı Uzm. Dr. Yaşar Murat Çokay",
+    doctorPhotoPlaceholder: doctor.nameLong,
   },
   actions: {
     appointment: "Randevu Al",
@@ -1273,11 +1326,11 @@ export const siteContent = {
       },
     },
     about: {
-      title: "Uzm. Dr. Yaşar Murat Çokay Hakkında",
+      title: doctor.nameLong,
       seo: {
-        title: "Hakkımda",
+        title: doctor.nameLong,
         description:
-          "Uzm. Dr. Yaşar Murat Çokay'ın iş yeri hekimliği, medikal estetik ve GETAT geçmişi.",
+          "Uzman Doktor Yaşar Murat Çokay'ın mesleki geçmişi ve Yalova Merkez muayenehanesi hakkında bilgi. Sertifika, uzmanlık dalı unvanı değildir.",
       },
       introduction: doctor.biographyParagraphs[0],
       detail: doctor.biographyParagraphs.slice(1).join(" "),

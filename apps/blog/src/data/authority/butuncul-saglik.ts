@@ -1,3 +1,5 @@
+import { contentReviewDate } from "@muratcokay/content";
+
 import { commonSources, createCluster, createPillar } from "./compose";
 
 export const pillar = createPillar({
@@ -5,7 +7,7 @@ export const pillar = createPillar({
   title: "Bütüncül Sağlık Rehberi",
   description:
     "Yalova'da fibromiyalji, kronik yorgunluk, kilo yönetimi, diyabet, hipertansiyon ve omurga sağlığı konularında bilimsel sınırlar içinde bütüncül destek yaklaşımı.",
-  lastUpdated: "2026-10-06",
+  lastUpdated: contentReviewDate,
   clusterSlugs: [
     "fibromiyalji-ile-yasam",
     "kronik-yorgunluk-nedenleri-yonetimi",
@@ -150,7 +152,7 @@ export const clusters = [
     category: "butuncul-saglik",
     description:
       "Fibromiyalji yönetiminde uyku, hareket, stres yükü ve tamamlayıcı yaklaşımların bilimsel sınırlar içindeki yeri.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["fibromiyalji", "yaygın ağrı", "uyku"],
     introduction: [
       "Fibromiyalji ile yaşam, yalnızca ağrı şiddetini saymak değil; uykunun kalitesini, gün içi enerjisini, dikkat süresini ve sosyal katılımı da izlemek anlamına gelir. Bu yazı Yalova'dan bilgi arayan kişiler için genel bir çerçeve sunar. Tanı koymaz, kişiyi belirli bir uygulamaya yönlendirmez ve kalıcı sonuç vaat etmez.",
@@ -252,7 +254,7 @@ export const clusters = [
     category: "butuncul-saglik",
     description:
       "Uzun süren yorgunlukta ayırıcı değerlendirme, yaşam biçimi yönetimi ve akupunkturun tamamlayıcı rolü.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["kronik yorgunluk", "akupunktur", "uyku"],
     introduction: [
       "Uzun süren ve dinlenmeyle geçmeyen yorgunluk, tek bir etiketle kapatılmamalıdır. Bu yazı, Yalova'da kronik yorgunluk yakınması olan kişilere genel bir değerlendirme sırası sunar. Amaç, eksik tıbbi nedenleri görünür kılmak ve tamamlayıcı yaklaşımları doğru yere yerleştirmektir.",
@@ -349,7 +351,7 @@ export const clusters = [
     category: "butuncul-saglik",
     description:
       "Bel ve bacak yakınmalarında GETAT seçeneklerinin destekleyici rolü, kırmızı bayraklar ve Yalova'dan ulaşım planı.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["bel fıtığı", "omurga", "akupunktur"],
     introduction: [
       "Bel fıtığı sözcüğü sık kullanılır; ancak görüntüleme ile yakınma her zaman birebir örtüşmez. Bu yazı, Yalova'dan bel ve bacak ağrısı için bilgi arayan kişilere tamamlayıcı tıp seçeneklerini doğru sıraya koymayı amaçlar.",
@@ -446,7 +448,7 @@ export const clusters = [
     category: "butuncul-saglik",
     description:
       "Kan şekeri ve tansiyon izleminde yaşam biçimi desteği, ilaç güvenliği ve tamamlayıcı yaklaşımların sınırı.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["diyabet", "hipertansiyon", "izlem"],
     introduction: [
       "Diyabet ve hipertansiyon, ölçülebilir hedefleri olan kronik durumlardır. Bütüncül destek bu hedefleri iptal etmez; uyku, hareket, tuz-şeker yükü ve stres yönetimini görünür kılar.",
@@ -543,7 +545,7 @@ export const clusters = [
     category: "butuncul-saglik",
     description:
       "Varis ve hemoroid yakınmalarında tıbbi sülük uygulamasının sınırları, güvenlik ölçütleri ve uzmanlık değerlendirmesi.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["varis", "hemoroid", "sülük"],
     introduction: [
       "Tıbbi sülük uygulaması tarihsel olarak dolaşım ve doku yakınmalarında konuşulmuş bir yöntemdir. Modern çerçevede ise hijyen, kayıt, endikasyon ve kontrendikasyon olmadan ele alınamaz.",
@@ -640,7 +642,7 @@ export const clusters = [
     category: "butuncul-saglik",
     description:
       "Sürdürülebilir kilo yönetiminde yaşam biçimi temeli ile ozon ve hacamat uygulamalarının sınırlı, destekleyici yeri.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["kilo yönetimi", "ozon", "hacamat"],
     introduction: [
       "Kilo yönetimi, tek bir işlem gününe sığdırılamaz. Beslenme düzeni, hareket, uyku, ilaçlar ve varsa hormonal etkenler birlikte okunur. Ozon veya hacamat bu temelin yerine geçemez.",

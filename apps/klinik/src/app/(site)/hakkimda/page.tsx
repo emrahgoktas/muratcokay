@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { doctor } from "@muratcokay/content";
+import { crossSiteRel, doctor, sites } from "@muratcokay/content";
 
 import { OptimizedImage } from "@/components/media/OptimizedImage";
 import { Breadcrumb } from "@/components/seo/Breadcrumb";
@@ -14,7 +14,7 @@ import { aboutPageGraph } from "@/lib/seo/schema";
 
 export function generateMetadata(): Metadata {
   return withSocialMeta({
-    title: siteContent.pages.about.seo.title,
+    title: { absolute: doctor.nameLong },
     description: siteContent.pages.about.seo.description,
     path: "/hakkimda",
   });
@@ -57,6 +57,7 @@ export default function AboutPage() {
             Bilgilendirme yazıları ve yazar profili:{" "}
             <a
               href={`${BLOG_URL}/yazar/`}
+              rel={crossSiteRel(`${BLOG_URL}/yazar/`, sites.klinik)}
               className="font-semibold text-primary hover:underline"
             >
               Yalova Medikal Estetik rehberindeki yazar sayfası

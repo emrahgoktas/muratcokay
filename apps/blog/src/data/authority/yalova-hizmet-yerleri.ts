@@ -1,4 +1,4 @@
-import { clinicAddress } from "@muratcokay/content";
+import { clinicAddress, contentReviewDate } from "@muratcokay/content";
 
 import { commonSources, createCluster } from "./compose";
 import type {
@@ -45,7 +45,7 @@ function localCluster(spec: LocalPlaceSpec): ClusterContent {
     pillarSlug: spec.pillarSlug,
     category: spec.category,
     description: spec.description,
-    lastUpdated: "2026-10-07",
+    lastUpdated: contentReviewDate,
     keywords: spec.keywords,
     introduction: [
       `«${spec.title}» araması, sıralı bir yer listesi veya üstünlük iddiası istemez; Yalova'da ${spec.service} konuşulacak ortamın nasıl süzüleceğini sorar. ${spec.intent}`,
@@ -116,68 +116,6 @@ function localCluster(spec: LocalPlaceSpec): ClusterContent {
 }
 
 const specs: readonly LocalPlaceSpec[] = [
-  {
-    slug: "yalovada-botoks-yapan-yerler",
-    title: "Yalova'da Botoks Yapan Yerler",
-    pillarSlug: "medikal-estetik",
-    category: "estetik",
-    clinicPath: "/hizmetler/botoks",
-    clinicAnchor: "Yalova botoks uygulaması hakkında bilgi",
-    keywords: [
-      "Yalova'da botoks yapan yerler",
-      "Yalova'da botoks",
-      "botoks Yalova",
-    ],
-    description:
-      "Yalova'da botoks yaptırmak isteyenler için yer seçimi, hekimlik ölçütleri, adaylık ve Merkez-ilçe ulaşım bağlamında genel bilgilendirme.",
-    service: "botoks",
-    educationalPath: "/yazilar/botoks-kimler-icin-uygundur/",
-    educationalLabel: "Botoks: Kimler İçin Uygundur?",
-    intent:
-      "Amaç yüzü donduran bir sıralama değil; ifadeyi koruyan planın hangi ortamda konuşulabileceğini göstermektir.",
-    what: [
-      "Botulinum toksini, seçilmiş kasın gücünü geçici azaltmak üzere konuşulur. Marka ve doz bu yazıda yoktur.",
-      "Hacim kaybı botoksla düzelmez. Yanlış araç doğal görünümü bozar.",
-      "Etki hemen tam belirgin olmayabilir. Kontrol ihtiyacını hekim belirler.",
-    ],
-    choose: [
-      "Yüz anatomisi, mimik ve damarsal acil hazırlık anlatılmayan ortamda işlem konuşulmamalıdır.",
-      "Sosyal olay öncesi acele randevu, düzeltme payını siler. Takvim tahammüle göre kurulur.",
-    ],
-    notFor: [
-      "Gebelik, emzirme, bölgede enfeksiyon ve bazı nöromüsküler hastalıklar planı durdurabilir.",
-      "«Hiç çizgi kalmasın» beklentisi adaylık açısından sorunludur. Yüzün hareketi kimliğin parçasıdır.",
-    ],
-    faqs: [
-      {
-        question: "Yalova'da botoks nerede yapılır?",
-        answer:
-          "Hekimlik ortamında, yüz yüze değerlendirme ve rıza sonrası konuşulur. Sıralı yer listesi yoktur.",
-      },
-      {
-        question: "En iyi botoks kimde yapılır?",
-        answer:
-          "Üstünlük iddiası kurulmaz. Ölçüt hekimlik, anatomi, dışlama ve izlemdir.",
-      },
-      {
-        question: "İlçeden aynı gün dönülür mü?",
-        answer:
-          "Kişiye göre değişir. Yol ve olası şişlik aynı güne yığılmayabilir.",
-      },
-    ],
-    sources: [commonSources.aadAging, commonSources.ttbEstetik, commonSources.ttbEtik],
-    seedTitles: ["İfade ve Anatomi", "Acele Takvimin Bedeli", "Yalova'da İzlem"],
-    beats: [
-      "Amaç seçilmiş kası geçici yatıştırmaktır; maske yüz hedef değildir.",
-      "Yanlış kas asimetri veya ağır kapak görünümü yaratabilir.",
-      "Tören öncesi acele, düzeltme süresini siler.",
-      "Bilinmeyen önceki ürüne ekleme yapılmayabilir.",
-      "Çınarcık veya feribot yorgunluğu planı sadeleştirebilir.",
-      "Marka adı reklam cümlesi değildir.",
-      "İkinci görüş hakkı saklıdır.",
-      "Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.",
-    ],
-  },
   {
     slug: "yalovada-dolgu-yapan-yerler",
     title: "Yalova'da Dolgu Yapan Yerler",

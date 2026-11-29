@@ -17,7 +17,8 @@ export function homeJsonLd() {
       {
         "@type": "Physician",
         "@id": ids.physician,
-        name: doctor.name,
+        name: doctor.fullName,
+        honorificPrefix: doctor.honorificPrefix,
         url: siteUrl,
         telephone: contact.phone.href.replace("tel:", ""),
         email: contact.email.display,

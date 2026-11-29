@@ -1,4 +1,4 @@
-import { doctor } from "@muratcokay/content";
+import { contentReviewDate, doctor } from "@muratcokay/content";
 
 import {
   locationCatalog,
@@ -86,18 +86,15 @@ export function generatePhysicianSchema(): JsonLdNode {
   return {
     "@type": "Physician",
     "@id": schemaIds.physician,
-    name: siteContent.brand.name,
+    name: doctor.fullName,
+    honorificPrefix: doctor.honorificPrefix,
     url: `${siteUrl}/hakkimda`,
     image: absoluteMediaUrl(siteUrl, mediaCatalog.portrait),
     telephone: phone,
     email: siteContent.contact.email.display,
-    jobTitle: "Medikal Estetik ve GETAT Uzmanı",
+    jobTitle: doctor.jobTitle,
     description: doctor.biographyParagraphs.join(" "),
     address: postalAddress,
-    medicalSpecialty: [
-      "Medikal Estetik",
-      "Geleneksel ve Tamamlayıcı Tıp",
-    ],
     knowsAbout: [
       ...Object.values(serviceCategories),
       ...serviceCatalog.map((service) => service.baslik),
@@ -116,10 +113,11 @@ export function generatePersonSchema(): JsonLdNode {
   return {
     "@type": "Person",
     "@id": schemaIds.person,
-    name: siteContent.brand.name,
+    name: doctor.fullName,
+    honorificPrefix: doctor.honorificPrefix,
     url: `${siteUrl}/hakkimda`,
     image: absoluteMediaUrl(siteUrl, mediaCatalog.portrait),
-    jobTitle: "Uzm. Dr.",
+    jobTitle: doctor.jobTitle,
     description: doctor.biographyParagraphs.join(" "),
     alumniOf: {
       "@type": "EducationalOrganization",
@@ -390,10 +388,38 @@ export function servicesIndexGraph(): JsonLdSchema {
   );
 }
 
+function healthWebPage(input: {
+  name: string;
+  description: string;
+  path: string;
+  dateModified?: string;
+}): JsonLdNode {
+  const modified = input.dateModified ?? contentReviewDate;
+  return {
+    "@type": "MedicalWebPage",
+    "@id": pageId(input.path, "webpage"),
+    name: input.name,
+    description: input.description,
+    url: new URL(input.path, siteUrl).toString(),
+    inLanguage: "tr-TR",
+    dateModified: modified,
+    lastReviewed: modified,
+    author: {
+      "@type": "Physician",
+      name: doctor.fullName,
+      honorificPrefix: doctor.honorificPrefix,
+      jobTitle: doctor.jobTitle,
+      url: `${siteUrl}/hakkimda`,
+    },
+    reviewedBy: { "@id": schemaIds.physician },
+  };
+}
+
 export function servicePageGraph(hizmet: {
   slug: string;
   baslik: string;
   kisaAciklama: string;
+  sonGuncelleme?: string;
 }): JsonLdSchema {
   const path = `/hizmetler/${hizmet.slug}`;
   const faqs = serviceDetailTemplate.faqs.map((faq) => ({
@@ -403,6 +429,12 @@ export function servicePageGraph(hizmet: {
   const media = mediaForService(hizmet.slug);
   return buildGraph(
     ...coreNodes(),
+    healthWebPage({
+      name: hizmet.baslik,
+      description: hizmet.kisaAciklama,
+      path,
+      dateModified: hizmet.sonGuncelleme,
+    }),
     generateMedicalProcedureSchema(hizmet),
     generateFAQSchema(faqs, path),
     generateBreadcrumbSchema([
@@ -428,6 +460,11 @@ export function serviceLocationPageGraph(input: {
   ];
   return buildGraph(
     ...coreNodes(),
+    healthWebPage({
+      name: `${input.location.name} ${input.service.baslik}`,
+      description: input.service.kisaAciklama,
+      path,
+    }),
     generateMedicalProcedureSchema({
       ...input.service,
       path,

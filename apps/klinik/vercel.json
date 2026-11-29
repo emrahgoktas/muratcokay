@@ -2,6 +2,26 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/endolift",
+      "destination": "/hizmetler/cilt-alti-subdermal-lazer",
+      "statusCode": 301
+    },
+    {
+      "source": "/endolift/",
+      "destination": "/hizmetler/cilt-alti-subdermal-lazer",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/endolift",
+      "destination": "/hizmetler/cilt-alti-subdermal-lazer",
+      "statusCode": 301
+    },
+    {
+      "source": "/hizmetler/endolift/",
+      "destination": "/hizmetler/cilt-alti-subdermal-lazer",
+      "statusCode": 301
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "uzmdrmuratcokay.com.tr" }],
       "destination": "https://www.uzmdrmuratcokay.com.tr/:path*",

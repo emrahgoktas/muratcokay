@@ -1,0 +1,21 @@
+---
+import { doctor, formatReviewDate } from "@muratcokay/content";
+
+import { site } from "../data/site";
+import CrossSiteLink from "./CrossSiteLink.astro";
+
+interface Props {
+  updatedOn: string;
+}
+
+const { updatedOn } = Astro.props;
+---
+
+<p class="article-note">
+  <strong>Son güncelleme:</strong>
+  <time datetime={updatedOn}>{formatReviewDate(updatedOn)}</time>
+  {" · "}
+  <strong>Editör:</strong> {doctor.nameLong}, {doctor.jobTitle}
+  {" · "}
+  <CrossSiteLink href={`${site.sites.klinik}/iletisim`} label="Editör iletişim" />
+</p>

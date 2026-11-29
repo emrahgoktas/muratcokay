@@ -1,5 +1,9 @@
 ---
+import { crossSiteRel } from "@muratcokay/content";
+
 import ArticleCard from "../../components/ArticleCard.astro";
+import CrossSiteLink from "../../components/CrossSiteLink.astro";
+import HealthReview from "../../components/HealthReview.astro";
 import AuthorBox from "../../components/AuthorBox.astro";
 import Breadcrumb from "../../components/Breadcrumb.astro";
 import OptimizedImage from "../../components/OptimizedImage.astro";
@@ -74,6 +78,7 @@ const clinicCta = pillarClinicCtas[pillar.slug];
         />
         <p class="kicker">Kapsamlı rehber</p>
         <h1>{pillar.title}</h1>
+        <HealthReview updatedOn={pillar.lastUpdated} />
         <p>{pillar.description}</p>
         <div class="guide-meta">
           <span>Yazar: {site.authorName}</span>
@@ -114,7 +119,7 @@ const clinicCta = pillarClinicCtas[pillar.slug];
             <p class={index === 0 ? "lede-graf" : undefined}>
               {linkRelatedTerms(paragraph).map((segment) =>
                 segment.href ? (
-                  <a href={segment.href}>{segment.text}</a>
+                  <a href={segment.href} rel={crossSiteRel(segment.href, site.url)}>{segment.text}</a>
                 ) : (
                   segment.text
                 ),
@@ -131,7 +136,7 @@ const clinicCta = pillarClinicCtas[pillar.slug];
                 <p>
                   {linkRelatedTerms(paragraph).map((segment) =>
                     segment.href ? (
-                      <a href={segment.href}>{segment.text}</a>
+                      <a href={segment.href} rel={crossSiteRel(segment.href, site.url)}>{segment.text}</a>
                     ) : (
                       segment.text
                     ),
@@ -144,7 +149,7 @@ const clinicCta = pillarClinicCtas[pillar.slug];
                     <li>
                       {linkRelatedTerms(bullet).map((segment) =>
                         segment.href ? (
-                          <a href={segment.href}>{segment.text}</a>
+                          <a href={segment.href} rel={crossSiteRel(segment.href, site.url)}>{segment.text}</a>
                         ) : (
                           segment.text
                         ),
@@ -192,7 +197,7 @@ const clinicCta = pillarClinicCtas[pillar.slug];
           clinicCta && (
             <aside class="cross-site-cta">
               <p>{site.clinicCta}</p>
-              <a href={clinicCta.url}>{clinicCta.label} →</a>
+              <CrossSiteLink href={clinicCta.url} label={`${clinicCta.label} →`} />
             </aside>
           )
         }

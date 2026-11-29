@@ -2,7 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import { contact, doctor, sites } from "@muratcokay/content";
+import {
+  contact,
+  contentReviewDate,
+  crossSiteRel,
+  doctor,
+  formatReviewDate,
+  neutralBrandAnchor,
+  sites,
+} from "@muratcokay/content";
+import { buildGraph, serializeJsonLd } from "@muratcokay/seo";
 import { ButtonLink } from "@muratcokay/ui";
 
 import { MediaImage } from "@/components/media-image";
@@ -37,13 +46,15 @@ export async function generateMetadata({
     ? klinikCanonical(page.klinikPath)
     : new URL(path, sites.nis).toString();
 
+  const documentTitle = `${page.title} | Yalova | ${doctor.name}`;
+
   return {
-    title: page.title,
+    title: { absolute: documentTitle },
     description: page.description,
     alternates: { canonical },
     robots: { index: true, follow: true },
     openGraph: {
-      title: page.title,
+      title: documentTitle,
       description: page.description,
       url: new URL(path, sites.nis).toString(),
       locale: "tr_TR",
@@ -69,8 +80,28 @@ export default async function NisServicePage({ params }: PageProps) {
           ? media.kilo
           : media.hacamat;
 
+  const updatedOn = page.sonGuncelleme ?? contentReviewDate;
+  const jsonLd = serializeJsonLd(
+    buildGraph({
+      "@type": "MedicalWebPage",
+      name: page.title,
+      description: page.description,
+      url: new URL(`/hizmetler/${page.slug}/`, sites.nis).toString(),
+      inLanguage: "tr-TR",
+      dateModified: updatedOn,
+      lastReviewed: updatedOn,
+      author: {
+        "@type": "Physician",
+        name: doctor.fullName,
+        honorificPrefix: doctor.honorificPrefix,
+        jobTitle: doctor.jobTitle,
+      },
+    }),
+  );
+
   return (
     <main id="icerik">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
       <section className="relative overflow-hidden">
         <div className="mx-auto grid max-w-7xl lg:grid-cols-[1fr_1.05fr]">
           <div className="flex flex-col justify-center px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
@@ -80,6 +111,19 @@ export default async function NisServicePage({ params }: PageProps) {
             <h1 className="mt-4 font-serif text-4xl leading-tight font-medium tracking-tight text-primary sm:text-5xl">
               {page.title}
             </h1>
+            <p className="mt-4 text-sm leading-6 text-[var(--muted-foreground)]">
+              <strong>Son güncelleme:</strong>{" "}
+              <time dateTime={updatedOn}>{formatReviewDate(updatedOn)}</time>
+              {" · "}
+              <strong>Editör:</strong> {doctor.name}, {doctor.jobTitle}
+              {" · "}
+              <a
+                href={`${sites.klinik}/iletisim`}
+                rel={crossSiteRel(`${sites.klinik}/iletisim`, sites.nis)}
+              >
+                Editör iletişim
+              </a>
+            </p>
             <p className="mt-5 max-w-xl text-base leading-7 text-[var(--muted-foreground)]">
               {page.summary}
             </p>
@@ -138,9 +182,10 @@ export default async function NisServicePage({ params }: PageProps) {
           </p>
           <Link
             href={klinikCanonical(page.klinikPath)}
+            rel={crossSiteRel(klinikCanonical(page.klinikPath), sites.nis)}
             className="mt-3 inline-flex text-sm font-semibold text-primary underline-offset-4 hover:underline"
           >
-            Klinik hizmet sayfası →
+            {neutralBrandAnchor("Klinik hizmet sayfası", klinikCanonical(page.klinikPath))} →
           </Link>
         </div>
       </section>

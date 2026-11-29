@@ -20,6 +20,7 @@ import {
   siteContent,
 } from "@/lib/content";
 import { CrossSiteCta } from "@/components/seo/CrossSiteCta";
+import { HealthReviewNotice } from "@/components/seo/HealthReviewNotice";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { RelatedContent } from "@/components/seo/RelatedContent";
 import { ScientificSources } from "@/components/seo/ScientificSources";
@@ -153,6 +154,7 @@ export default async function ServiceLocationPage({
           >
             {location.locativeName} {service.baslik}
           </h1>
+          <HealthReviewNotice updatedOn={service.sonGuncelleme} />
           <p className="mt-6 max-w-3xl text-lg leading-8 text-mutedText">
             {location.fromName} kliniğimize gelen kişiler için{" "}
             {service.baslik.toLocaleLowerCase("tr-TR")} yaklaşımı; sağlık
@@ -330,10 +332,12 @@ export default async function ServiceLocationPage({
           </a>
         </div>
       </section>
-      <CrossSiteCta
-        href={serviceBlogTargets[service.slug].url}
-        label={serviceBlogTargets[service.slug].title}
-      />
+      {serviceBlogTargets[service.slug] ? (
+        <CrossSiteCta
+          href={serviceBlogTargets[service.slug].url}
+          label={serviceBlogTargets[service.slug].title}
+        />
+      ) : null}
       <RelatedContent
         currentPath={`/hizmetler/${combination.servicePathSlug}/${location.slug}`}
         keywords={[service.baslik, location.name]}

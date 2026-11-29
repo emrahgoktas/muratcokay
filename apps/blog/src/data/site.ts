@@ -23,7 +23,7 @@ export const site = {
   authorName: doctor.name,
   authorText: `${doctor.biographyParagraphs[0]} İçerik bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez.`,
   authorProfile: {
-    label: "Yalova'da Uzm. Dr. Yaşar Murat Çokay hakkında",
+    label: "Hekim profili",
     url: `${sites.klinik}/hakkimda`,
   },
   clinicCta:

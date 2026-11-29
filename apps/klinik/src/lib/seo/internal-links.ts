@@ -63,7 +63,6 @@ const BLOG = {
   lazerYer: `${BLOG_URL}/yazilar/yalovada-lazer-yapan-yerler/`,
   ipAskiYer: `${BLOG_URL}/yazilar/yalovada-ip-aski-yapan-yerler/`,
   hacamatYer: `${BLOG_URL}/yazilar/yalovada-hacamat-yapan-yerler/`,
-  botoksYer: `${BLOG_URL}/yazilar/yalovada-botoks-yapan-yerler/`,
   dolguYer: `${BLOG_URL}/yazilar/yalovada-dolgu-yapan-yerler/`,
   siviYuzYer: `${BLOG_URL}/yazilar/yalovada-sivi-yuz-germe-yapan-yerler/`,
   lekeYer: `${BLOG_URL}/yazilar/yalovada-leke-tedavisi-yapan-yerler/`,
@@ -95,6 +94,7 @@ const serviceCategory = (slug: string): LinkCategory => {
       "yuzde-matlik-kirisiklik-leke-tedavisi",
       "sac-dokulmesi-tedavisi",
       "mezoterapi",
+      "cilt-alti-subdermal-lazer",
       "lazer",
       "ip-aski",
     ].includes(slug)
@@ -125,7 +125,14 @@ export const serviceBlogGuides: Record<
   (typeof serviceCatalog)[number]["slug"],
   { url: string; title: string }
 > = {
-  botoks: { url: BLOG.botoks, title: "Botoks: Kimler İçin Uygundur?" },
+  botoks: {
+    url: BLOG.botoks,
+    title: "Botulinum Toksini Uygulaması: Kimler İçin Uygundur?",
+  },
+  "cilt-alti-subdermal-lazer": {
+    url: BLOG.pillarAesthetic,
+    title: "Medikal Estetik Rehberi",
+  },
   dolgu: { url: BLOG.dolgu, title: "Doğal Görünümlü Dolgu Uygulamaları" },
   "sivi-yuz-germe": { url: BLOG.siviYuz, title: "Sıvı Yüz Germe: Hacim Vermeden Sıkılaşma" },
   "yuzde-matlik-kirisiklik-leke-tedavisi": {
@@ -154,7 +161,14 @@ export const serviceBlogTargets: Record<
   (typeof serviceCatalog)[number]["slug"],
   { url: string; title: string }
 > = {
-  botoks: { url: BLOG.botoksYer, title: "Yalova'da Botoks Yapan Yerler" },
+  botoks: {
+    url: BLOG.botoks,
+    title: "Botulinum Toksini Uygulaması: Kimler İçin Uygundur?",
+  },
+  "cilt-alti-subdermal-lazer": {
+    url: BLOG.pillarAesthetic,
+    title: "Medikal Estetik Rehberi",
+  },
   dolgu: { url: BLOG.dolguYer, title: "Yalova'da Dolgu Yapan Yerler" },
   "sivi-yuz-germe": { url: BLOG.siviYuzYer, title: "Yalova'da Sıvı Yüz Germe Yapan Yerler" },
   "yuzde-matlik-kirisiklik-leke-tedavisi": {
@@ -184,7 +198,7 @@ const blogRecords: InternalLink[] = [
   { id: "blog-pillar-aesthetic", title: "Medikal Estetik Rehberi", url: BLOG.pillarAesthetic, path: "/rehberler/medikal-estetik/", site: "blog", kind: "pillar", category: "aesthetic", keywords: ["medikal estetik", "botoks", "dolgu"] },
   { id: "blog-pillar-getat", title: "GETAT Rehberi", url: BLOG.pillarGetat, path: "/rehberler/getat/", site: "blog", kind: "pillar", category: "getat", keywords: ["GETAT", "hacamat", "akupunktur"] },
   { id: "blog-pillar-yalova", title: "Yalova Sağlık Rehberi", url: BLOG.pillarYalova, path: "/rehberler/yalova-saglik/", site: "blog", kind: "pillar", category: "local", keywords: ["sağlık turizmi", "termal"] },
-  { id: "blog-botoks", title: "Botoks: Kimler İçin Uygundur?", url: BLOG.botoks, path: "/yazilar/botoks-kimler-icin-uygundur/", site: "blog", kind: "article", category: "aesthetic", keywords: ["botoks"] },
+  { id: "blog-botoks", title: "Botulinum Toksini Uygulaması: Kimler İçin Uygundur?", url: BLOG.botoks, path: "/yazilar/botoks-kimler-icin-uygundur/", site: "blog", kind: "article", category: "aesthetic", keywords: ["botoks", "botulinum toksini"] },
   { id: "blog-dolgu", title: "Doğal Görünümlü Dolgu", url: BLOG.dolgu, path: "/yazilar/dogal-gorunumlu-dolgu-uygulamalari/", site: "blog", kind: "article", category: "aesthetic", keywords: ["dolgu"] },
   { id: "blog-sivi", title: "Sıvı Yüz Germe", url: BLOG.siviYuz, path: "/yazilar/sivi-yuz-germe-hacim-vermeden-sikilasma/", site: "blog", kind: "article", category: "aesthetic", keywords: ["sıvı yüz germe"] },
   { id: "blog-leke", title: "Yüz Lekeleri ve Matlık", url: BLOG.leke, path: "/yazilar/yuz-lekeleri-matlik-bilimsel-yaklasimlar/", site: "blog", kind: "article", category: "aesthetic", keywords: ["yüz lekeleri", "lazer"] },

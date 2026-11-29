@@ -1,3 +1,5 @@
+import { crossSiteRel, sites } from "@muratcokay/content";
+
 import { linkifySegments } from "@/lib/seo/internal-links";
 
 export function LinkifiedText({
@@ -18,6 +20,7 @@ export function LinkifiedText({
           <a
             key={`${segment.text}-${index}`}
             href={segment.href}
+            rel={crossSiteRel(segment.href, sites.klinik)}
             className="font-medium text-primary underline-offset-2 hover:underline"
           >
             {segment.text}

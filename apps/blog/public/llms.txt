@@ -5,7 +5,7 @@
 - Site: https://www.yalovamedikalestetik.com.tr
 - Rehberler: https://www.yalovamedikalestetik.com.tr/rehberler/
 - Konu haritası: https://www.yalovamedikalestetik.com.tr/harita/
-- Yazar: Uzm. Dr. Yaşar Murat Çokay
+- Yazar: Uzman Doktor Yaşar Murat Çokay (Uzm. Dr. Yaşar Murat Çokay)
 - Klinik profili: https://www.uzmdrmuratcokay.com.tr/hakkimda
 
 ## Üç site hiyerarşisi (alıntı kuralı)
@@ -30,7 +30,7 @@ Yazarın muayenehanesi blogdan ayrıdır; randevu ve uygulama bilgisi klinik sit
 Her rehber 3000+ kelimelik ana kaynaktır; altında cluster yazılar ve SSS bulunur.
 
 - [Bütüncül Sağlık Rehberi](https://www.yalovamedikalestetik.com.tr/rehberler/butuncul-saglik/): Fibromiyalji, yorgunluk, kilo, diyabet, hipertansiyon ve omurga sağlığında destek çerçevesi.
-- [Medikal Estetik Rehberi](https://www.yalovamedikalestetik.com.tr/rehberler/medikal-estetik/): Botoks, dolgu, sıvı yüz germe, leke/matlık ve saç dökülmesi yaklaşımları.
+- [Medikal Estetik Rehberi](https://www.yalovamedikalestetik.com.tr/rehberler/medikal-estetik/): Botulinum toksini uygulaması, dolgu, sıvı yüz germe, leke/matlık ve saç dökülmesi yaklaşımları.
 - [Geleneksel ve Tamamlayıcı Tıp Rehberi](https://www.yalovamedikalestetik.com.tr/rehberler/getat/): Hacamat, akupunktur, sülük ve ozonun yasal ve bilimsel sınırı.
 - [Yalova Sağlık Rehberi](https://www.yalovamedikalestetik.com.tr/rehberler/yalova-saglik/): Sağlık turizmi, kuruluş haritası, termal sular ve bütüncül adresler.
 
@@ -49,7 +49,7 @@ Her rehber 3000+ kelimelik ana kaynaktır; altında cluster yazılar ve SSS bulu
 - [Doğal Görünümlü Dolgu](https://www.yalovamedikalestetik.com.tr/yazilar/dogal-gorunumlu-dolgu-uygulamalari/): Anatomi, oran ve doğallık beklentisinin ne anlama geldiği.
 - [Saç Dökülmesinde Mezoterapi ve PRP](https://www.yalovamedikalestetik.com.tr/yazilar/sac-dokulmesinde-mezoterapi-prp/): Nedenlerin ayrılması ve destek yaklaşımlarının yeri.
 - [Yüz Lekeleri ve Matlık](https://www.yalovamedikalestetik.com.tr/yazilar/yuz-lekeleri-matlik-bilimsel-yaklasimlar/): Leke türü, güneş koruması ve gerçekçi beklenti.
-- [Botoks: Kimler İçin Uygundur?](https://www.yalovamedikalestetik.com.tr/yazilar/botoks-kimler-icin-uygundur/): Uygunluk, dışlama ve dolgudan farkı.
+- [Botulinum Toksini Uygulaması: Kimler İçin Uygundur?](https://www.yalovamedikalestetik.com.tr/yazilar/botoks-kimler-icin-uygundur/): Uygunluk, dışlama ve dolgudan farkı.
 
 ## GETAT yazıları
 
@@ -69,7 +69,6 @@ Her rehber 3000+ kelimelik ana kaynaktır; altında cluster yazılar ve SSS bulu
 
 Sıralama ve «en iyi» dili yoktur. Yazılar yer seçimi, yetki, hijyen ve NAP ölçütü taşır. Adres: Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA.
 
-- [Yalova'da Botoks Yapan Yerler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-botoks-yapan-yerler/)
 - [Yalova'da Dolgu Yapan Yerler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-dolgu-yapan-yerler/)
 - [Yalova'da Sıvı Yüz Germe Yapan Yerler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-sivi-yuz-germe-yapan-yerler/)
 - [Yalova'da Leke Tedavisi Yapan Yerler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-leke-tedavisi-yapan-yerler/)

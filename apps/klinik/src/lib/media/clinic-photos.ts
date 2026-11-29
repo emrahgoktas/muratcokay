@@ -37,8 +37,8 @@ export const clinicPhotos = {
   },
   endoliftCihaz: {
     src: endoliftCihaz,
-    alt: "Uzm. Dr. Yaşar Murat Çokay'ın Endolift subdermal lazer cihazını hazırlaması - Yalova",
-    caption: "Endolift (subdermal lazer) cihazı",
+    alt: "Uzm. Dr. Yaşar Murat Çokay'ın cilt altı (subdermal) lazer cihazını hazırlaması - Yalova",
+    caption: "Cilt altı (subdermal) lazer cihazı",
   },
   hasOzon: {
     src: hasOzon,
@@ -66,9 +66,9 @@ export const clinicVideos = {
   endolift: {
     src: "/media/video/yalova-endolift-subdermal-lazer.mp4",
     poster: "/media/video/yalova-endolift-subdermal-lazer-poster.webp",
-    title: "Endolift (subdermal lazer) uygulamasından kısa kesit",
+    title: "Cilt altı (subdermal) lazer uygulamasından kısa kesit",
     description:
-      "Muayenehanemizde yapılan bir Endolift uygulamasından birkaç saniyelik görüntü. Video sessizdir ve yalnızca oynat düğmesine basıldığında başlar.",
+      "Muayenehanemizde yapılan bir cilt altı (subdermal) lazer uygulamasından birkaç saniyelik görüntü. Video sessizdir ve yalnızca oynat düğmesine basıldığında başlar.",
     width: 404,
     height: 720,
   },
@@ -92,10 +92,17 @@ type ServiceClinicMedia = {
 
 /** Hizmet sayfalarına eklenen gerçek klinik görselleri (yalnızca eşleşen sayfalar). */
 export const serviceClinicMedia: Record<string, ServiceClinicMedia> = {
+  "cilt-alti-subdermal-lazer": {
+    title: "Cilt altı (subdermal) lazer",
+    description:
+      "Cilt altı (subdermal) lazer cihazından muayenehanede çekilmiş görüntüler. Uygunluk hekim değerlendirmesiyle belirlenir.",
+    photos: [clinicPhotos.endoliftCihaz],
+    video: clinicVideos.endolift,
+  },
   lazer: {
     title: "Muayenehanemizden lazer uygulamaları",
     description:
-      "Karbon peeling ve Endolift (subdermal lazer) uygulamalarından muayenehanemizde çekilmiş gerçek görüntüler.",
+      "Karbon peeling ve cilt altı (subdermal) lazer uygulamalarından muayenehanemizde çekilmiş gerçek görüntüler.",
     photos: [
       clinicPhotos.karbonPeeling,
       clinicPhotos.lazerSonrasi,

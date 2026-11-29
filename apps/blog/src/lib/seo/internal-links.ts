@@ -94,7 +94,6 @@ export const articleToClinic: Record<string, { url: string; title: string }> = {
   "yalovadaki-saglik-kuruluslari-rehberi": { url: clinicServiceUrls.contact, title: "Klinik iletişim" },
   "yalovanin-termal-sulari-ve-saglik": { url: clinicServiceUrls.services, title: "Yalova bütüncül sağlık yaklaşımları" },
   "yalovada-butuncul-saglik-adresleri": { url: clinicServiceUrls.contact, title: "Klinik iletişim" },
-  "yalovada-botoks-yapan-yerler": { url: clinicServiceUrls.botoks, title: "Yalova botoks uygulaması" },
   "yalovada-dolgu-yapan-yerler": { url: clinicServiceUrls.dolgu, title: "Yalova dolgu uygulaması" },
   "yalovada-sivi-yuz-germe-yapan-yerler": { url: clinicServiceUrls.siviYuz, title: "Yalova sıvı yüz germe" },
   "yalovada-leke-tedavisi-yapan-yerler": { url: clinicServiceUrls.leke, title: "Yalova leke ve matlık yaklaşımı" },
@@ -327,16 +326,6 @@ export const clusterTwins: Record<
   string,
   { slug: string; title: string; kind: "guide" | "local" }
 > = {
-  "botoks-kimler-icin-uygundur": {
-    slug: "yalovada-botoks-yapan-yerler",
-    title: "Yalova'da Botoks Yapan Yerler",
-    kind: "local",
-  },
-  "yalovada-botoks-yapan-yerler": {
-    slug: "botoks-kimler-icin-uygundur",
-    title: "Botoks: Kimler İçin Uygundur?",
-    kind: "guide",
-  },
   "dogal-gorunumlu-dolgu-uygulamalari": {
     slug: "yalovada-dolgu-yapan-yerler",
     title: "Yalova'da Dolgu Yapan Yerler",

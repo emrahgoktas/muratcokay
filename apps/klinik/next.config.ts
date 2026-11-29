@@ -58,6 +58,20 @@ const nextConfig: NextConfig = {
     qualities: [60, 80],
     minimumCacheTTL: 60 * 60 * 24 * 365,
   },
+  async redirects() {
+    return [
+      {
+        source: "/endolift",
+        destination: "/hizmetler/cilt-alti-subdermal-lazer",
+        statusCode: 301,
+      },
+      {
+        source: "/hizmetler/endolift",
+        destination: "/hizmetler/cilt-alti-subdermal-lazer",
+        statusCode: 301,
+      },
+    ];
+  },
   async headers() {
     return [
       {

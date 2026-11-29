@@ -1,3 +1,5 @@
+import { sites } from "@muratcokay/content";
+import { CrossSiteLink } from "@muratcokay/ui";
 import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 
@@ -22,24 +24,27 @@ export function Footer() {
             {siteContent.seo.description}
           </p>
           <nav className="mt-4 grid gap-1.5 text-sm" aria-label="Rehber siteleri">
-            <Link
-              href="https://www.yalovamedikalestetik.com.tr/rehberler/"
+            <CrossSiteLink
+              href={`${sites.blog}/rehberler/`}
+              currentSite={sites.klinik}
               className="text-mutedText hover:text-primary"
             >
               Bilgilendirme rehberleri
-            </Link>
-            <Link
-              href="https://www.yalovamedikalestetik.com.tr/harita/"
+            </CrossSiteLink>
+            <CrossSiteLink
+              href={`${sites.blog}/harita/`}
+              currentSite={sites.klinik}
               className="text-mutedText hover:text-primary"
             >
               Konu haritası
-            </Link>
-            <Link
-              href="https://www.yalovabutunculsaglik.com.tr"
+            </CrossSiteLink>
+            <CrossSiteLink
+              href={sites.nis}
+              currentSite={sites.klinik}
               className="text-mutedText hover:text-primary"
             >
               Yalova bütüncül sağlık
-            </Link>
+            </CrossSiteLink>
           </nav>
         </section>
 

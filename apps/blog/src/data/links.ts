@@ -89,7 +89,7 @@ export const clinicLinks: Record<
   },
   "botoks-kimler-icin-uygundur": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks",
-    anchor: "Yalova botoks uygulaması hakkında bilgi",
+    anchor: "Uzm. Dr. Yaşar Murat Çokay",
   },
   "kronik-yorgunluk-nedenleri-yonetimi": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/kronik-yorgunluk-sendromu",

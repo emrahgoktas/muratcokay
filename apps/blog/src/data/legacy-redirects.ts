@@ -1,5 +1,9 @@
 export const legacyRedirects = [
   {
+    from: "yalovada-botoks-yapan-yerler",
+    to: "botoks-kimler-icin-uygundur",
+  },
+  {
     from: "sivi-yuz-germe-nedir",
     to: "sivi-yuz-germe-hacim-vermeden-sikilasma",
   },

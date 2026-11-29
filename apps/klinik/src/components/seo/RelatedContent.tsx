@@ -1,3 +1,4 @@
+import { crossSiteRel, neutralBrandAnchor, sites } from "@muratcokay/content";
 import Link from "next/link";
 
 import { OptimizedImage } from "@/components/media/OptimizedImage";
@@ -52,6 +53,10 @@ export function RelatedContent({
           {items.map((item) => {
             const internal = item.site === "clinic";
             const href = internal ? item.path : item.url;
+            const rel = crossSiteRel(href, sites.klinik);
+            const label = internal
+              ? item.title
+              : neutralBrandAnchor(item.title, item.url);
             const serviceSlug = item.path.match(/^\/hizmetler\/([^/]+)/)?.[1];
             const media = serviceSlug
               ? mediaForService(serviceSlug)
@@ -69,7 +74,7 @@ export function RelatedContent({
                   {kindLabel[item.kind] ?? item.kind}
                 </span>
                 <strong className="absolute inset-x-5 bottom-5 font-serif text-2xl leading-tight font-medium text-white">
-                  {item.title}
+                  {label}
                 </strong>
               </>
             );
@@ -85,6 +90,7 @@ export function RelatedContent({
                 ) : (
                   <a
                     href={href}
+                    rel={rel}
                     className="group relative block h-full min-h-56 overflow-hidden rounded-[1.6rem]"
                   >
                     {body}
