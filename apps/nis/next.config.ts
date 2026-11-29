@@ -13,6 +13,9 @@ const nextConfig: NextConfig = {
     "@muratcokay/seo",
     "@muratcokay/ui",
   ],
+  // Keep sharp out of the traced function. pnpm's libvips symlink in the
+  // NFT file has failed the Vercel copy step for this project.
+  serverExternalPackages: ["sharp"],
   poweredByHeader: false,
   trailingSlash: true,
 };
