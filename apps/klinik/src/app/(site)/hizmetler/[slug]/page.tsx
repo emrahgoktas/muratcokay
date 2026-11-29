@@ -37,6 +37,7 @@ import { CrossSiteLink } from "@muratcokay/ui";
 import { serviceBlogGuides, serviceBlogTargets } from "@/lib/seo/internal-links";
 import { withSocialMeta } from "@/lib/seo/metadata";
 import { servicePageGraph } from "@/lib/seo/schema";
+import { serviceLongform } from "@/lib/service-longform";
 
 type ServiceDetailPageProps = {
   params: Promise<{ slug: string }>;
@@ -75,16 +76,18 @@ export async function generateMetadata({
 
   const documentCopy = serviceDocumentTitles[service.slug];
   const titleCore = documentCopy?.title ?? service.baslik;
+  const documentTitle =
+    documentCopy?.metaTitle ?? `${titleCore} | Yalova | ${doctor.name}`;
 
   return withSocialMeta({
     title: {
-      absolute: `${titleCore} | Yalova | ${doctor.name}`,
+      absolute: documentTitle,
     },
     description:
       documentCopy?.description ??
       `${service.baslik} hakkında bilgilendirme. Yalova Merkez'de uzman hekim eşliğinde değerlendirme.`,
     path: `/hizmetler/${service.slug}`,
-    imageTitle: `${titleCore} | Yalova`,
+    imageTitle: documentCopy?.metaTitle ?? `${titleCore} | Yalova`,
   });
 }
 
@@ -100,6 +103,16 @@ export default async function ServiceDetailPage({
 
   const documentCopy = serviceDocumentTitles[service.slug];
   const heading = documentCopy?.title ?? service.baslik;
+  const longform =
+    service.slug in serviceLongform
+      ? serviceLongform[service.slug as keyof typeof serviceLongform]
+      : undefined;
+  const faqs = longform
+    ? longform.faqs
+    : serviceDetailTemplate.faqs.map((faq) => ({
+        question: faq.question,
+        answer: faq.answer.replace("{service}", service.baslik),
+      }));
   const process = siteContent.pages.services.detail;
   const categoryLabel = siteContent.services.ui.badges[service.kategori];
   const situations = serviceSituations[service.slug];
@@ -185,12 +198,23 @@ export default async function ServiceDetailPage({
             {heading}
           </h1>
           <HealthReviewNotice updatedOn={service.sonGuncelleme} />
-          <p className="mt-6 max-w-3xl text-lg leading-8 text-mutedText">
-            <LinkifiedText
-              text={`${service.kisaAciklama} ${serviceDetailTemplate.introSuffix}`}
-              currentPath={`/hizmetler/${service.slug}`}
-            />
-          </p>
+          {longform ? (
+            longform.lead.map((paragraph) => (
+              <p
+                key={paragraph}
+                className="mt-6 max-w-3xl text-lg leading-8 text-mutedText"
+              >
+                {paragraph}
+              </p>
+            ))
+          ) : (
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-mutedText">
+              <LinkifiedText
+                text={`${service.kisaAciklama} ${serviceDetailTemplate.introSuffix}`}
+                currentPath={`/hizmetler/${service.slug}`}
+              />
+            </p>
+          )}
           <div className="mt-8 overflow-hidden rounded-3xl">
             <OptimizedImage
               media={mediaForService(service.slug)}
@@ -224,19 +248,51 @@ export default async function ServiceDetailPage({
         </div>
       </section>
 
-      <section className="py-16 sm:py-20">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight text-primary">
-            {serviceDetailTemplate.whatIsTitle}
-          </h2>
-          <p className="mt-5 leading-8 text-mutedText">
-            {approachDescription}
-          </p>
-        </div>
-      </section>
+      {longform ? (
+        longform.sections.map((section) => (
+          <section key={section.id} className="py-16 sm:py-20">
+            <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+              <h2 className="text-3xl font-bold tracking-tight text-primary">
+                {section.title}
+              </h2>
+              {section.paragraphs.map((paragraph) => (
+                <p key={paragraph} className="mt-5 leading-8 text-mutedText">
+                  {paragraph}
+                </p>
+              ))}
+              {"subsections" in section
+                ? section.subsections.map((subsection) => (
+                <div key={subsection.title} className="mt-8">
+                  <h3 className="text-xl font-semibold text-foreground">
+                    {subsection.title}
+                  </h3>
+                  {subsection.paragraphs.map((paragraph) => (
+                    <p key={paragraph} className="mt-3 leading-8 text-mutedText">
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+              ))
+                : null}
+            </div>
+          </section>
+        ))
+      ) : (
+        <section className="py-16 sm:py-20">
+          <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl font-bold tracking-tight text-primary">
+              {serviceDetailTemplate.whatIsTitle}
+            </h2>
+            <p className="mt-5 leading-8 text-mutedText">
+              {approachDescription}
+            </p>
+          </div>
+        </section>
+      )}
 
       <ServiceClinicMedia slug={service.slug} />
 
+      {!longform ? (
       <section className="bg-surface py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
@@ -261,6 +317,7 @@ export default async function ServiceDetailPage({
           </ul>
         </div>
       </section>
+      ) : null}
 
       {serviceAreas.length > 0 && (
         <section
@@ -289,6 +346,7 @@ export default async function ServiceDetailPage({
         </section>
       )}
 
+      {!longform ? (
       <section className="py-16 sm:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold tracking-tight text-primary">
@@ -314,6 +372,7 @@ export default async function ServiceDetailPage({
           </ol>
         </div>
       </section>
+      ) : null}
 
       <section className="bg-surface py-16 sm:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
@@ -392,7 +451,7 @@ export default async function ServiceDetailPage({
             {serviceDetailTemplate.faqTitle}
           </h2>
           <div className="mt-8 overflow-hidden rounded-2xl border bg-surface px-6">
-            {serviceDetailTemplate.faqs.map((faq, index) => (
+            {faqs.map((faq, index) => (
               <details
                 key={faq.question}
                 className="group border-b last:border-b-0"
@@ -408,7 +467,7 @@ export default async function ServiceDetailPage({
                   </span>
                 </summary>
                 <p className="pb-5 leading-7 text-mutedText">
-                  {faq.answer.replace("{service}", service.baslik)}
+                  {faq.answer}
                 </p>
               </details>
             ))}
@@ -426,12 +485,10 @@ export default async function ServiceDetailPage({
           />
           <p className="text-sm leading-6">{serviceDetailTemplate.warning}</p>
         </div>
-        <CrossSiteCta
-          href={blogGuide.url}
-          label={infoCardAnchor(blogGuide.url, blogGuide.title)}
-        />
+        <CrossSiteCta href={blogGuide.url} label={blogGuide.title} />
       </section>
       <RelatedContent
+        guideHeadings
         currentPath={`/hizmetler/${service.slug}`}
         category={
           service.kategori === "medikal-estetik" ? "aesthetic" : "holistic"

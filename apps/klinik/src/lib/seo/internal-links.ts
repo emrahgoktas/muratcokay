@@ -58,7 +58,6 @@ const BLOG = {
   mezoterapi: `${BLOG_URL}/yazilar/yalovada-mezoterapi-yapan-yerler/`,
   lazerYer: `${BLOG_URL}/yazilar/yalovada-lazer-yapan-yerler/`,
   ipAskiYer: `${BLOG_URL}/yazilar/yalovada-ip-aski-yapan-yerler/`,
-  hacamatYer: `${BLOG_URL}/yazilar/yalovada-hacamat-yapan-yerler/`,
   dolguYer: `${BLOG_URL}/yazilar/yalovada-dolgu-yapan-yerler/`,
   siviYuzYer: `${BLOG_URL}/yazilar/yalovada-sivi-yuz-germe-yapan-yerler/`,
   lekeYer: `${BLOG_URL}/yazilar/yalovada-leke-tedavisi-yapan-yerler/`,
@@ -123,7 +122,7 @@ export const serviceBlogGuides: Record<
 > = {
   botoks: {
     url: BLOG.botoks,
-    title: "Botulinum Toksini Uygulaması: Kimler İçin Uygundur?",
+    title: "Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler",
   },
   "cilt-alti-subdermal-lazer": {
     url: BLOG.pillarAesthetic,
@@ -159,7 +158,7 @@ export const serviceBlogTargets: Record<
 > = {
   botoks: {
     url: BLOG.botoks,
-    title: "Botulinum Toksini Uygulaması: Kimler İçin Uygundur?",
+    title: "Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler",
   },
   "cilt-alti-subdermal-lazer": {
     url: BLOG.pillarAesthetic,
@@ -183,7 +182,7 @@ export const serviceBlogTargets: Record<
   "hipertansiyon-destegi": { url: BLOG.hiperYer, title: "Yalova'da Hipertansiyon Desteği Alan Yerler" },
   "varis-tedavisi-destegi": { url: BLOG.varisYer, title: "Yalova'da Varis Desteği Alan Yerler" },
   "hemoroid-tedavisi-destegi": { url: BLOG.hemoroidYer, title: "Yalova'da Hemoroid Desteği Alan Yerler" },
-  hacamat: { url: BLOG.hacamatYer, title: "Yalova'da Hacamat Yapan Yerler" },
+  hacamat: { url: BLOG.hacamat, title: "Hacamat Nedir? Bilimsel Perspektif" },
   "suluk-tedavisi": { url: BLOG.sulukYer, title: "Yalova'da Sülük Tedavisi Yapan Yerler" },
   akupunktur: { url: BLOG.akupunkturYer, title: "Yalova'da Akupunktur Yapan Yerler" },
   "ozon-tedavisi": { url: BLOG.ozonYer, title: "Yalova'da Ozon Tedavisi Yapan Yerler" },
@@ -194,7 +193,7 @@ const blogRecords: InternalLink[] = [
   { id: "blog-pillar-aesthetic", title: "Medikal Estetik Rehberi", url: BLOG.pillarAesthetic, path: "/rehberler/medikal-estetik/", site: "blog", kind: "pillar", category: "aesthetic", keywords: ["medikal estetik", "botoks", "dolgu"] },
   { id: "blog-pillar-getat", title: "GETAT Rehberi", url: BLOG.pillarGetat, path: "/rehberler/getat/", site: "blog", kind: "pillar", category: "getat", keywords: ["GETAT", "hacamat", "akupunktur"] },
   { id: "blog-pillar-yalova", title: "Yalova Sağlık Rehberi", url: BLOG.pillarYalova, path: "/rehberler/yalova-saglik/", site: "blog", kind: "pillar", category: "local", keywords: ["sağlık turizmi", "termal"] },
-  { id: "blog-botoks", title: "Botulinum Toksini Uygulaması: Kimler İçin Uygundur?", url: BLOG.botoks, path: "/yazilar/botoks-kimler-icin-uygundur/", site: "blog", kind: "article", category: "aesthetic", keywords: ["botoks", "botulinum toksini"] },
+  { id: "blog-botoks", title: "Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler", url: BLOG.botoks, path: "/yazilar/botoks-kimler-icin-uygundur/", site: "blog", kind: "article", category: "aesthetic", keywords: ["botoks", "botulinum toksini"] },
   { id: "blog-dolgu", title: "Doğal Görünümlü Dolgu", url: BLOG.dolgu, path: "/yazilar/dogal-gorunumlu-dolgu-uygulamalari/", site: "blog", kind: "article", category: "aesthetic", keywords: ["dolgu"] },
   { id: "blog-sivi", title: "Sıvı Yüz Germe", url: BLOG.siviYuz, path: "/yazilar/sivi-yuz-germe-hacim-vermeden-sikilasma/", site: "blog", kind: "article", category: "aesthetic", keywords: ["sıvı yüz germe"] },
   { id: "blog-leke", title: "Yüz Lekeleri ve Matlık", url: BLOG.leke, path: "/yazilar/yuz-lekeleri-matlik-bilimsel-yaklasimlar/", site: "blog", kind: "article", category: "aesthetic", keywords: ["yüz lekeleri", "lazer"] },
@@ -213,7 +212,7 @@ const blogRecords: InternalLink[] = [
   { id: "blog-kurulus", title: "Yalova'daki Sağlık Kuruluşları", url: BLOG.kurulus, path: "/yazilar/yalovadaki-saglik-kuruluslari-rehberi/", site: "blog", kind: "article", category: "local", keywords: ["sağlık kuruluşları"] },
   { id: "blog-termal", title: "Yalova'nın Termal Suları", url: BLOG.termal, path: "/yazilar/yalovanin-termal-sulari-ve-saglik/", site: "blog", kind: "article", category: "local", keywords: ["termal"] },
   { id: "blog-adres", title: "Yalova'da Bütüncül Sağlık Adresleri", url: BLOG.adres, path: "/yazilar/yalovada-butuncul-saglik-adresleri/", site: "blog", kind: "article", category: "local", keywords: ["bütüncül sağlık"] },
-  { id: "blog-author", title: "Yazar: Uzm. Dr. Yaşar Murat Çokay", url: BLOG.author, path: "/yazar/", site: "blog", kind: "page", category: "site", keywords: ["yazar"] },
+  { id: "blog-author", title: "Yazar profili", url: BLOG.author, path: "/yazar/", site: "blog", kind: "page", category: "site", keywords: ["yazar"] },
 ];
 
 const pageRecords: InternalLink[] = [

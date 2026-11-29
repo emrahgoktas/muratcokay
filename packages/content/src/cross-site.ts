@@ -1,4 +1,4 @@
-import { doctor, sites } from "./identity";
+import { sites } from "./identity";
 
 const OWNED_HOSTS = [
   "uzmdrmuratcokay.com.tr",
@@ -51,19 +51,94 @@ export function crossSiteRel(
   return "nofollow noopener";
 }
 
+const DOCTOR_NAME = /Yaşar Murat Çokay|Murat Çokay/i;
 const STUFFED_ANCHOR =
-  /yapan yerler|^Yalova(?:'da|'daki|'nın)?\b/i;
+  /yapan yerler|alan yerler|\ben iyi\b|^Yalova(?:'da|'daki|'nın)?\b/i;
+
+const TOPIC_BY_SLUG: Record<string, string> = {
+  botoks: "Botulinum toksini",
+  "botoks-kimler-icin-uygundur": "Botulinum toksini",
+  "botoks-uygulamasi": "Botulinum toksini",
+  dolgu: "Dolgu",
+  "dogal-gorunumlu-dolgu-uygulamalari": "Dolgu",
+  "sivi-yuz-germe": "Sıvı yüz germe",
+  "sivi-yuz-germe-hacim-vermeden-sikilasma": "Sıvı yüz germe",
+  "yuzde-matlik-kirisiklik-leke-tedavisi": "Leke ve matlık",
+  "yuz-lekeleri-matlik-bilimsel-yaklasimlar": "Leke ve matlık",
+  "sac-dokulmesi-tedavisi": "Saç dökülmesi",
+  "sac-dokulmesinde-mezoterapi-prp": "Saç dökülmesi",
+  mezoterapi: "Mezoterapi",
+  lazer: "Lazer",
+  "cilt-alti-subdermal-lazer": "Cilt altı lazer",
+  "ip-aski": "İp askı",
+  fibromiyalji: "Fibromiyalji",
+  "fibromiyalji-ile-yasam": "Fibromiyalji",
+  "kilo-verme-destegi": "Kilo yönetimi",
+  "kilo-yonetiminde-ozon-hacamat-destegi": "Kilo yönetimi",
+  "kronik-yorgunluk-sendromu": "Kronik yorgunluk",
+  "kronik-yorgunluk-nedenleri-yonetimi": "Kronik yorgunluk",
+  "bel-fitiklari-omurga-sagligi": "Bel ve omurga",
+  "bel-fitiklarinda-tamamlayici-tip": "Bel ve omurga",
+  "diyabet-yonetimi-destegi": "Diyabet desteği",
+  "hipertansiyon-destegi": "Hipertansiyon desteği",
+  "diyabet-hipertansiyon-butuncul-destek": "Metabolik destek",
+  "varis-tedavisi-destegi": "Varis desteği",
+  "hemoroid-tedavisi-destegi": "Hemoroid desteği",
+  "varis-hemoroid-suluk-tedavisinin-yeri": "Varis ve hemoroid",
+  hacamat: "Hacamat",
+  "hacamat-nedir-bilimsel-perspektif": "Hacamat",
+  "hacamat-bilgilendirme": "Hacamat",
+  "suluk-tedavisi": "Tıbbi sülük",
+  "suluk-tedavisi-modern-yorumu": "Tıbbi sülük",
+  akupunktur: "Akupunktur",
+  "akupunktur-hangi-durumlarda-tercih-edilir": "Akupunktur",
+  "ozon-tedavisi": "Ozon",
+  "ozon-tedavisinin-kullanim-alanlari": "Ozon",
+  "medikal-estetik": "Medikal estetik",
+  getat: "GETAT",
+  "butuncul-saglik": "Bütüncül sağlık",
+  "yalova-saglik": "Yalova sağlık",
+  hakkimda: "Hekim profili",
+  iletisim: "İletişim",
+  hizmetler: "Hizmetler",
+  yazar: "Yazar profili",
+  harita: "Konu haritası",
+  rehberler: "Bilgilendirme rehberleri",
+};
+
+function isHomepageHref(href: string) {
+  try {
+    const url = new URL(href, sites.klinik);
+    return (url.pathname.replace(/\/+$/, "") || "/") === "/";
+  } catch {
+    return false;
+  }
+}
+
+function topicAnchor(href?: string) {
+  if (!href) return "Bilgilendirme yazısı";
+  try {
+    const url = new URL(href, sites.klinik);
+    const slug = url.pathname.split("/").filter(Boolean).at(-1);
+    const topic = slug ? TOPIC_BY_SLUG[slug] : undefined;
+    if (!topic) return "Bilgilendirme yazısı";
+    if (topic === "Hekim profili" || topic === "İletişim" || topic === "Yazar profili" || topic === "Konu haritası" || topic === "Bilgilendirme rehberleri" || topic === "Hizmetler") {
+      return topic;
+    }
+    return `${topic} bilgilendirme yazısı`;
+  } catch {
+    return "Bilgilendirme yazısı";
+  }
+}
 
 /**
- * Yer + hizmet veya «yapan yerler» çapasını nötr marka adına çevirir.
- * Blog hedefi, klinik hedefinden ayırt edilebilsin diye kısa bir ek alır.
+ * Hekim adı yalnızca logo ve ana sayfa bağlantısında kalır.
+ * «Yapan/alan yerler», «en iyi» ve Yalova ile başlayan çapalar konu cümlesine döner.
  */
 export function neutralBrandAnchor(label: string, href?: string) {
   const text = label.replace(/\s*→\s*$/u, "").trim();
-  if (!STUFFED_ANCHOR.test(text)) return text;
-  const host = href ? hostnameOf(href) : null;
-  if (host?.endsWith("yalovamedikalestetik.com.tr")) {
-    return `${doctor.name} — bilgilendirme`;
-  }
-  return doctor.name;
+  const named = DOCTOR_NAME.test(text);
+  if (named && href && isHomepageHref(href)) return text;
+  if (!named && !STUFFED_ANCHOR.test(text)) return text;
+  return topicAnchor(href);
 }

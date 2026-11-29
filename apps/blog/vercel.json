@@ -67,6 +67,16 @@
       "statusCode": 301
     },
     {
+      "source": "/yazilar/yalovada-hacamat-yapan-yerler",
+      "destination": "/yazilar/hacamat-nedir-bilimsel-perspektif/",
+      "statusCode": 301
+    },
+    {
+      "source": "/yazilar/yalovada-hacamat-yapan-yerler/",
+      "destination": "/yazilar/hacamat-nedir-bilimsel-perspektif/",
+      "statusCode": 301
+    },
+    {
       "source": "/yazilar/sivi-yuz-germe-nedir/",
       "destination": "/yazilar/sivi-yuz-germe-hacim-vermeden-sikilasma/",
       "permanent": true

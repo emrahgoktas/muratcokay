@@ -14,7 +14,7 @@ export function HealthReviewNotice({
       <strong>Son güncelleme:</strong>{" "}
       <time dateTime={updatedOn}>{formatReviewDate(updatedOn)}</time>
       {" · "}
-      <strong>Editör:</strong> {doctor.name}, {doctor.jobTitle}
+      <strong>Tıbbi içerik:</strong> {doctor.name}
       {" · "}
       <Link href={contactHref} className="font-semibold text-primary hover:underline">
         Editör iletişim

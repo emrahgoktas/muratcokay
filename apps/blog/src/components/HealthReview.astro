@@ -15,7 +15,7 @@ const { updatedOn } = Astro.props;
   <strong>Son güncelleme:</strong>
   <time datetime={updatedOn}>{formatReviewDate(updatedOn)}</time>
   {" · "}
-  <strong>Editör:</strong> {doctor.nameLong}, {doctor.jobTitle}
+  <strong>Tıbbi içerik:</strong> {doctor.name}
   {" · "}
   <CrossSiteLink href={`${site.sites.klinik}/iletisim`} label="Editör iletişim" />
 </p>

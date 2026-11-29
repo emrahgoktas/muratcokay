@@ -5,8 +5,10 @@ import {
   serviceCatalog,
   serviceCategories,
   serviceDetailTemplate,
+  serviceDocumentTitles,
   siteContent,
 } from "@/lib/content";
+import { serviceLongform } from "@/lib/service-longform";
 import {
   absoluteMediaUrl,
   mediaCatalog,
@@ -195,6 +197,11 @@ export function generateMedicalProcedureSchema(hizmet: {
   kisaAciklama: string;
   path?: string;
   areaServed?: string;
+  bodyLocation?: string;
+  howPerformed?: string;
+  preparation?: string;
+  followup?: string;
+  contraindication?: string;
 }): JsonLdNode {
   const path = hizmet.path ?? `/hizmetler/${hizmet.slug}`;
   return {
@@ -205,7 +212,14 @@ export function generateMedicalProcedureSchema(hizmet: {
     url: new URL(path, siteUrl).toString(),
     procedureType: "https://schema.org/TherapeuticProcedure",
     howPerformed:
+      hizmet.howPerformed ??
       "Hekim değerlendirmesi, bilgilendirilmiş rıza ve kişiye özel planlama sonrasında uygulanır.",
+    ...(hizmet.bodyLocation ? { bodyLocation: hizmet.bodyLocation } : {}),
+    ...(hizmet.preparation ? { preparation: hizmet.preparation } : {}),
+    ...(hizmet.followup ? { followup: hizmet.followup } : {}),
+    ...(hizmet.contraindication
+      ? { contraindication: hizmet.contraindication }
+      : {}),
     provider: { "@id": schemaIds.physician },
     ...(hizmet.areaServed
       ? {
@@ -422,20 +436,34 @@ export function servicePageGraph(hizmet: {
   sonGuncelleme?: string;
 }): JsonLdSchema {
   const path = `/hizmetler/${hizmet.slug}`;
-  const faqs = serviceDetailTemplate.faqs.map((faq) => ({
-    question: faq.question,
-    answer: faq.answer.replace("{service}", hizmet.baslik),
-  }));
+  const longform =
+    hizmet.slug in serviceLongform
+      ? serviceLongform[hizmet.slug as keyof typeof serviceLongform]
+      : undefined;
+  const documentCopy =
+    serviceDocumentTitles[hizmet.slug as keyof typeof serviceDocumentTitles];
+  const faqs = longform
+    ? longform.faqs.map((faq) => ({
+        question: faq.question,
+        answer: faq.answer,
+      }))
+    : serviceDetailTemplate.faqs.map((faq) => ({
+        question: faq.question,
+        answer: faq.answer.replace("{service}", hizmet.baslik),
+      }));
   const media = mediaForService(hizmet.slug);
   return buildGraph(
     ...coreNodes(),
     healthWebPage({
       name: hizmet.baslik,
-      description: hizmet.kisaAciklama,
+      description: documentCopy?.description ?? hizmet.kisaAciklama,
       path,
       dateModified: hizmet.sonGuncelleme,
     }),
-    generateMedicalProcedureSchema(hizmet),
+    generateMedicalProcedureSchema({
+      ...hizmet,
+      ...longform?.procedure,
+    }),
     generateFAQSchema(faqs, path),
     generateBreadcrumbSchema([
       { name: "Ana Sayfa", path: "/" },

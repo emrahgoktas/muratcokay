@@ -527,11 +527,11 @@ export const clusters = [
   }),
   createCluster({
     slug: "botoks-kimler-icin-uygundur",
-    title: "Botulinum Toksini Uygulaması: Kimler İçin Uygundur?",
+    title: "Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler",
     pillarSlug: "medikal-estetik",
     category: "estetik",
     description:
-      "Botulinum toksini uygulamalarında adaylık, uygun olmayan durumlar, beklenti ve Yalova'da değerlendirme süreci.",
+      "Botulinum toksini uygulaması kimlere uygundur, kimlere uygulanmaz, uygulama öncesinde neler sorulmalı? Bilimsel kaynaklarla bilgilendirme.",
     lastUpdated: contentReviewDate,
     keywords: ["botoks", "mimik"],
     introduction: [
@@ -551,7 +551,7 @@ export const clusters = [
         id: "uygunluk",
         title: "Uygunluk ve Dışlama",
         paragraphs: [
-          "Gebelik, emzirme, uygulama bölgesinde enfeksiyon, bazı nöromüsküler hastalıklar ve toksine duyarlılık öyküsü planı durdurabilir.",
+          "Bu yazının dayandığı halk özeti bir dışlama listesi yayımlamaz. Ürün bilgisine ait başlıklar burada tekrar edilmez. Uygunluk, muayenede belirlenir.",
           "Gerçekçi olmayan 'hiç çizgi kalmasın' beklentisi de adaylık açısından sorunludur. Yüzün hareketi kimliğin parçasıdır.",
         ],
       },
@@ -580,6 +580,16 @@ export const clusters = [
         ],
       },
       {
+        id: "uygulama-oncesi",
+        title: "Uygulama öncesi nelere dikkat edilmeli?",
+        paragraphs: [
+          "Uygulama bir hekim işidir. Türk Tabipleri Birliği meslek etiği kuralları, bilgilendirme ve aydınlatılmış onamı hekimin sorumluluğunda tutar. Kişi, işlemi kimin yapacağını ve muayenehanenin ruhsatlı bir sağlık kuruluşu olup olmadığını sorabilir.",
+          "Botulinum toksini içeren ürünler ilaçtır. Ruhsat durumu Türkiye İlaç ve Tıbbi Cihaz Kurumu kayıtlarından sorulur. Bu yazı belirli bir markayı önermez ve bir ürünün ruhsatlı olduğunu iddia etmez.",
+          "Onam, sürenin ve bildirilmiş etkilerin anlatılmasından sonra anlam taşır. Kaş arası çizgiler için yapılan plasebo kontrollü çalışmada etki birçok kişide 120. güne kadar izlenmiş, göz kapağı düşüklüğü toksin grubunda yüzde 5,4 oranında bildirilmiştir. Amerikan Dermatoloji Akademisi süreyi yaklaşık 3–4 ay olarak özetler. Bu rakamlar her kişide aynı sonucu göstermez.",
+          "Yazı bir yer önermez ve klinikleri karşılaştırmaz. Sağlık hizmetlerinde tanıtım kuralları üstünlük iddiasını, hasta yorumunu ve önce-sonra görselini bu tür metinlerin dışında bırakır. Kontrol gerekip gerekmediği, işlemi yapan hekimle konuşulur.",
+        ],
+      },
+      {
         id: "yazar",
         title: "Yazar Notu",
         paragraphs: [
@@ -588,7 +598,26 @@ export const clusters = [
         ],
       },
     ],
-    sources: [commonSources.aadAging, commonSources.ttbEstetik, commonSources.ttbEtik],
+    sources: [
+      commonSources.ttbEtik,
+      commonSources.saglikBakanligiTanitim,
+      {
+        title: "Botulinum toxin therapy: Overview",
+        publisher: "American Academy of Dermatology",
+        url: "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-overview",
+      },
+      {
+        title:
+          "A multicenter, double-blind, randomized, placebo-controlled study of botulinum toxin type A for glabellar lines",
+        publisher: "PubMed",
+        url: "https://pubmed.ncbi.nlm.nih.gov/12063480/",
+      },
+      {
+        title: "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+        publisher: "T.C. Sağlık Bakanlığı",
+        url: "https://www.titck.gov.tr/",
+      },
+    ],
     faqs: [
       {
         question: "Botoks kalıcı mıdır?",

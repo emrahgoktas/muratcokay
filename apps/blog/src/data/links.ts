@@ -89,7 +89,7 @@ export const clinicLinks: Record<
   },
   "botoks-kimler-icin-uygundur": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks",
-    anchor: "Uzm. Dr. Yaşar Murat Çokay",
+    anchor: "Botulinum toksini bilgilendirme yazısı",
   },
   "kronik-yorgunluk-nedenleri-yonetimi": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/kronik-yorgunluk-sendromu",

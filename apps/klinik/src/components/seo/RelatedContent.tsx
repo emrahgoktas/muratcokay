@@ -1,4 +1,5 @@
 import { crossSiteRel, neutralBrandAnchor, sites } from "@muratcokay/content";
+import { targetH1 } from "@muratcokay/seo/target-h1";
 import Link from "next/link";
 
 import { OptimizedImage } from "@/components/media/OptimizedImage";
@@ -23,10 +24,13 @@ export function RelatedContent({
   currentPath,
   category,
   keywords,
+  guideHeadings = false,
 }: {
   currentPath: string;
   category?: LinkCategory;
   keywords?: readonly string[];
+  /** Hizmet sayfasındaki «Rehber» kartları hedef sayfanın H1 metnini kullanır. */
+  guideHeadings?: boolean;
 }) {
   const items = getRelatedContent({
     currentUrl: currentPath.startsWith("http")
@@ -54,9 +58,15 @@ export function RelatedContent({
             const internal = item.site === "clinic";
             const href = internal ? item.path : item.url;
             const rel = crossSiteRel(href, sites.klinik);
-            const label = internal
-              ? item.title
-              : neutralBrandAnchor(item.title, item.url);
+            const guideHeading =
+              guideHeadings && item.kind === "article"
+                ? targetH1(item.url)
+                : undefined;
+            const label = guideHeading
+              ? guideHeading
+              : internal
+                ? item.title
+                : neutralBrandAnchor(item.title, item.url);
             const serviceSlug = item.path.match(/^\/hizmetler\/([^/]+)/)?.[1];
             const media = serviceSlug
               ? mediaForService(serviceSlug)

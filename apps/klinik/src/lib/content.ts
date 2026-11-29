@@ -45,6 +45,26 @@ export const kaynaklar: Record<ServiceSlug, readonly BilimselKaynak[]> = {
       yayin: "American Academy of Dermatology",
       url: "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-overview",
     },
+    {
+      baslik:
+        "Botulinum toxin type A injections for masticatory muscles hypertrophy: a systematic review",
+      yil: "2022",
+      yayin: "Journal of Cranio-Maxillofacial Surgery / PubMed",
+      url: "https://pubmed.ncbi.nlm.nih.gov/34620536/",
+    },
+    {
+      baslik: "Botulinum toxin for masseter hypertrophy",
+      yil: "2013",
+      yayin: "Cochrane Database of Systematic Reviews / PubMed",
+      url: "https://pubmed.ncbi.nlm.nih.gov/24018587/",
+    },
+    {
+      baslik:
+        "Treatment of glabellar lines with onabotulinumtoxinA: development, insights, and impact",
+      yil: "2023",
+      yayin: "Medicine / PubMed",
+      url: "https://pubmed.ncbi.nlm.nih.gov/37499082/",
+    },
   ],
   dolgu: [
     {
@@ -148,10 +168,17 @@ export const kaynaklar: Record<ServiceSlug, readonly BilimselKaynak[]> = {
   ],
   "cilt-alti-subdermal-lazer": [
     {
-      baslik: "PMID 38886198",
+      baslik:
+        "Intralesional 1470 nm diode laser for dermatological aesthetic conditions: a systematic review",
       yil: "2024",
       yayin: "Aesthetic Plastic Surgery / PubMed",
       url: "https://pubmed.ncbi.nlm.nih.gov/38886198/",
+    },
+    {
+      baslik: "Subdermal laser in aesthetics: a scoping review",
+      yil: "2025",
+      yayin: "PubMed",
+      url: "https://pubmed.ncbi.nlm.nih.gov/40116960/",
     },
     {
       baslik: "Laser treatment overview",
@@ -379,6 +406,12 @@ export const kaynaklar: Record<ServiceSlug, readonly BilimselKaynak[]> = {
       yil: "2012",
       yayin: "PLOS ONE / PubMed",
       url: "https://pubmed.ncbi.nlm.nih.gov/22389674/",
+    },
+    {
+      baslik: "Cupping Therapy Guideline",
+      yil: "2025",
+      yayin: "T.C. Sağlık Bakanlığı",
+      url: "https://dosyamerkez.saglik.gov.tr/Eklenti/51980/0/kupauygkilavuzukitapeng18092025pdf.pdf",
     },
   ],
   "suluk-tedavisi": [
@@ -1097,32 +1130,40 @@ export const serviceLocationPageContent = {
 } as const;
 
 export const serviceDocumentTitles: Partial<
-  Record<ServiceSlug, { title: string; description: string }>
+  Record<
+    ServiceSlug,
+    { title: string; description: string; metaTitle?: string }
+  >
 > = {
   botoks: {
     title: "Botulinum Toksini Uygulaması",
+    metaTitle: "Botulinum Toksini (Botoks) Uygulaması Yalova: Süreç ve SSS",
     description:
-      "Botulinum toksini uygulamasının kapsamı, değerlendirme ve sınırları hakkında genel bilgi. Tanı veya sonuç vaadi değildir.",
+      "Botulinum toksini uygulaması nedir, hangi bölgelerde değerlendirilir, etkisi ne kadar sürer, kimlere uygulanmaz? Yalova Merkez'de hekim değerlendirmesi ve SSS.",
   },
   "cilt-alti-subdermal-lazer": {
     title: "Cilt Altı (Subdermal) Lazer",
+    metaTitle: "Cilt Altı (Subdermal) Lazer Uygulaması Yalova: Nedir, SSS",
     description:
-      "Cilt altı (subdermal) lazer uygulamasının kapsamı ve değerlendirme çerçevesi hakkında genel bilgi. Tanı veya sonuç vaadi değildir.",
+      "Cilt altı subdermal lazer uygulaması nedir, yüzey lazerlerinden farkı nedir, hangi bölgelerde değerlendirilir, kimlere uygulanmaz? Bilgilendirme ve SSS.",
   },
   "ozon-tedavisi": {
     title: "Ozon Tedavisi Nedir?",
+    metaTitle: "Ozon Tedavisi Yalova: Nasıl Uygulanır, Kimlere Uygundur?",
     description:
-      "Ozon tedavisinin ne olduğu, değerlendirme çerçevesi ve sınırları hakkında genel bilgi. Tanı veya sonuç vaadi değildir.",
+      "Ozon tedavisi nedir, hangi yöntemlerle uygulanır, kimlere uygulanmaz? GETAT kapsamında Yalova Merkez'de hekim değerlendirmesi ve sık sorulan sorular.",
   },
   akupunktur: {
     title: "Akupunktur Nedir?",
+    metaTitle: "Akupunktur Yalova: Nasıl Yapılır, Seans Süreci ve SSS",
     description:
-      "Akupunkturun ne olduğu, hangi durumlarda konuşulabileceği ve sınırları hakkında genel bilgi. Tanı veya sonuç vaadi değildir.",
+      "Akupunktur nedir, bir seans nasıl ilerler, kimler için uygun değildir? GETAT kapsamında Yalova Merkez'de hekim değerlendirmesi ve sık sorulan sorular.",
   },
   hacamat: {
     title: "Hacamat Nedir?",
+    metaTitle: "Hacamat Yalova: Nasıl Yapılır, Kimlere Uygun Değildir?",
     description:
-      "Hacamatın ne olduğu, yetki ve hijyen çerçevesi hakkında genel bilgi. Tanı veya sonuç vaadi değildir.",
+      "Hacamat nedir, nasıl uygulanır, kimlere uygulanmaz? GETAT kapsamında Yalova Merkez'de hekim değerlendirmesi, uygulama sonrası bakım ve sık sorulan sorular.",
   },
 };
 

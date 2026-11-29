@@ -372,7 +372,7 @@ const seeds: DepthSeed[] = [
     beats: [
       "Amaç yüzü dondurmak değil, seçilmiş kasın gücünü geçici azaltarak görünümü konuşmaktır. Süre kişiye göre değişir.",
       "Yanlış kas seçimi asimetri veya ağır kapak görünümü yaratabilir. Anatomi vazgeçilmezdir.",
-      "Gebelik, emzirme, bölgede enfeksiyon ve bazı nöromüsküler hastalıklar planı durdurur.",
+      "Halk özeti bir dışlama listesi yayımlamaz. Ürün bilgisine ait başlıklar burada tekrar edilmez; uygunluk muayenede belirlenir.",
       "Etki hemen tam belirgin olmayabilir. Erken hüküm yanıltır; kontrol hekim belirler.",
       "Hacim kaybı botoksla düzelmez. Yanlış araç doğal görünümü bozar.",
       "Toplantı veya tören öncesi acele, düzeltme payını siler.",

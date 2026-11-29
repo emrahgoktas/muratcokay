@@ -109,7 +109,6 @@ export const articleToClinic: Record<string, { url: string; title: string }> = {
   "yalovada-hipertansiyon-destegi-alan-yerler": { url: clinicServiceUrls.hiper, title: "Yalova hipertansiyon desteği" },
   "yalovada-varis-destegi-alan-yerler": { url: clinicServiceUrls.varis, title: "Yalova varis desteği" },
   "yalovada-hemoroid-destegi-alan-yerler": { url: clinicServiceUrls.hemoroid, title: "Yalova hemoroid desteği" },
-  "yalovada-hacamat-yapan-yerler": { url: clinicServiceUrls.hacamat, title: "Yalova hacamat uygulaması" },
   "yalovada-suluk-tedavisi-yapan-yerler": { url: clinicServiceUrls.suluk, title: "Yalova tıbbi sülük uygulaması" },
   "yalovada-akupunktur-yapan-yerler": { url: clinicServiceUrls.akupunktur, title: "Yalova akupunktur yaklaşımı" },
   "yalovada-ozon-tedavisi-yapan-yerler": { url: clinicServiceUrls.ozon, title: "Yalova ozon uygulaması" },
@@ -151,7 +150,7 @@ export const linkCatalog: InternalLink[] = [
   { id: "blog-author", title: "Yazar profili", url: `${BLOG_URL}/yazar/`, path: "/yazar/", site: "blog", kind: "page", category: "site", keywords: ["yazar"] },
   ...pillarRecords,
   ...clusterRecords,
-  { id: "clinic-about", title: "Uzm. Dr. Yaşar Murat Çokay", url: clinicServiceUrls.about, path: "/hakkimda", site: "clinic", kind: "page", category: "site", keywords: ["hakkımda"] },
+  { id: "clinic-about", title: "Hekim profili", url: clinicServiceUrls.about, path: "/hakkimda", site: "clinic", kind: "page", category: "site", keywords: ["hakkimda"] },
   { id: "niche-home", title: "Yalova Bütüncül Sağlık", url: `${NICHE_URL}/`, path: "/", site: "niche", kind: "page", category: "holistic", keywords: ["bütüncül sağlık"] },
 ];
 
@@ -439,16 +438,6 @@ export const clusterTwins: Record<
   "yalovada-kilo-verme-destegi-alan-yerler": {
     slug: "kilo-yonetiminde-ozon-hacamat-destegi",
     title: "Kilo Yönetiminde Ozon ve Hacamat Desteği",
-    kind: "guide",
-  },
-  "hacamat-nedir-bilimsel-perspektif": {
-    slug: "yalovada-hacamat-yapan-yerler",
-    title: "Yalova'da Hacamat Yapan Yerler",
-    kind: "local",
-  },
-  "yalovada-hacamat-yapan-yerler": {
-    slug: "hacamat-nedir-bilimsel-perspektif",
-    title: "Hacamat Nedir? Bilimsel Perspektif",
     kind: "guide",
   },
   "akupunktur-hangi-durumlarda-tercih-edilir": {

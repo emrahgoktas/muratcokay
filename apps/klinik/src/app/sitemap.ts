@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 
+import { contentReviewDate } from "@muratcokay/content";
+
 import {
   locationCatalog,
   serviceCatalog,
@@ -49,6 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...serviceCatalog.map((service) => ({
       url: `${siteUrl}/hizmetler/${service.slug}`,
+      lastModified: new Date(`${contentReviewDate}T00:00:00.000Z`),
       changeFrequency: "monthly" as const,
       priority: 0.8,
       images: [absoluteMediaUrl(siteUrl, mediaForService(service.slug))],

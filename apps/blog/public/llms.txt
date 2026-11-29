@@ -49,11 +49,11 @@ Her rehber 3000+ kelimelik ana kaynaktır; altında cluster yazılar ve SSS bulu
 - [Doğal Görünümlü Dolgu](https://www.yalovamedikalestetik.com.tr/yazilar/dogal-gorunumlu-dolgu-uygulamalari/): Anatomi, oran ve doğallık beklentisinin ne anlama geldiği.
 - [Saç Dökülmesinde Mezoterapi ve PRP](https://www.yalovamedikalestetik.com.tr/yazilar/sac-dokulmesinde-mezoterapi-prp/): Nedenlerin ayrılması ve destek yaklaşımlarının yeri.
 - [Yüz Lekeleri ve Matlık](https://www.yalovamedikalestetik.com.tr/yazilar/yuz-lekeleri-matlik-bilimsel-yaklasimlar/): Leke türü, güneş koruması ve gerçekçi beklenti.
-- [Botulinum Toksini Uygulaması: Kimler İçin Uygundur?](https://www.yalovamedikalestetik.com.tr/yazilar/botoks-kimler-icin-uygundur/): Uygunluk, dışlama ve dolgudan farkı.
+- [Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler](https://www.yalovamedikalestetik.com.tr/yazilar/botoks-kimler-icin-uygundur/): Uygunluk, uygulama öncesi yetki, ruhsat ve onam. Yer önerisi yoktur.
 
 ## GETAT yazıları
 
-- [Hacamat Nedir?](https://www.yalovamedikalestetik.com.tr/yazilar/hacamat-nedir-bilimsel-perspektif/): Tanım, adaylık, hijyen ve yasal çerçeve.
+- [Hacamat Nedir? Bilimsel Perspektif](https://www.yalovamedikalestetik.com.tr/yazilar/hacamat-nedir-bilimsel-perspektif/): Tanım, adaylık, hijyen ve yasal çerçeve. Eski «yapan yerler» adresi bu yazıya yönlenir.
 - [Akupunktur Hangi Durumlarda Tercih Edilir?](https://www.yalovamedikalestetik.com.tr/yazilar/akupunktur-hangi-durumlarda-tercih-edilir/): Kanıtın tanıya göre değişmesi ve ilaçlarla ilişki.
 - [Sülük Tedavisi: Modern Yorumu](https://www.yalovamedikalestetik.com.tr/yazilar/suluk-tedavisi-modern-yorumu/): Modern yorumun sınırı ve güvenlik.
 - [Ozon Tedavisinin Kullanım Alanları](https://www.yalovamedikalestetik.com.tr/yazilar/ozon-tedavisinin-kullanim-alanlari/): Uygulama yollarını karıştırmamak ve rıza.
@@ -84,7 +84,6 @@ Sıralama ve «en iyi» dili yoktur. Yazılar yer seçimi, yetki, hijyen ve NAP 
 - [Yalova'da Hipertansiyon Desteği Alan Yerler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-hipertansiyon-destegi-alan-yerler/)
 - [Yalova'da Varis Desteği Alan Yerler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-varis-destegi-alan-yerler/)
 - [Yalova'da Hemoroid Desteği Alan Yerler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-hemoroid-destegi-alan-yerler/)
-- [Yalova'da Hacamat Yapan Yerler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-hacamat-yapan-yerler/)
 - [Yalova'da Sülük Tedavisi Yapan Yerler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-suluk-tedavisi-yapan-yerler/)
 - [Yalova'da Akupunktur Yapan Yerler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-akupunktur-yapan-yerler/)
 - [Yalova'da Ozon Tedavisi Yapan Yerler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-ozon-tedavisi-yapan-yerler/)

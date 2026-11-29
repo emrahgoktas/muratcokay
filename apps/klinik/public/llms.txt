@@ -18,13 +18,13 @@
 
 ## Medikal estetik hizmetleri
 
-- [Botulinum Toksini Uygulaması](https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks): Botulinum toksini uygulamasının kapsamı, değerlendirme ve işlem süreci hakkında genel bilgi.
+- [Botulinum Toksini Uygulaması](https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks): Süreç, etki süresi, çene kası literatürü ve SSS. Sonuç vaadi yoktur.
 - [Dolgu ile Yüzde Hacimlendirme](https://www.uzmdrmuratcokay.com.tr/hizmetler/dolgu): Dolgu yöntemleri, yüz anatomisi ve hekim değerlendirme süreci.
 - [Sıvı Yüz Germe](https://www.uzmdrmuratcokay.com.tr/hizmetler/sivi-yuz-germe): Hacim oluşturmadan sıkılaşma hedefiyle planlanan yaklaşımın sınırları.
 - [Yüzde Matlık, Kırışıklık ve Leke Tedavisi](https://www.uzmdrmuratcokay.com.tr/hizmetler/yuzde-matlik-kirisiklik-leke-tedavisi): Cilt tonu, kırışıklık ve leke görünümüne yönelik seçenekler.
 - [Saç Dökülmesi Tedavisi](https://www.uzmdrmuratcokay.com.tr/hizmetler/sac-dokulmesi-tedavisi): Saç dökülmesinin olası nedenleri ve destek yaklaşımları.
 - [Mezoterapi](https://www.uzmdrmuratcokay.com.tr/hizmetler/mezoterapi): Uygulama içeriği, bölgesi ve kişisel gereksinimlere göre planlama.
-- [Cilt Altı (Subdermal) Lazer](https://www.uzmdrmuratcokay.com.tr/hizmetler/cilt-alti-subdermal-lazer): Cilt altı lazer uygulamasının kapsamı ve değerlendirme çerçevesi. Ticari cihaz adı bu başlıkta kullanılmaz.
+- [Cilt Altı (Subdermal) Lazer](https://www.uzmdrmuratcokay.com.tr/hizmetler/cilt-alti-subdermal-lazer): 1470 nm lif ile cilt altına verilen lazerin tanımı, yüzey lazerinden farkı ve kanıt sınırı. Ticari cihaz adı kullanılmaz.
 - [Lazer Uygulamaları](https://www.uzmdrmuratcokay.com.tr/hizmetler/lazer): Cilt tipi ve ele alınan duruma göre lazer planlaması.
 - [İp Askı](https://www.uzmdrmuratcokay.com.tr/hizmetler/ip-aski): Yüz anatomisi ve doku özelliklerine göre ip askı değerlendirmesi.
 
@@ -38,7 +38,7 @@
 - [Hipertansiyon Desteği](https://www.uzmdrmuratcokay.com.tr/hizmetler/hipertansiyon-destegi): Tansiyon izlemine eşlik eden risk ve yaşam biçimi değerlendirmesi.
 - [Varis Tedavisi Desteği](https://www.uzmdrmuratcokay.com.tr/hizmetler/varis-tedavisi-destegi): Dolaşım bulguları ve mevcut tedavi planıyla uyumlu destek.
 - [Hemoroid Tedavisi Desteği](https://www.uzmdrmuratcokay.com.tr/hizmetler/hemoroid-tedavisi-destegi): Yakınmaların uzmanlık değerlendirmesiyle ayrıştırılması.
-- [Hacamat](https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat): Kupa tedavisinin GETAT mevzuatı ve hekim değerlendirmesi çerçevesi.
+- [Hacamat](https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat): Kupa uygulamasının tanımı, bakanlık kılavuzundaki engeller ve izlem. Rehber: https://www.yalovamedikalestetik.com.tr/yazilar/hacamat-nedir-bilimsel-perspektif/
 - [Sülük Tedavisi](https://www.uzmdrmuratcokay.com.tr/hizmetler/suluk-tedavisi): Tıbbi sülük uygulamasının uygunluk, hijyen ve risk koşulları.
 - [Akupunktur](https://www.uzmdrmuratcokay.com.tr/hizmetler/akupunktur): Mevcut sağlık planına eşlik edebilecek tamamlayıcı yaklaşım.
 - [Ozon Tedavisi](https://www.uzmdrmuratcokay.com.tr/hizmetler/ozon-tedavisi): Ozon uygulamasının yöntemi ve tıbbi uygunluk değerlendirmesi.
