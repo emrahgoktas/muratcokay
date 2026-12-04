@@ -25,6 +25,10 @@ export const pillar = createPillar({
     "botulinum-toksini-sonrasi-dikkat",
     "dolgu-sonrasi-nelere-dikkat-edilir",
     "dolgu-kimlere-uygulanmaz",
+    "cilt-alti-lazer-sonrasi",
+    "ip-aski-etkisi-ne-kadar-surer",
+    "lazer-sonrasi-gunes",
+    "sacta-prp-kac-seans",
   ],
   introduction: [
     "Medikal estetik, yüz ve cilt görünümüne yönelik hekim değerlendirmesiyle planlanan uygulamaları kapsar. Yalova'da bu alana ilgi artarken bilgi kirliliği de artmıştır. Bu rehber, botoks, dolgu, sıvı yüz germe, leke-matlık yönetimi ve saç dökülmesi başlıklarını abartısız bir dille açıklar. Amaç, kişinin hekimle daha nitelikli soru sormasını sağlamaktır.",

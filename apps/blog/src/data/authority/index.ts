@@ -17,6 +17,7 @@ import {
 } from "./yalova-saglik";
 import { clusters as localPlaceClusters } from "./yalova-hizmet-yerleri";
 import { clusters as questionClusters } from "./estetik-sorular";
+import { clusters as questionClusters2 } from "./estetik-sorular-2";
 
 export const pillars = [
   applyExpansion(holisticPillar),
@@ -32,6 +33,7 @@ export const clusters = [
   ...yalovaClusters,
   ...localPlaceClusters,
   ...questionClusters,
+  ...questionClusters2,
 ].map(applyExpansion);
 
 export function getPillar(slug: string) {
