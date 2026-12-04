@@ -1,12 +1,14 @@
-import { doctor } from "@muratcokay/content";
+import { contentReviewDate, doctor } from "@muratcokay/content";
 
 import {
   locationCatalog,
   serviceCatalog,
   serviceCategories,
   serviceDetailTemplate,
+  serviceDocumentTitles,
   siteContent,
 } from "@/lib/content";
+import { serviceLongform } from "@/lib/service-longform";
 import {
   absoluteMediaUrl,
   mediaCatalog,
@@ -86,18 +88,15 @@ export function generatePhysicianSchema(): JsonLdNode {
   return {
     "@type": "Physician",
     "@id": schemaIds.physician,
-    name: siteContent.brand.name,
+    name: doctor.fullName,
+    honorificPrefix: doctor.honorificPrefix,
     url: `${siteUrl}/hakkimda`,
     image: absoluteMediaUrl(siteUrl, mediaCatalog.portrait),
     telephone: phone,
     email: siteContent.contact.email.display,
-    jobTitle: "Medikal Estetik ve GETAT Uzmanı",
+    jobTitle: doctor.jobTitle,
     description: doctor.biographyParagraphs.join(" "),
     address: postalAddress,
-    medicalSpecialty: [
-      "Medikal Estetik",
-      "Geleneksel ve Tamamlayıcı Tıp",
-    ],
     knowsAbout: [
       ...Object.values(serviceCategories),
       ...serviceCatalog.map((service) => service.baslik),
@@ -116,10 +115,11 @@ export function generatePersonSchema(): JsonLdNode {
   return {
     "@type": "Person",
     "@id": schemaIds.person,
-    name: siteContent.brand.name,
+    name: doctor.fullName,
+    honorificPrefix: doctor.honorificPrefix,
     url: `${siteUrl}/hakkimda`,
     image: absoluteMediaUrl(siteUrl, mediaCatalog.portrait),
-    jobTitle: "Uzm. Dr.",
+    jobTitle: doctor.jobTitle,
     description: doctor.biographyParagraphs.join(" "),
     alumniOf: {
       "@type": "EducationalOrganization",
@@ -197,6 +197,11 @@ export function generateMedicalProcedureSchema(hizmet: {
   kisaAciklama: string;
   path?: string;
   areaServed?: string;
+  bodyLocation?: string;
+  howPerformed?: string;
+  preparation?: string;
+  followup?: string;
+  contraindication?: string;
 }): JsonLdNode {
   const path = hizmet.path ?? `/hizmetler/${hizmet.slug}`;
   return {
@@ -207,7 +212,14 @@ export function generateMedicalProcedureSchema(hizmet: {
     url: new URL(path, siteUrl).toString(),
     procedureType: "https://schema.org/TherapeuticProcedure",
     howPerformed:
+      hizmet.howPerformed ??
       "Hekim değerlendirmesi, bilgilendirilmiş rıza ve kişiye özel planlama sonrasında uygulanır.",
+    ...(hizmet.bodyLocation ? { bodyLocation: hizmet.bodyLocation } : {}),
+    ...(hizmet.preparation ? { preparation: hizmet.preparation } : {}),
+    ...(hizmet.followup ? { followup: hizmet.followup } : {}),
+    ...(hizmet.contraindication
+      ? { contraindication: hizmet.contraindication }
+      : {}),
     provider: { "@id": schemaIds.physician },
     ...(hizmet.areaServed
       ? {
@@ -390,20 +402,68 @@ export function servicesIndexGraph(): JsonLdSchema {
   );
 }
 
+function healthWebPage(input: {
+  name: string;
+  description: string;
+  path: string;
+  dateModified?: string;
+}): JsonLdNode {
+  const modified = input.dateModified ?? contentReviewDate;
+  return {
+    "@type": "MedicalWebPage",
+    "@id": pageId(input.path, "webpage"),
+    name: input.name,
+    description: input.description,
+    url: new URL(input.path, siteUrl).toString(),
+    inLanguage: "tr-TR",
+    dateModified: modified,
+    lastReviewed: modified,
+    author: {
+      "@type": "Physician",
+      name: doctor.fullName,
+      honorificPrefix: doctor.honorificPrefix,
+      jobTitle: doctor.jobTitle,
+      url: `${siteUrl}/hakkimda`,
+    },
+    reviewedBy: { "@id": schemaIds.physician },
+  };
+}
+
 export function servicePageGraph(hizmet: {
   slug: string;
   baslik: string;
   kisaAciklama: string;
+  sonGuncelleme?: string;
 }): JsonLdSchema {
   const path = `/hizmetler/${hizmet.slug}`;
-  const faqs = serviceDetailTemplate.faqs.map((faq) => ({
-    question: faq.question,
-    answer: faq.answer.replace("{service}", hizmet.baslik),
-  }));
+  const longform =
+    hizmet.slug in serviceLongform
+      ? serviceLongform[hizmet.slug as keyof typeof serviceLongform]
+      : undefined;
+  const documentCopy =
+    serviceDocumentTitles[hizmet.slug as keyof typeof serviceDocumentTitles];
+  const faqs = longform
+    ? longform.faqs.map((faq) => ({
+        question: faq.question,
+        answer: faq.answer,
+      }))
+    : serviceDetailTemplate.faqs.map((faq) => ({
+        question: faq.question,
+        answer: faq.answer.replace("{service}", hizmet.baslik),
+      }));
   const media = mediaForService(hizmet.slug);
   return buildGraph(
     ...coreNodes(),
-    generateMedicalProcedureSchema(hizmet),
+    healthWebPage({
+      name: hizmet.baslik,
+      description: documentCopy?.description ?? hizmet.kisaAciklama,
+      path,
+      dateModified: hizmet.sonGuncelleme,
+    }),
+    generateMedicalProcedureSchema({
+      ...hizmet,
+      ...longform?.procedure,
+    }),
     generateFAQSchema(faqs, path),
     generateBreadcrumbSchema([
       { name: "Ana Sayfa", path: "/" },
@@ -428,6 +488,11 @@ export function serviceLocationPageGraph(input: {
   ];
   return buildGraph(
     ...coreNodes(),
+    healthWebPage({
+      name: `${input.location.name} ${input.service.baslik}`,
+      description: input.service.kisaAciklama,
+      path,
+    }),
     generateMedicalProcedureSchema({
       ...input.service,
       path,

@@ -233,6 +233,7 @@ const serviceMedia: Record<string, MediaId> = {
   "yuzde-matlik-kirisiklik-leke-tedavisi": "leke",
   "sac-dokulmesi-tedavisi": "sac",
   mezoterapi: "mezoterapi",
+  "cilt-alti-subdermal-lazer": "lazer",
   lazer: "lazer",
   "ip-aski": "ipAski",
   fibromiyalji: "fibromiyalji",

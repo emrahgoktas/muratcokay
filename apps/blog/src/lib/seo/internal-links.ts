@@ -94,7 +94,6 @@ export const articleToClinic: Record<string, { url: string; title: string }> = {
   "yalovadaki-saglik-kuruluslari-rehberi": { url: clinicServiceUrls.contact, title: "Klinik iletişim" },
   "yalovanin-termal-sulari-ve-saglik": { url: clinicServiceUrls.services, title: "Yalova bütüncül sağlık yaklaşımları" },
   "yalovada-butuncul-saglik-adresleri": { url: clinicServiceUrls.contact, title: "Klinik iletişim" },
-  "yalovada-botoks-yapan-yerler": { url: clinicServiceUrls.botoks, title: "Yalova botoks uygulaması" },
   "yalovada-dolgu-yapan-yerler": { url: clinicServiceUrls.dolgu, title: "Yalova dolgu uygulaması" },
   "yalovada-sivi-yuz-germe-yapan-yerler": { url: clinicServiceUrls.siviYuz, title: "Yalova sıvı yüz germe" },
   "yalovada-leke-tedavisi-yapan-yerler": { url: clinicServiceUrls.leke, title: "Yalova leke ve matlık yaklaşımı" },
@@ -110,7 +109,6 @@ export const articleToClinic: Record<string, { url: string; title: string }> = {
   "yalovada-hipertansiyon-destegi-alan-yerler": { url: clinicServiceUrls.hiper, title: "Yalova hipertansiyon desteği" },
   "yalovada-varis-destegi-alan-yerler": { url: clinicServiceUrls.varis, title: "Yalova varis desteği" },
   "yalovada-hemoroid-destegi-alan-yerler": { url: clinicServiceUrls.hemoroid, title: "Yalova hemoroid desteği" },
-  "yalovada-hacamat-yapan-yerler": { url: clinicServiceUrls.hacamat, title: "Yalova hacamat uygulaması" },
   "yalovada-suluk-tedavisi-yapan-yerler": { url: clinicServiceUrls.suluk, title: "Yalova tıbbi sülük uygulaması" },
   "yalovada-akupunktur-yapan-yerler": { url: clinicServiceUrls.akupunktur, title: "Yalova akupunktur yaklaşımı" },
   "yalovada-ozon-tedavisi-yapan-yerler": { url: clinicServiceUrls.ozon, title: "Yalova ozon uygulaması" },
@@ -152,7 +150,7 @@ export const linkCatalog: InternalLink[] = [
   { id: "blog-author", title: "Yazar profili", url: `${BLOG_URL}/yazar/`, path: "/yazar/", site: "blog", kind: "page", category: "site", keywords: ["yazar"] },
   ...pillarRecords,
   ...clusterRecords,
-  { id: "clinic-about", title: "Uzm. Dr. Yaşar Murat Çokay", url: clinicServiceUrls.about, path: "/hakkimda", site: "clinic", kind: "page", category: "site", keywords: ["hakkımda"] },
+  { id: "clinic-about", title: "Hekim profili", url: clinicServiceUrls.about, path: "/hakkimda", site: "clinic", kind: "page", category: "site", keywords: ["hakkimda"] },
   { id: "niche-home", title: "Yalova Bütüncül Sağlık", url: `${NICHE_URL}/`, path: "/", site: "niche", kind: "page", category: "holistic", keywords: ["bütüncül sağlık"] },
 ];
 
@@ -327,19 +325,9 @@ export const clusterTwins: Record<
   string,
   { slug: string; title: string; kind: "guide" | "local" }
 > = {
-  "botoks-kimler-icin-uygundur": {
-    slug: "yalovada-botoks-yapan-yerler",
-    title: "Yalova'da Botoks Yapan Yerler",
-    kind: "local",
-  },
-  "yalovada-botoks-yapan-yerler": {
-    slug: "botoks-kimler-icin-uygundur",
-    title: "Botoks: Kimler İçin Uygundur?",
-    kind: "guide",
-  },
   "dogal-gorunumlu-dolgu-uygulamalari": {
     slug: "yalovada-dolgu-yapan-yerler",
-    title: "Yalova'da Dolgu Yapan Yerler",
+    title: "Dolgu Uygulaması (Hyaluronik Asit): Öncesi Bilgiler",
     kind: "local",
   },
   "yalovada-dolgu-yapan-yerler": {
@@ -349,7 +337,7 @@ export const clusterTwins: Record<
   },
   "sivi-yuz-germe-hacim-vermeden-sikilasma": {
     slug: "yalovada-sivi-yuz-germe-yapan-yerler",
-    title: "Yalova'da Sıvı Yüz Germe Yapan Yerler",
+    title: "Sıvı Yüz Germe Nedir? Uygulama Öncesi Bilgiler",
     kind: "local",
   },
   "yalovada-sivi-yuz-germe-yapan-yerler": {
@@ -359,7 +347,7 @@ export const clusterTwins: Record<
   },
   "yuz-lekeleri-matlik-bilimsel-yaklasimlar": {
     slug: "yalovada-leke-tedavisi-yapan-yerler",
-    title: "Yalova'da Leke Tedavisi Yapan Yerler",
+    title: "Leke Görünümü: Uygulama Öncesi Bilinmesi Gerekenler",
     kind: "local",
   },
   "yalovada-leke-tedavisi-yapan-yerler": {
@@ -369,7 +357,7 @@ export const clusterTwins: Record<
   },
   "sac-dokulmesinde-mezoterapi-prp": {
     slug: "yalovada-sac-dokulmesi-tedavisi-yapan-yerler",
-    title: "Yalova'da Saç Dökülmesi Tedavisi Yapan Yerler",
+    title: "Saç Dökülmesi Desteği: Süreç ve Sık Sorular",
     kind: "local",
   },
   "yalovada-sac-dokulmesi-tedavisi-yapan-yerler": {
@@ -384,7 +372,7 @@ export const clusterTwins: Record<
   },
   "fibromiyalji-ile-yasam": {
     slug: "yalovada-fibromiyalji-tedavisi-yapan-yerler",
-    title: "Yalova'da Fibromiyalji Desteği Alan Yerler",
+    title: "Fibromiyalji Desteği: Bilgilendirme ve SSS",
     kind: "local",
   },
   "yalovada-fibromiyalji-tedavisi-yapan-yerler": {
@@ -394,7 +382,7 @@ export const clusterTwins: Record<
   },
   "kronik-yorgunluk-nedenleri-yonetimi": {
     slug: "yalovada-kronik-yorgunluk-destegi-alan-yerler",
-    title: "Yalova'da Kronik Yorgunluk Desteği Alan Yerler",
+    title: "Kronik Yorgunluk Desteği: Süreç ve SSS",
     kind: "local",
   },
   "yalovada-kronik-yorgunluk-destegi-alan-yerler": {
@@ -404,7 +392,7 @@ export const clusterTwins: Record<
   },
   "bel-fitiklarinda-tamamlayici-tip": {
     slug: "yalovada-bel-fitigi-destegi-alan-yerler",
-    title: "Yalova'da Bel Fıtığı Desteği Alan Yerler",
+    title: "Bel Fıtığı Desteği: Kimlere Uygulanır ve SSS",
     kind: "local",
   },
   "yalovada-bel-fitigi-destegi-alan-yerler": {
@@ -414,7 +402,7 @@ export const clusterTwins: Record<
   },
   "diyabet-hipertansiyon-butuncul-destek": {
     slug: "yalovada-diyabet-destegi-alan-yerler",
-    title: "Yalova'da Diyabet Yönetimi Desteği Alan Yerler",
+    title: "Diyabet Yönetimi Desteği: Bilgilendirme ve SSS",
     kind: "local",
   },
   "yalovada-diyabet-destegi-alan-yerler": {
@@ -429,7 +417,7 @@ export const clusterTwins: Record<
   },
   "varis-hemoroid-suluk-tedavisinin-yeri": {
     slug: "yalovada-varis-destegi-alan-yerler",
-    title: "Yalova'da Varis Desteği Alan Yerler",
+    title: "Varis Desteği: Kimlere Uygulanır, Süreç ve SSS",
     kind: "local",
   },
   "yalovada-varis-destegi-alan-yerler": {
@@ -444,7 +432,7 @@ export const clusterTwins: Record<
   },
   "kilo-yonetiminde-ozon-hacamat-destegi": {
     slug: "yalovada-kilo-verme-destegi-alan-yerler",
-    title: "Yalova'da Kilo Verme Desteği Alan Yerler",
+    title: "Kilo Verme Desteği Nedir? Süreç ve Bilgilendirme",
     kind: "local",
   },
   "yalovada-kilo-verme-destegi-alan-yerler": {
@@ -452,19 +440,9 @@ export const clusterTwins: Record<
     title: "Kilo Yönetiminde Ozon ve Hacamat Desteği",
     kind: "guide",
   },
-  "hacamat-nedir-bilimsel-perspektif": {
-    slug: "yalovada-hacamat-yapan-yerler",
-    title: "Yalova'da Hacamat Yapan Yerler",
-    kind: "local",
-  },
-  "yalovada-hacamat-yapan-yerler": {
-    slug: "hacamat-nedir-bilimsel-perspektif",
-    title: "Hacamat Nedir? Bilimsel Perspektif",
-    kind: "guide",
-  },
   "akupunktur-hangi-durumlarda-tercih-edilir": {
     slug: "yalovada-akupunktur-yapan-yerler",
-    title: "Yalova'da Akupunktur Yapan Yerler",
+    title: "Akupunktur Nedir? Uygulama Öncesi Bilinmesi Gerekenler",
     kind: "local",
   },
   "yalovada-akupunktur-yapan-yerler": {
@@ -474,7 +452,7 @@ export const clusterTwins: Record<
   },
   "suluk-tedavisi-modern-yorumu": {
     slug: "yalovada-suluk-tedavisi-yapan-yerler",
-    title: "Yalova'da Sülük Tedavisi Yapan Yerler",
+    title: "Tıbbi Sülük Uygulaması: Süreç ve Bilgilendirme",
     kind: "local",
   },
   "yalovada-suluk-tedavisi-yapan-yerler": {
@@ -484,7 +462,7 @@ export const clusterTwins: Record<
   },
   "ozon-tedavisinin-kullanim-alanlari": {
     slug: "yalovada-ozon-tedavisi-yapan-yerler",
-    title: "Yalova'da Ozon Tedavisi Yapan Yerler",
+    title: "Ozon Uygulaması: Kimlere Uygulanır, Süreç ve SSS",
     kind: "local",
   },
   "yalovada-ozon-tedavisi-yapan-yerler": {

@@ -1,3 +1,5 @@
+import { contentReviewDate } from "@muratcokay/content";
+
 import { commonSources, createCluster, createPillar } from "./compose";
 
 export const pillar = createPillar({
@@ -5,14 +7,13 @@ export const pillar = createPillar({
   title: "Medikal Estetik Rehberi",
   description:
     "Yalova'da botoks, dolgu, sıvı yüz germe, lazer, mezoterapi ve saç dökülmesi yaklaşımlarını bilimsel sınırlar ve etik bilgilendirme dilinde anlatan kapsamlı rehber.",
-  lastUpdated: "2026-10-06",
+  lastUpdated: contentReviewDate,
   clusterSlugs: [
     "sivi-yuz-germe-hacim-vermeden-sikilasma",
     "dogal-gorunumlu-dolgu-uygulamalari",
     "sac-dokulmesinde-mezoterapi-prp",
     "yuz-lekeleri-matlik-bilimsel-yaklasimlar",
     "botoks-kimler-icin-uygundur",
-    "yalovada-botoks-yapan-yerler",
     "yalovada-dolgu-yapan-yerler",
     "yalovada-sivi-yuz-germe-yapan-yerler",
     "yalovada-leke-tedavisi-yapan-yerler",
@@ -143,7 +144,7 @@ export const clusters = [
     category: "estetik",
     description:
       "Hacim artırmadan cilt kalitesi ve sıkılık görünümünü konuşan yaklaşımların kapsamı, adaylık ve sınırları.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["sıvı yüz germe", "cilt kalitesi"],
     introduction: [
       "Sıvı yüz germe ifadesi, cerrahi germenin yumuşak bir kopyası gibi anlaşılmamalıdır. Bu yazı, Yalova'da hacim vermeden sıkılaşma arayan kişilere yöntemin ne olduğunu ve ne olmadığını anlatır.",
@@ -240,7 +241,7 @@ export const clusters = [
     category: "estetik",
     description:
       "Yüz anatomisine saygılı, ölçülü dolgu planlaması, adaylık ölçütleri ve olası etkiler hakkında genel bilgi.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["dolgu", "yüz anatomisi"],
     introduction: [
       "Doğal görünümlü dolgu, daha fazla ürün kullanmak değil; yüzün kendi oranlarına saygı duymaktır. Bu yazı Yalova'daki okura planlama mantığını anlatır.",
@@ -337,7 +338,7 @@ export const clusters = [
     category: "estetik",
     description:
       "Saç dökülmesinin olası nedenleri ile mezoterapi ve PRP yaklaşımlarının değerlendirme sırası.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["saç dökülmesi", "mezoterapi", "PRP"],
     introduction: [
       "Saç dökülmesi tek nedenli değildir. Bu yazı, Yalova'da mezoterapi ve PRP duyan kişilere önce neden araştırmasının geldiğini anlatır.",
@@ -434,7 +435,7 @@ export const clusters = [
     category: "estetik",
     description:
       "Yüzde leke ve mat görünümün olası nedenleri, güneş koruması ve hekim değerlendirmesiyle konuşulan yaklaşımlar.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["yüz lekeleri", "matlık", "güneş"],
     introduction: [
       "Leke ve matlık, tek bir cilt tipinin sorunu değildir. Güneş, bariyer bozulması, hormonal dönem ve yaşlanma sık kesişir. Bu yazı Yalova'daki okura sıra öğretir: önce tür, sonra koruma, sonra işlem.",
@@ -526,12 +527,12 @@ export const clusters = [
   }),
   createCluster({
     slug: "botoks-kimler-icin-uygundur",
-    title: "Botoks: Kimler İçin Uygundur?",
+    title: "Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler",
     pillarSlug: "medikal-estetik",
     category: "estetik",
     description:
-      "Botulinum toksini uygulamalarında adaylık, uygun olmayan durumlar, beklenti ve Yalova'da değerlendirme süreci.",
-    lastUpdated: "2026-10-06",
+      "Botulinum toksini uygulaması kimlere uygundur, kimlere uygulanmaz, uygulama öncesinde neler sorulmalı? Bilimsel kaynaklarla bilgilendirme.",
+    lastUpdated: contentReviewDate,
     keywords: ["botoks", "mimik"],
     introduction: [
       "Botoks sözcüğü günlük dilde genelleşmiştir; tıbbi karşılığı ise belirli kas gruplarına yönelik geçici bir yaklaşımdır. Bu yazı, kimler için konuşulabileceğini ve kimler için ertelenmesi gerektiğini anlatır.",
@@ -550,7 +551,7 @@ export const clusters = [
         id: "uygunluk",
         title: "Uygunluk ve Dışlama",
         paragraphs: [
-          "Gebelik, emzirme, uygulama bölgesinde enfeksiyon, bazı nöromüsküler hastalıklar ve toksine duyarlılık öyküsü planı durdurabilir.",
+          "Bu yazının dayandığı halk özeti bir dışlama listesi yayımlamaz. Ürün bilgisine ait başlıklar burada tekrar edilmez. Uygunluk, muayenede belirlenir.",
           "Gerçekçi olmayan 'hiç çizgi kalmasın' beklentisi de adaylık açısından sorunludur. Yüzün hareketi kimliğin parçasıdır.",
         ],
       },
@@ -579,6 +580,16 @@ export const clusters = [
         ],
       },
       {
+        id: "uygulama-oncesi",
+        title: "Uygulama öncesi nelere dikkat edilmeli?",
+        paragraphs: [
+          "Uygulama bir hekim işidir. Türk Tabipleri Birliği meslek etiği kuralları, bilgilendirme ve aydınlatılmış onamı hekimin sorumluluğunda tutar. Kişi, işlemi kimin yapacağını ve muayenehanenin ruhsatlı bir sağlık kuruluşu olup olmadığını sorabilir.",
+          "Botulinum toksini içeren ürünler ilaçtır. Ruhsat durumu Türkiye İlaç ve Tıbbi Cihaz Kurumu kayıtlarından sorulur. Bu yazı belirli bir markayı önermez ve bir ürünün ruhsatlı olduğunu iddia etmez.",
+          "Onam, sürenin ve bildirilmiş etkilerin anlatılmasından sonra anlam taşır. Kaş arası çizgiler için yapılan plasebo kontrollü çalışmada etki birçok kişide 120. güne kadar izlenmiş, göz kapağı düşüklüğü toksin grubunda yüzde 5,4 oranında bildirilmiştir. Amerikan Dermatoloji Akademisi süreyi yaklaşık 3–4 ay olarak özetler. Bu rakamlar her kişide aynı sonucu göstermez.",
+          "Yazı bir yer önermez ve klinikleri karşılaştırmaz. Sağlık hizmetlerinde tanıtım kuralları üstünlük iddiasını, hasta yorumunu ve önce-sonra görselini bu tür metinlerin dışında bırakır. Kontrol gerekip gerekmediği, işlemi yapan hekimle konuşulur.",
+        ],
+      },
+      {
         id: "yazar",
         title: "Yazar Notu",
         paragraphs: [
@@ -587,7 +598,26 @@ export const clusters = [
         ],
       },
     ],
-    sources: [commonSources.aadAging, commonSources.ttbEstetik, commonSources.ttbEtik],
+    sources: [
+      commonSources.ttbEtik,
+      commonSources.saglikBakanligiTanitim,
+      {
+        title: "Botulinum toxin therapy: Overview",
+        publisher: "American Academy of Dermatology",
+        url: "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-overview",
+      },
+      {
+        title:
+          "A multicenter, double-blind, randomized, placebo-controlled study of botulinum toxin type A for glabellar lines",
+        publisher: "PubMed",
+        url: "https://pubmed.ncbi.nlm.nih.gov/12063480/",
+      },
+      {
+        title: "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
+        publisher: "T.C. Sağlık Bakanlığı",
+        url: "https://www.titck.gov.tr/",
+      },
+    ],
     faqs: [
       {
         question: "Botoks kalıcı mıdır?",

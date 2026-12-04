@@ -18,6 +18,7 @@ interface Props {
   datePublished?: string;
   dateModified?: string;
   section?: string;
+  exactTitle?: boolean;
 }
 
 const {
@@ -29,8 +30,10 @@ const {
   datePublished,
   dateModified,
   section,
+  exactTitle = false,
 } = Astro.props;
-const pageTitle = title ? `${title} | ${site.brandShort}` : site.name;
+const pageTitle =
+  title && exactTitle ? title : title ? `${title} | ${site.brandShort}` : site.name;
 const canonical = new URL(canonicalPath ?? Astro.url.pathname, site.url);
 const pageMedia = mediaForPath(Astro.url.pathname)[0] ?? mediaCatalog.hero;
 const ogImage = new URL(pageMedia.publicPath, site.url);

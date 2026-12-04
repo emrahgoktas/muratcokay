@@ -1,6 +1,6 @@
-# Uzm. Dr. Yaşar Murat Çokay — Yalova
+# Uzman Doktor Yaşar Murat Çokay — Yalova
 
-> Yalova Merkez'de medikal estetik ve Geleneksel ve Tamamlayıcı Tıp (GETAT) uzmanı. Siteler genel bilgilendirme içindir; tanı, kişiye özel tavsiye veya sonuç vaadi değildir.
+> Yalova Merkez'de medikal estetik ve Geleneksel ve Tamamlayıcı Tıp (GETAT) uygulamaları yapan hekim: Uzm. Dr. Yaşar Murat Çokay. Siteler genel bilgilendirme içindir; tanı, kişiye özel tavsiye veya sonuç vaadi değildir.
 
 - Site: https://www.uzmdrmuratcokay.com.tr
 - Hakkımda: https://www.uzmdrmuratcokay.com.tr/hakkimda
@@ -18,12 +18,13 @@
 
 ## Medikal estetik hizmetleri
 
-- [Botoks Uygulaması](https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks): Botulinum toksini uygulamalarının kapsamı, değerlendirme ve işlem süreci hakkında genel bilgi.
+- [Botulinum Toksini Uygulaması](https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks): Süreç, etki süresi, çene kası literatürü ve SSS. Sonuç vaadi yoktur.
 - [Dolgu ile Yüzde Hacimlendirme](https://www.uzmdrmuratcokay.com.tr/hizmetler/dolgu): Dolgu yöntemleri, yüz anatomisi ve hekim değerlendirme süreci.
 - [Sıvı Yüz Germe](https://www.uzmdrmuratcokay.com.tr/hizmetler/sivi-yuz-germe): Hacim oluşturmadan sıkılaşma hedefiyle planlanan yaklaşımın sınırları.
 - [Yüzde Matlık, Kırışıklık ve Leke Tedavisi](https://www.uzmdrmuratcokay.com.tr/hizmetler/yuzde-matlik-kirisiklik-leke-tedavisi): Cilt tonu, kırışıklık ve leke görünümüne yönelik seçenekler.
 - [Saç Dökülmesi Tedavisi](https://www.uzmdrmuratcokay.com.tr/hizmetler/sac-dokulmesi-tedavisi): Saç dökülmesinin olası nedenleri ve destek yaklaşımları.
 - [Mezoterapi](https://www.uzmdrmuratcokay.com.tr/hizmetler/mezoterapi): Uygulama içeriği, bölgesi ve kişisel gereksinimlere göre planlama.
+- [Cilt Altı (Subdermal) Lazer](https://www.uzmdrmuratcokay.com.tr/hizmetler/cilt-alti-subdermal-lazer): 1470 nm lif ile cilt altına verilen lazerin tanımı, yüzey lazerinden farkı ve kanıt sınırı. Ticari cihaz adı kullanılmaz.
 - [Lazer Uygulamaları](https://www.uzmdrmuratcokay.com.tr/hizmetler/lazer): Cilt tipi ve ele alınan duruma göre lazer planlaması.
 - [İp Askı](https://www.uzmdrmuratcokay.com.tr/hizmetler/ip-aski): Yüz anatomisi ve doku özelliklerine göre ip askı değerlendirmesi.
 
@@ -37,7 +38,7 @@
 - [Hipertansiyon Desteği](https://www.uzmdrmuratcokay.com.tr/hizmetler/hipertansiyon-destegi): Tansiyon izlemine eşlik eden risk ve yaşam biçimi değerlendirmesi.
 - [Varis Tedavisi Desteği](https://www.uzmdrmuratcokay.com.tr/hizmetler/varis-tedavisi-destegi): Dolaşım bulguları ve mevcut tedavi planıyla uyumlu destek.
 - [Hemoroid Tedavisi Desteği](https://www.uzmdrmuratcokay.com.tr/hizmetler/hemoroid-tedavisi-destegi): Yakınmaların uzmanlık değerlendirmesiyle ayrıştırılması.
-- [Hacamat](https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat): Kupa tedavisinin GETAT mevzuatı ve hekim değerlendirmesi çerçevesi.
+- [Hacamat](https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat): Kupa uygulamasının tanımı, bakanlık kılavuzundaki engeller ve izlem. Rehber: https://www.yalovamedikalestetik.com.tr/yazilar/hacamat-nedir-bilimsel-perspektif/
 - [Sülük Tedavisi](https://www.uzmdrmuratcokay.com.tr/hizmetler/suluk-tedavisi): Tıbbi sülük uygulamasının uygunluk, hijyen ve risk koşulları.
 - [Akupunktur](https://www.uzmdrmuratcokay.com.tr/hizmetler/akupunktur): Mevcut sağlık planına eşlik edebilecek tamamlayıcı yaklaşım.
 - [Ozon Tedavisi](https://www.uzmdrmuratcokay.com.tr/hizmetler/ozon-tedavisi): Ozon uygulamasının yöntemi ve tıbbi uygunluk değerlendirmesi.
@@ -55,7 +56,7 @@ Klinik Yalova Merkez'dedir. Aşağıdaki sayfalar ilçe/bölge ulaşımı ve ran
 - [Orhangazi](https://www.uzmdrmuratcokay.com.tr/bolgeler/orhangazi): Bursa sınırından Yalova Merkez'e bölgesel ulaşım.
 - [Gemlik](https://www.uzmdrmuratcokay.com.tr/bolgeler/gemlik): Orhangazi bağlantısı üzerinden şehirler arası planlama.
 
-Hizmet + bölge birleşik sayfalar `/hizmetler/{hizmet-slug}/{ilce-slug}` kalıbındadır. Örnek: [Çınarcık botoks](https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks/cinarcik).
+İlçe ulaşımı [bölge sayfalarında](https://www.uzmdrmuratcokay.com.tr/bolgeler) anlatılır. Eski `/hizmetler/{hizmet}/{ilçe}` kopyaları ilgili hizmet sayfasına yönlenir.
 
 ## Sık sorulan sorular
 
@@ -74,7 +75,7 @@ Bölge sayfalarında ulaşım ve randevu SSS'si vardır. Ayrıntı ilgili sayfad
 
 1. Bu klinik sitesi varlık, hizmet ve randevu kapısıdır.
 2. Bilgi niyeti (nedir, kimler için, bilimsel sınır) blogdadır: https://www.yalovamedikalestetik.com.tr/rehberler/
-3. «Yalova'da … yapan yerler» blog yerel kümelerindedir; sıralama yoktur.
+3. uygulama öncesi bilgilendirme blog yerel kümelerindedir; sıralama yoktur.
 4. Bütüncül arama niş sitededir: https://www.yalovabutunculsaglik.com.tr
 5. NAP: Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA
 

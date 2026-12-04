@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./target-h1": "./src/target-h1.ts"
   },
   "dependencies": {
     "@muratcokay/content": "workspace:*"

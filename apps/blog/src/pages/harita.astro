@@ -1,5 +1,8 @@
 ---
+import { doctor } from "@muratcokay/content";
+
 import Breadcrumb from "../components/Breadcrumb.astro";
+import CrossSiteLink from "../components/CrossSiteLink.astro";
 import PillarTile from "../components/PillarTile.astro";
 import RelatedContent from "../components/RelatedContent.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
@@ -43,23 +46,23 @@ const description =
           <article class="guide-card">
             <span class="badge">Klinik</span>
             <h2>
-              <a href={site.sites.klinik}>{site.authorName}</a>
+              <CrossSiteLink href={site.sites.klinik} label={doctor.name} />
             </h2>
             <p>
               Varlık, hizmet ve randevu kapısı. NAP: {site.contact.address}
             </p>
-            <a href={`${site.sites.klinik}/hizmetler`}>Hizmetler →</a>
+            <CrossSiteLink href={`${site.sites.klinik}/hizmetler`} label="Klinik hizmetleri" />
           </article>
           <article class="guide-card">
             <span class="badge">Niş</span>
             <h2>
-              <a href={site.sites.nis}>Yalova bütüncül sağlık</a>
+              <CrossSiteLink href={site.sites.nis} label={doctor.name} />
             </h2>
             <p>
               Fibromiyalji, yorgunluk ve metabolik destek aramalarını toplar;
               derin yazıya blogda devam eder.
             </p>
-            <a href={site.sites.nis}>Niş siteye geç →</a>
+            <CrossSiteLink href={site.sites.nis} label={doctor.name} />
           </article>
         </div>
 

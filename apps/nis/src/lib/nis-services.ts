@@ -1,10 +1,10 @@
-import { sites } from "@muratcokay/content";
+import { contentReviewDate, sites } from "@muratcokay/content";
 
 /**
  * Niş site hizmet sayfaları — özgün bütüncül odak metinleri.
  * Klinik ile aynı hizmet slug’larında canonical klinik URL’sine işaret eder.
  */
-export const nisServicePages = [
+const nisServicePageBase = [
   {
     slug: "fibromiyalji",
     title: "Yalova’da Fibromiyalji Destek Değerlendirmesi",
@@ -102,6 +102,11 @@ export const nisServicePages = [
     canonicalToKlinik: true,
   },
 ] as const;
+
+export const nisServicePages = nisServicePageBase.map((page) => ({
+  ...page,
+  sonGuncelleme: contentReviewDate,
+}));
 
 export type NisServicePage = (typeof nisServicePages)[number];
 

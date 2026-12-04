@@ -1,5 +1,8 @@
 ---
+import { doctor } from "@muratcokay/content";
+
 import MediaFrame from "./MediaFrame.astro";
+import CrossSiteLink from "./CrossSiteLink.astro";
 import { pillars } from "../data/authority";
 import { site } from "../data/site";
 import { mediaCatalog } from "../lib/media";
@@ -50,15 +53,15 @@ const year = new Date().getFullYear();
       </nav>
       <nav aria-label="Klinik siteleri">
         <p class="kicker">Klinik</p>
-        <a href={`${site.sites.klinik}/iletisim`}>Klinik iletişim</a>
-        <a href={`${site.sites.klinik}/hakkimda`}>Hekim profili</a>
-        <a href={site.sites.nis}>Yalova bütüncül sağlık</a>
+        <CrossSiteLink href={`${site.sites.klinik}/iletisim`} label="Klinik iletişim" />
+        <CrossSiteLink href={`${site.sites.klinik}/hakkimda`} label="Hekim profili" />
+        <CrossSiteLink href={site.sites.nis} label={doctor.name} />
       </nav>
       <div>
         <p class="kicker">İletişim</p>
         <p>{site.contact.workingHours}</p>
         <a href={site.contact.email.href}>{site.contact.email.display}</a>
-        <a href={`${site.sites.klinik}/iletisim`}>Randevu klinik sitesinde</a>
+        <CrossSiteLink href={`${site.sites.klinik}/iletisim`} label="İletişim ve randevu talebi" />
       </div>
     </div>
 

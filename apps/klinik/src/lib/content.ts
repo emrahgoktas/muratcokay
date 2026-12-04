@@ -30,20 +30,40 @@ export const kaynaklar: Record<ServiceSlug, readonly BilimselKaynak[]> = {
         "A multicenter, double-blind, randomized, placebo-controlled study of botulinum toxin type A for glabellar lines",
       yil: "2002",
       yayin: "Journal of the American Academy of Dermatology / PubMed",
-      url: "https://pubmed.ncbi.nlm.nih.gov/12063483/",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12063480/",
     },
     {
       baslik:
         "Global Aesthetics Consensus: Botulinum Toxin Type A — evidence-based review",
       yil: "2016",
       yayin: "Plastic and Reconstructive Surgery / PubMed",
-      url: "https://pubmed.ncbi.nlm.nih.gov/26910686/",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26910696/",
     },
     {
-      baslik: "Botulinum toxin",
+      baslik: "Botulinum toxin overview",
       yil: "2024",
       yayin: "American Academy of Dermatology",
-      url: "https://www.aad.org/public/cosmetic/injectables/botulinum-toxin",
+      url: "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-overview",
+    },
+    {
+      baslik:
+        "Botulinum toxin type A injections for masticatory muscles hypertrophy: a systematic review",
+      yil: "2022",
+      yayin: "Journal of Cranio-Maxillofacial Surgery / PubMed",
+      url: "https://pubmed.ncbi.nlm.nih.gov/34620536/",
+    },
+    {
+      baslik: "Botulinum toxin for masseter hypertrophy",
+      yil: "2013",
+      yayin: "Cochrane Database of Systematic Reviews / PubMed",
+      url: "https://pubmed.ncbi.nlm.nih.gov/24018587/",
+    },
+    {
+      baslik:
+        "Treatment of glabellar lines with onabotulinumtoxinA: development, insights, and impact",
+      yil: "2023",
+      yayin: "Medicine / PubMed",
+      url: "https://pubmed.ncbi.nlm.nih.gov/37499082/",
     },
   ],
   dolgu: [
@@ -144,6 +164,27 @@ export const kaynaklar: Record<ServiceSlug, readonly BilimselKaynak[]> = {
       yil: "2012",
       yayin: "Türk Tabipleri Birliği",
       url: "https://www.ttb.org.tr/kollar/hukuk/mevzuat",
+    },
+  ],
+  "cilt-alti-subdermal-lazer": [
+    {
+      baslik:
+        "Intralesional 1470 nm diode laser for dermatological aesthetic conditions: a systematic review",
+      yil: "2024",
+      yayin: "Aesthetic Plastic Surgery / PubMed",
+      url: "https://pubmed.ncbi.nlm.nih.gov/38886198/",
+    },
+    {
+      baslik: "Subdermal laser in aesthetics: a scoping review",
+      yil: "2025",
+      yayin: "PubMed",
+      url: "https://pubmed.ncbi.nlm.nih.gov/40116960/",
+    },
+    {
+      baslik: "Laser treatment overview",
+      yil: "2024",
+      yayin: "American Academy of Dermatology",
+      url: "https://www.aad.org/public/cosmetic/younger-looking/lasers-lights-overview",
     },
   ],
   lazer: [
@@ -366,6 +407,12 @@ export const kaynaklar: Record<ServiceSlug, readonly BilimselKaynak[]> = {
       yayin: "PLOS ONE / PubMed",
       url: "https://pubmed.ncbi.nlm.nih.gov/22389674/",
     },
+    {
+      baslik: "Cupping Therapy Guideline",
+      yil: "2025",
+      yayin: "T.C. Sağlık Bakanlığı",
+      url: "https://dosyamerkez.saglik.gov.tr/Eklenti/51980/0/kupauygkilavuzukitapeng18092025pdf.pdf",
+    },
   ],
   "suluk-tedavisi": [
     {
@@ -465,6 +512,12 @@ export const serviceSituations: Record<ServiceSlug, readonly string[]> = {
     "Saçlı deriye yönelik destek planlaması",
     "Uygulama bölgesine özgü ihtiyaçların belirlenmesi",
     "Tamamlayıcı bakım seçeneklerinin değerlendirilmesi",
+  ],
+  "cilt-alti-subdermal-lazer": [
+    "Cilt altı lazer uygulamasına uygunluğun değerlendirilmesi",
+    "Cilt yapısı ve uygulama bölgesinin incelenmesi",
+    "Güneş maruziyeti ve cilt tipinin ele alınması",
+    "İşlem sonrası izlemin hekim tarafından planlanması",
   ],
   lazer: [
     "Cilt tipi ve uygulama alanının değerlendirilmesi",
@@ -579,6 +632,10 @@ export const serviceBlogLinks: Record<
   mezoterapi: {
     url: "https://www.yalovamedikalestetik.com.tr/yazilar/sac-dokulmesinde-mezoterapi-ve-prp/",
     anchor: "Yalova mezoterapi ve PRP yaklaşımları",
+  },
+  "cilt-alti-subdermal-lazer": {
+    url: "https://www.yalovamedikalestetik.com.tr/rehberler/medikal-estetik/",
+    anchor: "Medikal Estetik Rehberi",
   },
   lazer: {
     url: "https://www.yalovamedikalestetik.com.tr/yazilar/yuzde-leke-ve-matlik-icin-bilimsel-yaklasimlar/",
@@ -1072,10 +1129,48 @@ export const serviceLocationPageContent = {
     "Bu içerik genel bilgilendirme amaçlıdır; kişiye özel tıbbi tavsiye veya sonuç vaadi değildir.",
 } as const;
 
+export const serviceDocumentTitles: Partial<
+  Record<
+    ServiceSlug,
+    { title: string; description: string; metaTitle?: string }
+  >
+> = {
+  botoks: {
+    title: "Botulinum Toksini Uygulaması",
+    metaTitle: "Botulinum Toksini (Botoks) Uygulaması Yalova: Süreç ve SSS",
+    description:
+      "Botulinum toksini uygulaması nedir, hangi bölgelerde değerlendirilir, etkisi ne kadar sürer, kimlere uygulanmaz? Yalova Merkez'de hekim değerlendirmesi ve SSS.",
+  },
+  "cilt-alti-subdermal-lazer": {
+    title: "Cilt Altı (Subdermal) Lazer",
+    metaTitle: "Cilt Altı (Subdermal) Lazer Uygulaması Yalova: Nedir, SSS",
+    description:
+      "Cilt altı subdermal lazer uygulaması nedir, yüzey lazerlerinden farkı nedir, hangi bölgelerde değerlendirilir, kimlere uygulanmaz? Bilgilendirme ve SSS.",
+  },
+  "ozon-tedavisi": {
+    title: "Ozon Tedavisi Nedir?",
+    metaTitle: "Ozon Tedavisi Yalova: Nasıl Uygulanır, Kimlere Uygundur?",
+    description:
+      "Ozon tedavisi nedir, hangi yöntemlerle uygulanır, kimlere uygulanmaz? GETAT kapsamında Yalova Merkez'de hekim değerlendirmesi ve sık sorulan sorular.",
+  },
+  akupunktur: {
+    title: "Akupunktur Nedir?",
+    metaTitle: "Akupunktur Yalova: Nasıl Yapılır, Seans Süreci ve SSS",
+    description:
+      "Akupunktur nedir, bir seans nasıl ilerler, kimler için uygun değildir? GETAT kapsamında Yalova Merkez'de hekim değerlendirmesi ve sık sorulan sorular.",
+  },
+  hacamat: {
+    title: "Hacamat Nedir?",
+    metaTitle: "Hacamat Yalova: Nasıl Yapılır, Kimlere Uygun Değildir?",
+    description:
+      "Hacamat nedir, nasıl uygulanır, kimlere uygulanmaz? GETAT kapsamında Yalova Merkez'de hekim değerlendirmesi, uygulama sonrası bakım ve sık sorulan sorular.",
+  },
+};
+
 export const siteContent = {
   brand: {
-    name: "Uzm. Dr. Yaşar Murat Çokay",
-    siteName: "Uzm. Dr. Yaşar Murat Çokay",
+    name: doctor.name,
+    siteName: doctor.name,
     domain: "uzmdrmuratcokay.com.tr",
     tagline: "Medikal Estetik & Bütüncül Sağlık",
     biography: doctor.biographyParagraphs.join(" "),
@@ -1123,8 +1218,7 @@ export const siteContent = {
     mainNavigation: "Ana menü",
     quickContact: "Hızlı iletişim",
     openMenu: "Menüyü aç",
-    doctorPhotoPlaceholder:
-      "Yalova medikal estetik ve GETAT uzmanı Uzm. Dr. Yaşar Murat Çokay",
+    doctorPhotoPlaceholder: doctor.nameLong,
   },
   actions: {
     appointment: "Randevu Al",
@@ -1273,11 +1367,11 @@ export const siteContent = {
       },
     },
     about: {
-      title: "Uzm. Dr. Yaşar Murat Çokay Hakkında",
+      title: doctor.nameLong,
       seo: {
-        title: "Hakkımda",
+        title: doctor.nameLong,
         description:
-          "Uzm. Dr. Yaşar Murat Çokay'ın iş yeri hekimliği, medikal estetik ve GETAT geçmişi.",
+          "Uzman Doktor Yaşar Murat Çokay'ın mesleki geçmişi ve Yalova Merkez muayenehanesi hakkında bilgi. Sertifika, uzmanlık dalı unvanı değildir.",
       },
       introduction: doctor.biographyParagraphs[0],
       detail: doctor.biographyParagraphs.slice(1).join(" "),

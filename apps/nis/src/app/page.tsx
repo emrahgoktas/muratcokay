@@ -1,5 +1,12 @@
-import { contact, doctor } from "@muratcokay/content";
-import { ButtonLink } from "@muratcokay/ui";
+import {
+  contact,
+  crossSiteRel,
+  doctor,
+  neutralBrandAnchor,
+  sites,
+} from "@muratcokay/content";
+import { targetH1 } from "@muratcokay/seo/target-h1";
+import { ButtonLink, CrossSiteLink } from "@muratcokay/ui";
 
 import { ClinicMap } from "@/components/clinic-map";
 import { ContactForm } from "@/components/contact-form";
@@ -217,12 +224,20 @@ export default function HomePage() {
                 >
                   {links ? (
                     <div className="mt-auto grid gap-2 pt-5 text-sm font-semibold">
-                      <a href={links.clinic.url} className="text-primary">
-                        {links.clinic.anchor} →
-                      </a>
-                      <a href={links.blog.url} className="text-secondary">
-                        {links.blog.anchor} →
-                      </a>
+                      <CrossSiteLink
+                        href={links.clinic.url}
+                        currentSite={sites.nis}
+                        className="text-primary"
+                      >
+                        {`${links.clinic.anchor} →`}
+                      </CrossSiteLink>
+                      <CrossSiteLink
+                        href={links.blog.url}
+                        currentSite={sites.nis}
+                        className="text-secondary"
+                      >
+                        {`${links.blog.anchor} →`}
+                      </CrossSiteLink>
                     </div>
                   ) : null}
                 </PhotoCard>
@@ -267,8 +282,20 @@ export default function HomePage() {
                     </p>
                     {links ? (
                       <div className="mt-5 grid gap-2 text-sm font-semibold text-[#f3e6d0]">
-                        <a href={links.clinic.url}>{links.clinic.anchor} →</a>
-                        <a href={links.blog.url}>{links.blog.anchor} →</a>
+                        <CrossSiteLink
+                          href={links.clinic.url}
+                          currentSite={sites.nis}
+                          literal
+                        >
+                          {targetH1(links.clinic.url) ?? links.clinic.anchor}
+                        </CrossSiteLink>
+                        <CrossSiteLink
+                          href={links.blog.url}
+                          currentSite={sites.nis}
+                          literal
+                        >
+                          {targetH1(links.blog.url) ?? links.blog.anchor}
+                        </CrossSiteLink>
                       </div>
                     ) : null}
                   </div>
@@ -463,6 +490,7 @@ export default function HomePage() {
               <a
                 key={item.href}
                 href={item.href}
+                rel={crossSiteRel(item.href, sites.nis)}
                 className="group relative min-h-56 overflow-hidden rounded-[1.6rem] no-underline"
               >
                 <MediaImage
@@ -477,7 +505,7 @@ export default function HomePage() {
                   {item.note}
                 </span>
                 <span className="absolute inset-x-5 bottom-5 font-serif text-2xl leading-tight font-medium text-white">
-                  {item.title} →
+                  {neutralBrandAnchor(item.title, item.href)} →
                 </span>
               </a>
             ))}

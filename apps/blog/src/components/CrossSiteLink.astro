@@ -1,0 +1,17 @@
+---
+import { crossSiteRel, neutralBrandAnchor } from "@muratcokay/content";
+
+import { site } from "../data/site";
+
+interface Props {
+  href: string;
+  label?: string;
+  class?: string;
+}
+
+const { href, label, class: className } = Astro.props;
+const rel = crossSiteRel(href, site.url);
+const text = label ? neutralBrandAnchor(label, href) : undefined;
+---
+
+<a href={href} rel={rel} class={className}>{text ?? <slot />}</a>

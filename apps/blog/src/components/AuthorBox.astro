@@ -1,10 +1,11 @@
 ---
 import { site } from "../data/site";
+import CrossSiteLink from "./CrossSiteLink.astro";
 ---
 
 <aside class="author-box" aria-labelledby="author-box-title">
   <h2 id="author-box-title">Yazar ve Yasal Bilgilendirme</h2>
   <p>{site.authorText}</p>
   <a href="/yazar/">Yazar profili →</a>
-  <a href={site.authorProfile.url}>{site.authorProfile.label} →</a>
+  <CrossSiteLink href={site.authorProfile.url} label={site.authorProfile.label} />
 </aside>

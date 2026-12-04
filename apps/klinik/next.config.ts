@@ -4,7 +4,10 @@ import { fileURLToPath } from "node:url";
 
 import type { NextConfig } from "next";
 
-import { siteContent } from "./src/lib/content";
+import {
+  serviceLocationCombinations,
+  siteContent,
+} from "./src/lib/content";
 import {
   htmlCacheControl,
   securityHeaders,
@@ -57,6 +60,26 @@ const nextConfig: NextConfig = {
     imageSizes: [48, 96, 160, 320],
     qualities: [60, 80],
     minimumCacheTTL: 60 * 60 * 24 * 365,
+  },
+  async redirects() {
+    const districtCopies = serviceLocationCombinations.map((item) => ({
+      source: `/hizmetler/${item.servicePathSlug}/${item.locationSlug}`,
+      destination: `/hizmetler/${item.serviceSlug}`,
+      statusCode: 301 as const,
+    }));
+    return [
+      {
+        source: "/endolift",
+        destination: "/hizmetler/cilt-alti-subdermal-lazer",
+        statusCode: 301 as const,
+      },
+      {
+        source: "/hizmetler/endolift",
+        destination: "/hizmetler/cilt-alti-subdermal-lazer",
+        statusCode: 301 as const,
+      },
+      ...districtCopies,
+    ];
   },
   async headers() {
     return [

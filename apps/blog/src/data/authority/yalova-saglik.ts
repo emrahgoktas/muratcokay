@@ -1,3 +1,5 @@
+import { contentReviewDate } from "@muratcokay/content";
+
 import { commonSources, createCluster, createPillar } from "./compose";
 
 export const pillar = createPillar({
@@ -5,7 +7,7 @@ export const pillar = createPillar({
   title: "Yalova Sağlık Rehberi",
   description:
     "Yalova'da sağlık turizmi, kamu-özel kuruluş haritası, termal sular ve bütüncül sağlık adreslerini abartısız bir dille anlatan yerel rehber.",
-  lastUpdated: "2026-10-06",
+  lastUpdated: contentReviewDate,
   clusterSlugs: [
     "yalovada-saglik-turizmi",
     "yalovadaki-saglik-kuruluslari-rehberi",
@@ -141,7 +143,7 @@ export const clusters = [
     category: "yalova-saglik",
     description:
       "Yalova'ya sağlık amacıyla gelenler için konaklama, değerlendirme, izlem ve yasal çerçevenin sakin anlatımı.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["sağlık turizmi", "Yalova"],
     introduction: [
       "Yalova'da sağlık turizmi, termal kimlik ve büyük kentlere yakınlık nedeniyle konuşulur. Bu yazı paket tatil satmaz; kişinin yola çıkmadan önce sorması gerekenleri sıralar.",
@@ -238,7 +240,7 @@ export const clusters = [
     category: "yalova-saglik",
     description:
       "Yalova'da kamu, aile hekimliği, acil ve özel muayenehane türlerinin işlevini anlatan, ezber liste vaat etmeyen rehber.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["sağlık kuruluşları", "Yalova hastane"],
     introduction: [
       "Kuruluş rehberi, telefon ezberletmek için değil; doğru kapıyı seçmek için yazılır. Yalova'da kamu hastanesi, ASM, acil ve özel ortamlar farklı işler görür.",
@@ -335,7 +337,7 @@ export const clusters = [
     category: "yalova-saglik",
     description:
       "Yalova termal sularının konfor bağlamı, kimler için dikkat gerektiği ve GETAT ile karıştırılmaması.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["termal su", "Yalova Termal"],
     introduction: [
       "Yalova'nın termal suları kent kimliğinin parçasıdır. Sağlık anlatısında konfor ve gevşeme bağlamı kurulabilir; tanı ve tedavi garantisi kurulamaz.",
@@ -432,7 +434,7 @@ export const clusters = [
     category: "yalova-saglik",
     description:
       "Yalova'da bütüncül yaklaşımı konuşan hekimlik ortamının ne olduğu, ne olmadığı ve kamu izlemiyle ilişkisi.",
-    lastUpdated: "2026-10-06",
+    lastUpdated: contentReviewDate,
     keywords: ["bütüncül sağlık", "Yalova adres"],
     introduction: [
       "Bütüncül sağlık adresi, her kapıyı kapatan tek merkez değildir. Öyküyü dinleyen, yönlendiren ve uygunsa tamamlayıcı yaklaşımı sınırlarıyla konuşan ortamdır.",

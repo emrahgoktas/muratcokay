@@ -1,4 +1,6 @@
 ---
+import { crossSiteRel, neutralBrandAnchor, sites } from "@muratcokay/content";
+
 import MediaFrame from "./MediaFrame.astro";
 import {
   getRelatedContent,
@@ -39,6 +41,11 @@ const items = getRelatedContent({
               <a
                 class="related-card"
                 href={item.site === "blog" ? item.path : item.url}
+                rel={
+                  item.site === "blog"
+                    ? undefined
+                    : crossSiteRel(item.url, sites.blog)
+                }
               >
                 <MediaFrame
                   class="related-card__media"
@@ -53,7 +60,11 @@ const items = getRelatedContent({
                         ? "Yazı"
                         : "Sayfa"}
                   </span>
-                  <strong>{item.title}</strong>
+                  <strong>
+                    {item.site === "blog"
+                      ? item.title
+                      : neutralBrandAnchor(item.title, item.url)}
+                  </strong>
                 </div>
               </a>
             </li>

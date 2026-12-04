@@ -1,3 +1,5 @@
+import { contentReviewDate } from "./dates";
+
 export const brandColors = {
   primary: "#0F4C81",
   secondary: "#186A3D",
@@ -16,11 +18,11 @@ export const serviceCategories = {
   "butuncul-saglik": "Bütüncül Sağlık ve GETAT",
 } as const;
 
-export const serviceCatalog = [
+const serviceCatalogBase = [
   {
     slug: "botoks",
     kategori: "medikal-estetik",
-    baslik: "Botoks Uygulaması",
+    baslik: "Botulinum Toksini Uygulaması",
     kisaAciklama:
       "Botulinum toksini uygulamaları, hekim değerlendirmesiyle belirlenen alanlara yönelik planlanır. Uygulamanın kapsamı, sınırlılıkları ve olası etkileri kişiye göre ele alınır.",
     ikon: "Syringe",
@@ -69,6 +71,15 @@ export const serviceCatalog = [
     kisaAciklama:
       "Mezoterapi uygulamasının içeriği ve yöntemi, uygulama bölgesi ile kişisel gereksinimlere göre değerlendirilir. Süreç, hekim muayenesi ve bilgilendirilmiş onam sonrasında planlanır.",
     ikon: "FlaskConical",
+    oneCikan: false,
+  },
+  {
+    slug: "cilt-alti-subdermal-lazer",
+    kategori: "medikal-estetik",
+    baslik: "Cilt Altı (Subdermal) Lazer",
+    kisaAciklama:
+      "Cilt altı (subdermal) lazer uygulamaları, cilt yapısı ve hekim değerlendirmesi çerçevesinde ele alınır. Kapsam, sınırlılıklar ve olası etkiler kişiye göre açıklanır. Tanı veya sonuç vaadi değildir.",
+    ikon: "Zap",
     oneCikan: false,
   },
   {
@@ -198,3 +209,8 @@ export const serviceCatalog = [
     oneCikan: false,
   },
 ] as const;
+
+export const serviceCatalog = serviceCatalogBase.map((service) => ({
+  ...service,
+  sonGuncelleme: contentReviewDate,
+}));

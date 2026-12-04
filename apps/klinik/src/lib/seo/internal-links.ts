@@ -1,8 +1,4 @@
-import {
-  locationCatalog,
-  serviceCatalog,
-  serviceLocationCombinations,
-} from "@/lib/content";
+import { locationCatalog, serviceCatalog } from "@/lib/content";
 
 export const CLINIC_URL = "https://www.uzmdrmuratcokay.com.tr";
 export const BLOG_URL = "https://www.yalovamedikalestetik.com.tr";
@@ -62,8 +58,6 @@ const BLOG = {
   mezoterapi: `${BLOG_URL}/yazilar/yalovada-mezoterapi-yapan-yerler/`,
   lazerYer: `${BLOG_URL}/yazilar/yalovada-lazer-yapan-yerler/`,
   ipAskiYer: `${BLOG_URL}/yazilar/yalovada-ip-aski-yapan-yerler/`,
-  hacamatYer: `${BLOG_URL}/yazilar/yalovada-hacamat-yapan-yerler/`,
-  botoksYer: `${BLOG_URL}/yazilar/yalovada-botoks-yapan-yerler/`,
   dolguYer: `${BLOG_URL}/yazilar/yalovada-dolgu-yapan-yerler/`,
   siviYuzYer: `${BLOG_URL}/yazilar/yalovada-sivi-yuz-germe-yapan-yerler/`,
   lekeYer: `${BLOG_URL}/yazilar/yalovada-leke-tedavisi-yapan-yerler/`,
@@ -95,6 +89,7 @@ const serviceCategory = (slug: string): LinkCategory => {
       "yuzde-matlik-kirisiklik-leke-tedavisi",
       "sac-dokulmesi-tedavisi",
       "mezoterapi",
+      "cilt-alti-subdermal-lazer",
       "lazer",
       "ip-aski",
     ].includes(slug)
@@ -125,7 +120,14 @@ export const serviceBlogGuides: Record<
   (typeof serviceCatalog)[number]["slug"],
   { url: string; title: string }
 > = {
-  botoks: { url: BLOG.botoks, title: "Botoks: Kimler İçin Uygundur?" },
+  botoks: {
+    url: BLOG.botoks,
+    title: "Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler",
+  },
+  "cilt-alti-subdermal-lazer": {
+    url: BLOG.pillarAesthetic,
+    title: "Medikal Estetik Rehberi",
+  },
   dolgu: { url: BLOG.dolgu, title: "Doğal Görünümlü Dolgu Uygulamaları" },
   "sivi-yuz-germe": { url: BLOG.siviYuz, title: "Sıvı Yüz Germe: Hacim Vermeden Sıkılaşma" },
   "yuzde-matlik-kirisiklik-leke-tedavisi": {
@@ -154,29 +156,36 @@ export const serviceBlogTargets: Record<
   (typeof serviceCatalog)[number]["slug"],
   { url: string; title: string }
 > = {
-  botoks: { url: BLOG.botoksYer, title: "Yalova'da Botoks Yapan Yerler" },
-  dolgu: { url: BLOG.dolguYer, title: "Yalova'da Dolgu Yapan Yerler" },
-  "sivi-yuz-germe": { url: BLOG.siviYuzYer, title: "Yalova'da Sıvı Yüz Germe Yapan Yerler" },
+  botoks: {
+    url: BLOG.botoks,
+    title: "Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler",
+  },
+  "cilt-alti-subdermal-lazer": {
+    url: BLOG.pillarAesthetic,
+    title: "Medikal Estetik Rehberi",
+  },
+  dolgu: { url: BLOG.dolguYer, title: "Dolgu Uygulaması (Hyaluronik Asit): Öncesi Bilgiler" },
+  "sivi-yuz-germe": { url: BLOG.siviYuzYer, title: "Sıvı Yüz Germe Nedir? Uygulama Öncesi Bilgiler" },
   "yuzde-matlik-kirisiklik-leke-tedavisi": {
     url: BLOG.lekeYer,
-    title: "Yalova'da Leke Tedavisi Yapan Yerler",
+    title: "Leke Görünümü: Uygulama Öncesi Bilinmesi Gerekenler",
   },
-  "sac-dokulmesi-tedavisi": { url: BLOG.sacYer, title: "Yalova'da Saç Dökülmesi Tedavisi Yapan Yerler" },
-  mezoterapi: { url: BLOG.mezoterapi, title: "Yalova'da Mezoterapi Yapan Yerler" },
-  lazer: { url: BLOG.lazerYer, title: "Yalova'da Lazer Yapan Yerler" },
-  "ip-aski": { url: BLOG.ipAskiYer, title: "Yalova'da İp Askı Yapan Yerler" },
-  fibromiyalji: { url: BLOG.fibroYer, title: "Yalova'da Fibromiyalji Desteği Alan Yerler" },
-  "kilo-verme-destegi": { url: BLOG.kiloYer, title: "Yalova'da Kilo Verme Desteği Alan Yerler" },
-  "kronik-yorgunluk-sendromu": { url: BLOG.yorgunlukYer, title: "Yalova'da Kronik Yorgunluk Desteği Alan Yerler" },
-  "bel-fitiklari-omurga-sagligi": { url: BLOG.belYer, title: "Yalova'da Bel Fıtığı Desteği Alan Yerler" },
-  "diyabet-yonetimi-destegi": { url: BLOG.diyabetYer, title: "Yalova'da Diyabet Yönetimi Desteği Alan Yerler" },
-  "hipertansiyon-destegi": { url: BLOG.hiperYer, title: "Yalova'da Hipertansiyon Desteği Alan Yerler" },
-  "varis-tedavisi-destegi": { url: BLOG.varisYer, title: "Yalova'da Varis Desteği Alan Yerler" },
-  "hemoroid-tedavisi-destegi": { url: BLOG.hemoroidYer, title: "Yalova'da Hemoroid Desteği Alan Yerler" },
-  hacamat: { url: BLOG.hacamatYer, title: "Yalova'da Hacamat Yapan Yerler" },
-  "suluk-tedavisi": { url: BLOG.sulukYer, title: "Yalova'da Sülük Tedavisi Yapan Yerler" },
-  akupunktur: { url: BLOG.akupunkturYer, title: "Yalova'da Akupunktur Yapan Yerler" },
-  "ozon-tedavisi": { url: BLOG.ozonYer, title: "Yalova'da Ozon Tedavisi Yapan Yerler" },
+  "sac-dokulmesi-tedavisi": { url: BLOG.sacYer, title: "Saç Dökülmesi Desteği: Süreç ve Sık Sorular" },
+  mezoterapi: { url: BLOG.mezoterapi, title: "Mezoterapi Nedir? Uygulama Öncesi Bilgiler" },
+  lazer: { url: BLOG.lazerYer, title: "Lazer Uygulaması: Kimlere Uygun, Süreç ve SSS" },
+  "ip-aski": { url: BLOG.ipAskiYer, title: "İp Askı Nedir? Uygulama Öncesi Bilinmesi Gerekenler" },
+  fibromiyalji: { url: BLOG.fibroYer, title: "Fibromiyalji Desteği: Bilgilendirme ve SSS" },
+  "kilo-verme-destegi": { url: BLOG.kiloYer, title: "Kilo Verme Desteği Nedir? Süreç ve Bilgilendirme" },
+  "kronik-yorgunluk-sendromu": { url: BLOG.yorgunlukYer, title: "Kronik Yorgunluk Desteği: Süreç ve SSS" },
+  "bel-fitiklari-omurga-sagligi": { url: BLOG.belYer, title: "Bel Fıtığı Desteği: Kimlere Uygulanır ve SSS" },
+  "diyabet-yonetimi-destegi": { url: BLOG.diyabetYer, title: "Diyabet Yönetimi Desteği: Bilgilendirme ve SSS" },
+  "hipertansiyon-destegi": { url: BLOG.hiperYer, title: "Hipertansiyon Desteği: Süreç ve Bilgilendirme" },
+  "varis-tedavisi-destegi": { url: BLOG.varisYer, title: "Varis Desteği: Kimlere Uygulanır, Süreç ve SSS" },
+  "hemoroid-tedavisi-destegi": { url: BLOG.hemoroidYer, title: "Hemoroid Desteği Nedir? Öncesi Bilinmesi Gerekenler" },
+  hacamat: { url: BLOG.hacamat, title: "Hacamat Nedir? Bilimsel Perspektif" },
+  "suluk-tedavisi": { url: BLOG.sulukYer, title: "Tıbbi Sülük Uygulaması: Süreç ve Bilgilendirme" },
+  akupunktur: { url: BLOG.akupunkturYer, title: "Akupunktur Nedir? Uygulama Öncesi Bilinmesi Gerekenler" },
+  "ozon-tedavisi": { url: BLOG.ozonYer, title: "Ozon Uygulaması: Kimlere Uygulanır, Süreç ve SSS" },
 };
 
 const blogRecords: InternalLink[] = [
@@ -184,7 +193,7 @@ const blogRecords: InternalLink[] = [
   { id: "blog-pillar-aesthetic", title: "Medikal Estetik Rehberi", url: BLOG.pillarAesthetic, path: "/rehberler/medikal-estetik/", site: "blog", kind: "pillar", category: "aesthetic", keywords: ["medikal estetik", "botoks", "dolgu"] },
   { id: "blog-pillar-getat", title: "GETAT Rehberi", url: BLOG.pillarGetat, path: "/rehberler/getat/", site: "blog", kind: "pillar", category: "getat", keywords: ["GETAT", "hacamat", "akupunktur"] },
   { id: "blog-pillar-yalova", title: "Yalova Sağlık Rehberi", url: BLOG.pillarYalova, path: "/rehberler/yalova-saglik/", site: "blog", kind: "pillar", category: "local", keywords: ["sağlık turizmi", "termal"] },
-  { id: "blog-botoks", title: "Botoks: Kimler İçin Uygundur?", url: BLOG.botoks, path: "/yazilar/botoks-kimler-icin-uygundur/", site: "blog", kind: "article", category: "aesthetic", keywords: ["botoks"] },
+  { id: "blog-botoks", title: "Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler", url: BLOG.botoks, path: "/yazilar/botoks-kimler-icin-uygundur/", site: "blog", kind: "article", category: "aesthetic", keywords: ["botoks", "botulinum toksini"] },
   { id: "blog-dolgu", title: "Doğal Görünümlü Dolgu", url: BLOG.dolgu, path: "/yazilar/dogal-gorunumlu-dolgu-uygulamalari/", site: "blog", kind: "article", category: "aesthetic", keywords: ["dolgu"] },
   { id: "blog-sivi", title: "Sıvı Yüz Germe", url: BLOG.siviYuz, path: "/yazilar/sivi-yuz-germe-hacim-vermeden-sikilasma/", site: "blog", kind: "article", category: "aesthetic", keywords: ["sıvı yüz germe"] },
   { id: "blog-leke", title: "Yüz Lekeleri ve Matlık", url: BLOG.leke, path: "/yazilar/yuz-lekeleri-matlik-bilimsel-yaklasimlar/", site: "blog", kind: "article", category: "aesthetic", keywords: ["yüz lekeleri", "lazer"] },
@@ -203,7 +212,7 @@ const blogRecords: InternalLink[] = [
   { id: "blog-kurulus", title: "Yalova'daki Sağlık Kuruluşları", url: BLOG.kurulus, path: "/yazilar/yalovadaki-saglik-kuruluslari-rehberi/", site: "blog", kind: "article", category: "local", keywords: ["sağlık kuruluşları"] },
   { id: "blog-termal", title: "Yalova'nın Termal Suları", url: BLOG.termal, path: "/yazilar/yalovanin-termal-sulari-ve-saglik/", site: "blog", kind: "article", category: "local", keywords: ["termal"] },
   { id: "blog-adres", title: "Yalova'da Bütüncül Sağlık Adresleri", url: BLOG.adres, path: "/yazilar/yalovada-butuncul-saglik-adresleri/", site: "blog", kind: "article", category: "local", keywords: ["bütüncül sağlık"] },
-  { id: "blog-author", title: "Yazar: Uzm. Dr. Yaşar Murat Çokay", url: BLOG.author, path: "/yazar/", site: "blog", kind: "page", category: "site", keywords: ["yazar"] },
+  { id: "blog-author", title: "Yazar profili", url: BLOG.author, path: "/yazar/", site: "blog", kind: "page", category: "site", keywords: ["yazar"] },
 ];
 
 const pageRecords: InternalLink[] = [
@@ -238,26 +247,10 @@ const locationRecords: InternalLink[] = locationCatalog.map((location) => ({
   keywords: [location.name],
 }));
 
-const hybridRecords: InternalLink[] = serviceLocationCombinations.map((item) => {
-  const service = serviceCatalog.find((entry) => entry.slug === item.serviceSlug);
-  const location = locationCatalog.find((entry) => entry.slug === item.locationSlug);
-  return {
-    id: `hybrid-${item.servicePathSlug}-${item.locationSlug}`,
-    title: `${location?.name ?? item.locationSlug} ${service?.baslik ?? item.serviceSlug}`,
-    url: `${CLINIC_URL}/hizmetler/${item.servicePathSlug}/${item.locationSlug}`,
-    path: `/hizmetler/${item.servicePathSlug}/${item.locationSlug}`,
-    site: "clinic" as const,
-    kind: "hybrid" as const,
-    category: service ? serviceCategory(service.slug) : "site",
-    keywords: [service?.baslik ?? "", location?.name ?? ""],
-  };
-});
-
 export const linkCatalog: InternalLink[] = [
   ...pageRecords,
   ...serviceRecords,
   ...locationRecords,
-  ...hybridRecords,
   ...blogRecords,
 ];
 
@@ -442,9 +435,6 @@ export function clinicKnownPaths() {
     "/arama",
     ...serviceCatalog.map((service) => `/hizmetler/${service.slug}`),
     ...locationCatalog.map((location) => `/bolgeler/${location.slug}`),
-    ...serviceLocationCombinations.map(
-      (item) => `/hizmetler/${item.servicePathSlug}/${item.locationSlug}`,
-    ),
   ];
 }
 
@@ -453,7 +443,7 @@ export function validateInternalLinks() {
   const clinicPaths = new Set(clinicKnownPaths());
   const ids = new Set<string>();
 
-  for (const item of [...serviceRecords, ...locationRecords, ...hybridRecords, ...pageRecords]) {
+  for (const item of [...serviceRecords, ...locationRecords, ...pageRecords]) {
     if (item.site !== "clinic") continue;
     if (ids.has(item.id)) errors.push(`Yinelenen id: ${item.id}`);
     ids.add(item.id);
