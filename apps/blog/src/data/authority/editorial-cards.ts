@@ -1,0 +1,92 @@
+import type { PageLink } from "./types";
+
+const blog = "https://www.yalovamedikalestetik.com.tr";
+const clinic = "https://www.uzmdrmuratcokay.com.tr";
+
+/** Mevcut yazılardan yeni sayfalara. Görünen metin hedef H1'dir. */
+export const editorialCards: Record<string, readonly PageLink[]> = {
+  "botoks-kimler-icin-uygundur": [
+    {
+      href: `${blog}/yazilar/botulinum-toksini-etkisi-ne-kadar-surer/`,
+      title: "Botulinum Toksini Uygulamasının Etkisi Ne Kadar Sürer?",
+    },
+    {
+      href: `${blog}/yazilar/botulinum-toksini-sonrasi-dikkat/`,
+      title: "Botulinum Toksini Uygulaması Sonrası Nelere Dikkat Edilir?",
+    },
+  ],
+  "yalovada-lazer-yapan-yerler": [
+    {
+      href: `${blog}/yazilar/cilt-alti-lazer-sonrasi/`,
+      title: "Cilt Altı Lazer Uygulaması Sonrası Nelere Dikkat Edilir?",
+    },
+    {
+      href: `${blog}/yazilar/lazer-sonrasi-gunes/`,
+      title: "Lazer Uygulaması Sonrası Güneşten Nasıl Korunulur?",
+    },
+  ],
+  "yalovada-ip-aski-yapan-yerler": [
+    {
+      href: `${blog}/yazilar/ip-aski-etkisi-ne-kadar-surer/`,
+      title: "İp Askı Uygulamasının Etkisi Ne Kadar Sürer?",
+    },
+  ],
+  "sivi-yuz-germe-hacim-vermeden-sikilasma": [
+    {
+      href: `${blog}/yazilar/sivi-yuz-germe-kimlere-uygulanmaz/`,
+      title: "Sıvı Yüz Germe Kimlere Uygulanmaz?",
+    },
+  ],
+  "yuz-lekeleri-matlik-bilimsel-yaklasimlar": [
+    {
+      href: `${blog}/yazilar/leke-uygulamasi-sonrasi/`,
+      title: "Leke Görünümüne Yönelik Uygulama Sonrası Nelere Dikkat Edilir?",
+    },
+  ],
+  "sac-dokulmesinde-mezoterapi-prp": [
+    {
+      href: `${blog}/yazilar/sacta-prp-kac-seans/`,
+      title: "Saçta PRP Uygulaması Kaç Seans Planlanır?",
+    },
+  ],
+  "hacamat-nedir-bilimsel-perspektif": [
+    {
+      href: `${clinic}/getat/kuru-yas-hacamat-farki`,
+      title: "Kuru Hacamat ile Yaş Hacamat Arasındaki Fark Nedir?",
+    },
+    {
+      href: `${clinic}/getat/hacamat-sonrasi-dikkat`,
+      title: "Hacamat Sonrası Nelere Dikkat Edilir?",
+    },
+  ],
+  "ozon-tedavisinin-kullanim-alanlari": [
+    {
+      href: `${clinic}/getat/ozon-kimlere-uygulanmaz`,
+      title: "Ozon Uygulaması Kimlere Uygulanmaz?",
+    },
+    {
+      href: `${clinic}/getat/ozon-uygulama-yollari`,
+      title: "Ozon Uygulama Yolları Birbirinin Yerine Geçer mi?",
+    },
+  ],
+  "akupunktur-hangi-durumlarda-tercih-edilir": [
+    {
+      href: `${clinic}/getat/akupunktur-etkisi-ne-kadar-surer`,
+      title: "Akupunkturun Etkisi Ne Kadar Sürer?",
+    },
+    {
+      href: `${clinic}/getat/akupunktur-kimlere-uygulanmaz`,
+      title: "Akupunktur Kimlere Uygulanmaz?",
+    },
+  ],
+  "dogal-gorunumlu-dolgu-uygulamalari": [
+    {
+      href: `${blog}/yazilar/dolgu-sonrasi-nelere-dikkat-edilir/`,
+      title: "Dolgu Uygulaması Sonrası Nelere Dikkat Edilir?",
+    },
+    {
+      href: `${blog}/yazilar/dolgu-kimlere-uygulanmaz/`,
+      title: "Dolgu Uygulaması Kimlere Uygulanmaz?",
+    },
+  ],
+};

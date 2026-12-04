@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import { Breadcrumb } from "@/components/seo/Breadcrumb";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { getatArticles } from "@/lib/getat/articles";
 import { withSocialMeta } from "@/lib/seo/metadata";
 import { getatPageGraph } from "@/lib/seo/schema";
 
@@ -77,6 +78,16 @@ export default function GetatPage() {
                 <span className="mt-2 block text-sm leading-6 text-mutedText">
                   {topic.text}
                 </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <h2 className="mt-10 text-2xl font-semibold text-primary">Bilgilendirme yazıları</h2>
+        <ul className="mt-4 grid gap-3">
+          {getatArticles.map((article) => (
+            <li key={article.slug}>
+              <Link href={`/getat/${article.slug}`} className="font-semibold text-primary hover:underline">
+                {article.title}
               </Link>
             </li>
           ))}

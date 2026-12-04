@@ -1,5 +1,5 @@
 ---
-import { doctor, formatReviewDate } from "@muratcokay/content";
+import { doctor, formatReviewDateNumeric } from "@muratcokay/content";
 
 import { site } from "../data/site";
 import CrossSiteLink from "./CrossSiteLink.astro";
@@ -13,7 +13,7 @@ const { updatedOn } = Astro.props;
 
 <p class="article-note">
   <strong>Son güncelleme:</strong>
-  <time datetime={updatedOn}>{formatReviewDate(updatedOn)}</time>
+  <time datetime={updatedOn}>{formatReviewDateNumeric(updatedOn)}</time>
   {" · "}
   <strong>Tıbbi içerik:</strong> {doctor.name}
   {" · "}

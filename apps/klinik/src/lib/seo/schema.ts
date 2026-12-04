@@ -560,6 +560,39 @@ export function locationPageGraph(location: {
   );
 }
 
+export function richLocationGraph(input: {
+  slug: string;
+  name: string;
+  h1: string;
+  description: string;
+  updated: string;
+  faqs: readonly { question: string; answer: string }[];
+}): JsonLdSchema {
+  const path = `/bolgeler/${input.slug}`;
+  const url = new URL(path, siteUrl).toString();
+  return buildGraph(
+    ...coreNodes(),
+    generateLocalBusinessSchema({ name: input.name, slug: input.slug }),
+    {
+      "@type": "MedicalWebPage",
+      "@id": pageId(path, "webpage"),
+      name: input.h1,
+      description: input.description,
+      url,
+      inLanguage: "tr-TR",
+      dateModified: input.updated,
+      lastReviewed: input.updated,
+      reviewedBy: { "@id": schemaIds.physician },
+    },
+    generateFAQSchema(input.faqs, path),
+    generateBreadcrumbSchema([
+      { name: "Ana Sayfa", path: "/" },
+      { name: "Bölgeler", path: "/bolgeler" },
+      { name: input.h1, path },
+    ]),
+  );
+}
+
 export function searchPageGraph(): JsonLdSchema {
   return buildGraph(
     ...coreNodes(),

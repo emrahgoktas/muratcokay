@@ -12,6 +12,9 @@ import {
   pillar as aestheticPillar,
 } from "./medikal-estetik";
 import { clusters as neutralClusters } from "./neutral-procedures";
+import { clusters as questionClusters } from "./estetik-sorular";
+import { clusters as questionClusters2 } from "./estetik-sorular-2";
+import { clusters as questionClusters3 } from "./estetik-sorular-3";
 import {
   clusters as yalovaClusters,
   pillar as yalovaPillar,
@@ -30,6 +33,9 @@ export const clusters = [
   ...getatClusters,
   ...yalovaClusters,
   ...neutralClusters,
+  ...questionClusters,
+  ...questionClusters2,
+  ...questionClusters3,
 ].map(applyExpansion);
 
 export function getPillar(slug: string) {

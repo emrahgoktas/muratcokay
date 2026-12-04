@@ -5,6 +5,7 @@ import Link from "next/link";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { RelatedContent } from "@/components/seo/RelatedContent";
 import { locationCatalog, locationPageContent } from "@/lib/content";
+import { locationLongform } from "@/lib/location-longform";
 import { withSocialMeta } from "@/lib/seo/metadata";
 import { locationsIndexGraph } from "@/lib/seo/schema";
 
@@ -66,7 +67,8 @@ export default function LocationsPage() {
                   href={`/bolgeler/${location.slug}`}
                   className="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-primary"
                 >
-                  {location.name} medikal estetik ve bütüncül sağlık bilgileri
+                  {locationLongform[location.slug]?.h1 ??
+                    `${location.name} medikal estetik ve bütüncül sağlık bilgileri`}
                   <ArrowRight aria-hidden="true" className="size-4" />
                 </Link>
               </article>

@@ -22,6 +22,8 @@ import {
 import { JsonLd } from "@/components/seo/JsonLd";
 import { RelatedContent } from "@/components/seo/RelatedContent";
 import { withSocialMeta } from "@/lib/seo/metadata";
+import { locationLongform } from "@/lib/location-longform";
+import { LocationLongformView } from "@/components/seo/LocationLongformView";
 import { locationPageGraph } from "@/lib/seo/schema";
 
 type LocationPageProps = {
@@ -46,6 +48,16 @@ export async function generateMetadata({
     return { title: locationPageContent.list.title };
   }
 
+  const article = locationLongform[location.slug];
+  if (article) {
+    return withSocialMeta({
+      title: { absolute: article.metaTitle },
+      description: article.description,
+      path: `/bolgeler/${location.slug}`,
+      imageTitle: article.metaTitle,
+    });
+  }
+
   return withSocialMeta({
     title: {
       absolute: `${location.name} Medikal Estetik ve Bütüncül Sağlık | ${siteContent.brand.name}`,
@@ -62,6 +74,11 @@ export default async function LocationPage({ params }: LocationPageProps) {
 
   if (!location) {
     notFound();
+  }
+
+  const article = locationLongform[location.slug];
+  if (article) {
+    return <LocationLongformView article={article} />;
   }
 
   const popularServices = location.popularServiceSlugs
@@ -285,6 +302,25 @@ export default async function LocationPage({ params }: LocationPageProps) {
           </a>
         </div>
       </section>
+      {["cinarcik", "termal", "altinova"].includes(location.slug) ? (
+        <section className="mx-auto max-w-3xl px-4 py-8 sm:px-6">
+          <h2 className="text-2xl font-bold text-primary">Yakın yerleşim sayfaları</h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5">
+            {(location.slug === "cinarcik"
+              ? ["esenkoy", "koru"]
+              : location.slug === "termal"
+                ? ["gokcedere"]
+                : ["kaytazdere"]
+            ).map((slug) => (
+              <li key={slug}>
+                <Link href={`/bolgeler/${slug}`} className="font-semibold text-primary">
+                  {locationLongform[slug]?.h1}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
       <RelatedContent
         currentPath={`/bolgeler/${location.slug}`}
         category="local"

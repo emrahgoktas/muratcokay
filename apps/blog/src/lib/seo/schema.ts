@@ -186,6 +186,7 @@ export function generateArticleSchema(yazi: {
   wordCount?: number;
   image?: string;
   type?: "Article" | "BlogPosting" | Array<"Article" | "BlogPosting">;
+  authorPhysician?: boolean;
 }): JsonLdNode {
   const published = yazi.datePublished ?? yazi.dateModified;
   return {
@@ -196,7 +197,10 @@ export function generateArticleSchema(yazi: {
     url: absoluteUrl(yazi.path),
     mainEntityOfPage: { "@id": pageId(yazi.path, "webpage") },
     inLanguage: "tr-TR",
-    author: { "@id": schemaIds.person },
+    author: {
+      "@id": yazi.authorPhysician ? schemaIds.physician : schemaIds.person,
+    },
+    reviewedBy: { "@id": schemaIds.physician },
     publisher: { "@id": schemaIds.organization },
     image: yazi.image ?? absoluteUrl(mediaCatalog.hero.publicPath),
     ...(published ? { datePublished: published } : {}),
@@ -456,7 +460,36 @@ export function articlePageGraph(input: {
         (mediaForPath(path)[0] ?? mediaCatalog.hero).publicPath,
       ),
       type: ["Article", "BlogPosting"],
+      authorPhysician: Boolean(cluster?.procedure),
     }),
+    cluster?.procedure
+      ? {
+          "@type": "MedicalProcedure",
+          "@id": pageId(path, "procedure"),
+          name: input.post.title,
+          description: input.post.description,
+          url: absoluteUrl(path),
+          provider: { "@id": schemaIds.physician },
+          ...(cluster.procedure.procedureType
+            ? { procedureType: cluster.procedure.procedureType }
+            : {}),
+          ...(cluster.procedure.bodyLocation
+            ? { bodyLocation: cluster.procedure.bodyLocation }
+            : {}),
+          ...(cluster.procedure.howPerformed
+            ? { howPerformed: cluster.procedure.howPerformed }
+            : {}),
+          ...(cluster.procedure.preparation
+            ? { preparation: cluster.procedure.preparation }
+            : {}),
+          ...(cluster.procedure.followup
+            ? { followup: cluster.procedure.followup }
+            : {}),
+          ...(cluster.procedure.contraindication
+            ? { contraindication: cluster.procedure.contraindication }
+            : {}),
+        }
+      : undefined,
     generateMedicalWebPageSchema({
       title: input.post.title,
       description: input.post.description,

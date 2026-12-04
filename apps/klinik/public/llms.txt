@@ -56,6 +56,10 @@ Klinik Yalova Merkez'dedir. Aşağıdaki sayfalar ilçe/bölge ulaşımı ve ran
 - [Altınova](https://www.uzmdrmuratcokay.com.tr/bolgeler/altinova): Ana kara yolu ve dönemsel sanayi/feribot yoğunluğu.
 - [Orhangazi](https://www.uzmdrmuratcokay.com.tr/bolgeler/orhangazi): Bursa sınırından Yalova Merkez'e bölgesel ulaşım.
 - [Gemlik](https://www.uzmdrmuratcokay.com.tr/bolgeler/gemlik): Orhangazi bağlantısı üzerinden şehirler arası planlama.
+- [Esenköy'den Yalova Merkez'e Nasıl Gidilir?](https://www.uzmdrmuratcokay.com.tr/bolgeler/esenkoy): Çınarcık beldesinden minibüs tarifesi, yaz nüfusu ve merkez adresi. İşlem listesi yoktur.
+- [Koru Beldesinden Yalova Merkez'e Yol Nasıl Planlanır?](https://www.uzmdrmuratcokay.com.tr/bolgeler/koru): Sahil beldesinde mesafe kaynakları ve plaj trafiği. İlçe sayfasının kopyası değildir.
+- [Kaytazdere'den Yalova Merkez'e Yol ve Vardiya Nasıl Planlanır?](https://www.uzmdrmuratcokay.com.tr/bolgeler/kaytazdere): Devlet yolu, vardiya saati ve Hat 700. Tersane kapısı belde merkezi değildir.
+- [Gökçedere'den Yalova Merkez'e Termal Yolu Nasıl İşler?](https://www.uzmdrmuratcokay.com.tr/bolgeler/gokcedere): Termal'in konut mahallesi ile kaplıca tesisleri ayrılır. Ortak yol sezonda uzar.
 
 İlçe ulaşımı [bölge sayfalarında](https://www.uzmdrmuratcokay.com.tr/bolgeler) anlatılır. Eski `/hizmetler/{hizmet}/{ilçe}` kopyaları ilgili hizmet sayfasına yönlenir.
 
