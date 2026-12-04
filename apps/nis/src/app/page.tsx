@@ -314,7 +314,10 @@ export default function HomePage() {
         <ul className="mt-4 list-disc space-y-2 pl-5">
           {getatArticles.map((article) => (
             <li key={article.slug}>
-              <Link href={`/yazilar/${article.slug}/`} className="underline">
+              <Link
+                href={`https://www.uzmdrmuratcokay.com.tr/getat/${article.slug}`}
+                className="underline"
+              >
                 {article.title}
               </Link>
             </li>

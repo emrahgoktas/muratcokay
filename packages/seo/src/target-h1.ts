@@ -2,7 +2,7 @@ import { serviceCatalog } from "@muratcokay/content";
 import { clusters, pillars } from "../../../apps/blog/src/data/authority/index";
 import { legacyRedirects } from "../../../apps/blog/src/data/legacy-redirects";
 import { serviceDocumentTitles } from "../../../apps/klinik/src/lib/content";
-import { getatArticles } from "../../../apps/nis/src/lib/getat-yazilari";
+import { getatArticles } from "../../../apps/klinik/src/lib/getat/articles";
 import { nisServicePages } from "../../../apps/nis/src/lib/nis-services";
 
 const redirectTo = new Map<string, string>(
@@ -37,6 +37,11 @@ export function targetH1(href: string): string | undefined {
       return getatArticles.find((item) => item.slug === article[1])?.title;
     }
     return blogArticleH1(article[1]);
+  }
+
+  const getat = path.match(/^\/getat\/([^/]+)$/);
+  if (getat && host === "uzmdrmuratcokay.com.tr") {
+    return getatArticles.find((item) => item.slug === getat[1])?.title;
   }
 
   const pillar = path.match(/^\/rehberler\/([^/]+)$/);
