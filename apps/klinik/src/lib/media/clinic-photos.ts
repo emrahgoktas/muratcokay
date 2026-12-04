@@ -42,7 +42,7 @@ export const clinicPhotos = {
   },
   hasOzon: {
     src: hasOzon,
-    alt: "Uzm. Dr. Yaşar Murat Çokay ve muayenehanedeki HAS ozon tedavisi cihazı - Yalova",
+    alt: "Uzm. Dr. Yaşar Murat Çokay ve muayenehanedeki ozon uygulaması cihazı - Yalova",
     caption: "Muayenehanemizdeki ozon cihazı",
   },
   icMekan: {

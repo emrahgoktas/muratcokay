@@ -66,7 +66,10 @@ export const clinicServiceUrls = {
 } as const;
 
 export const articleToClinic: Record<string, { url: string; title: string }> = {
-  "botoks-kimler-icin-uygundur": { url: clinicServiceUrls.botoks, title: "Yalova botoks uygulaması" },
+  "botoks-kimler-icin-uygundur": {
+    url: clinicServiceUrls.botoks,
+    title: "Yalova'da botulinum toksini uygulaması hakkında bilgi",
+  },
   "dogal-gorunumlu-dolgu-uygulamalari": { url: clinicServiceUrls.dolgu, title: "Yalova dolgu uygulaması" },
   "sivi-yuz-germe-hacim-vermeden-sikilasma": { url: clinicServiceUrls.siviYuz, title: "Yalova sıvı yüz germe" },
   "sivi-yuz-germe-nedir": { url: clinicServiceUrls.siviYuz, title: "Yalova sıvı yüz germe" },

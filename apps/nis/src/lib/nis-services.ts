@@ -57,7 +57,7 @@ const nisServicePageBase = [
     slug: "kilo-yonetimi",
     title: "Yalova’da Kilo Yönetimi Destek Bilgilendirmesi",
     description:
-      "Beslenme, hareket ve sağlık geçmişini birlikte ele alan kilo yönetimi bilgilendirmesi. Sonuç garantisi yoktur.",
+      "Beslenme, hareket ve sağlık geçmişini birlikte ele alan kilo yönetimi bilgilendirmesi. Sonuç vaadi yoktur.",
     summary:
       "Kilo yönetimi; kısa vadeli vaatlerden çok sürdürülebilir alışkanlık ve tıbbi uygunluk konuşmasıdır. Yalova Merkez’de bu çerçeve bilgilendirme dilinde anlatılır.",
     sections: [
@@ -67,7 +67,7 @@ const nisServicePageBase = [
       },
       {
         heading: "Dil ve sınır",
-        body: "‘Hızlı incelme’ veya ‘garantili kilo kaybı’ ifadeleri kullanılmaz. Destek, mevcut tıbbi takibin tamamlayıcısı olarak ele alınır.",
+        body: "‘Hızlı incelme’ veya belirli bir kilo hedefi vaadi kullanılmaz. Destek, mevcut tıbbi takibin tamamlayıcısı olarak ele alınır.",
       },
       {
         heading: "İzlem",

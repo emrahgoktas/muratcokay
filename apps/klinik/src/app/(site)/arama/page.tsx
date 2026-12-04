@@ -54,7 +54,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           id="q"
           name="q"
           defaultValue={q}
-          placeholder="Örn. hacamat, botoks, fibromiyalji"
+          placeholder="Örn. hacamat, dolgu, fibromiyalji"
           className="w-full rounded-xl border border-border bg-background px-4 py-3"
         />
       </form>

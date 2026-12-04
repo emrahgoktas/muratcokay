@@ -79,13 +79,9 @@ export function generatePhysicianSchema(): JsonLdNode {
     url: site.authorProfile.url,
     image: absoluteUrl(mediaCatalog.portrait.publicPath),
     jobTitle: doctor.jobTitle,
-    description: doctor.biographyParagraphs.join(" "),
+    description: doctor.shortBio,
     worksFor: { "@id": schemaIds.organization },
-    sameAs: [
-      schemaIds.person,
-      `${clinicUrl}/#physician`,
-      "https://www.yalovabutunculsaglik.com.tr/#physician",
-    ],
+    sameAs: [...doctor.sameAs],
   };
 }
 
@@ -98,9 +94,9 @@ export function generatePersonSchema(): JsonLdNode {
     url: absoluteUrl("/yazar/"),
     image: absoluteUrl(mediaCatalog.portrait.publicPath),
     jobTitle: doctor.jobTitle,
-    description: doctor.biographyParagraphs.join(" "),
+    description: doctor.shortBio,
     worksFor: { "@id": schemaIds.organization },
-    sameAs: [schemaIds.physician, site.authorProfile.url],
+    sameAs: [...doctor.sameAs],
   };
 }
 

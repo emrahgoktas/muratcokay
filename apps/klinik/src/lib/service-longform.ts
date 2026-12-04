@@ -31,7 +31,7 @@ export const serviceLongform = {
         id: "nedir",
         title: "Botulinum toksini uygulaması nedir?",
         paragraphs: [
-          "Günlük dilde botoks denilen işlem, botulinum toksini tip A içeren bir ürünün kas içine uygulanmasıdır. Kaş arası çizgiler için yapılan çift kör, plasebo kontrollü bir çalışmada 264 kişi izlenmiş; 20 ünite uygulanan grupta çizgi şiddeti plaseboya göre her kontrolde daha düşük bulunmuş ve etki birçok kişide 120. güne kadar sürmüştür (PMID 12063480).",
+          "Botulinum toksini uygulaması, botulinum toksini tip A içeren bir ürünün kas içine verilmesidir. Kaş arası çizgiler için yapılan çift kör, plasebo kontrollü bir çalışmada 264 kişi izlenmiş; 20 ünite uygulanan grupta çizgi şiddeti plaseboya göre her kontrolde daha düşük bulunmuş ve etki birçok kişide 120. güne kadar sürmüştür (PMID 12063480).",
           "Aynı çalışmada toksin grubunda çoğunlukla hafif seyreden göz kapağı düşüklüğü oranı yüzde 5,4 olarak bildirilmiştir. Bu rakam bir klinik vaadi değil, o araştırmanın güvenlik gözlemidir.",
           "Amerikan Dermatoloji Akademisi, dermatolojide ruhsatlı kullanımlar arasında kaş arasındaki çizgileri, göz kenarı çizgilerini ve cilt tedavisi yetersiz kaldığında koltuk altı aşırı terlemesini sayar. İşlemin tek muayene ziyaretinde yapılabildiğini ve çoğu kişinin günlük etkinliklerin büyük bölümüne kısa sürede dönebildiğini de aynı özet belirtir.",
         ],
@@ -84,7 +84,7 @@ export const serviceLongform = {
           "Kontrol gerekip gerekmediği ve bir sonraki zamanlama, etki süresi kişiden kişiye değiştiği için muayene bulgusuna bırakılır. Sabit bir tekrar takvimi bu sayfada yoktur.",
           "Muayene; hareketli ve dinlenik çizginin ayrılması, kullanılan ilaçlar ve beklentinin konuşulmasıyla başlar. AAD, birçok kişide sonucun 3–7 günde görüldüğünü yazar. Bu aralık da bir çalışma özetidir; ilk günlerdeki görünümden tek başına sonuç çıkarılmaz.",
           "Ürün birimlerinin başka bir botulinum toksini ürününün birimine çevrilemeyeceği, glabella çalışmalarının gelişimini özetleyen bir derlemede ürün bilgisindeki uyarı olarak anılır (PMID 37499082). Bu sayfa doz şeması vermez.",
-          "Sayfada önce-sonra görseli, fiyat ve üstünlük cümlesi yoktur. Sağlık hizmetlerinde tanıtım kuralları bu unsurları bilgilendirme metninin dışında bırakır. Metnin işlevi, okurun muayenede soracağı başlıkları kaynaklarıyla görmesidir.",
+          "Sayfada karşılaştırmalı işlem görseli, fiyat ve üstünlük cümlesi yoktur. Sağlık hizmetlerinde tanıtım kuralları bu unsurları bilgilendirme metninin dışında bırakır. Metnin işlevi, okurun muayenede soracağı başlıkları kaynaklarıyla görmesidir.",
         ],
       },
       {
@@ -321,7 +321,7 @@ export const serviceLongform = {
           "Geleneksel ve Tamamlayıcı Tıp Uygulamaları Yönetmeliği, hacamatın hekim yetkisi ve birim koşullarıyla ilişkili yasal zeminidir. 2025 Kupa Uygulama Kılavuzu hazırlık, onam, dışlama ve izlem başlıklarını ayrıntılandırır. Bilimsel kanıtın sınırlı olduğu yerde kılavuz, kararın kanıt ve onamla birlikte alınmasını bekler.",
           "NCCIH'nin 'kanıt güçlü değil' cümlesi, yönetmeliğin yetki kuralını kaldırmaz. Yetki, etkinlik vaadi değildir.",
           "Bilgilendirme yazısı, uygulamanın bilimsel sınırını ayrıntılandırır. Klinik sayfasındaki bilgi kartı o yazıya gider. Niş sitedeki hacamat bilgilendirme sayfası da aynı yazıya ve bu hizmet sayfasına bağlanır. Üç metin aynı iddiayı büyütmek için değil, yetki ile kanıt sınırını ayrı yerlerde tutmak için durur.",
-          "Sayfada fiyat, hasta yorumu, önce-sonra görseli ve sıralama yoktur. Tanıtım yönetmeliği bu unsurları sağlık bilgilendirmesinin dışında bırakır. Okur, kılavuzdaki engel listesini ve NCCIH güvenlik notunu muayene öncesi soru haline getirebilir.",
+          "Sayfada fiyat, hasta yorumu, karşılaştırmalı işlem görseli ve sıralama yoktur. Tanıtım yönetmeliği bu unsurları sağlık bilgilendirmesinin dışında bırakır. Okur, kılavuzdaki engel listesini ve NCCIH güvenlik notunu muayene öncesi soru haline getirebilir.",
           "Kılavuzun mutlak listedeki hemoglobin eşiği 9 mg/dl olarak yazılmıştır. Birim, kılavuzdaki ifadenin aynısıdır; laboratuvar sonucu bu sayfada yorumlanmaz. Anemi kutusu öykü formunda ayrıca durur. NCCIH, tekrarlayan yaş hacamat sonrası kan kaybına bağlı anemi olgularını nadir ağır etkiler arasında sayar. İki cümle birlikte, kan sayımının neden sorulduğunu anlatır.",
           "Göreli listedeki 74 yaş ve formdaki 65 yaş aynı kapı değildir. Kılavuz, 74 yaş ve üzerinde uygulamayı uzman görüşüne bağlar; öykü formunda 65 yaş üzeri işaretlenir. Bu sayfa yaş için bir kesme değeri icat etmez, iki kaydı yan yana koyar.",
           "Uygulama sonrası bakım, kılavuzda izlem notu ve istenmeyen durum kaydıdır. NCCIH geçici iz, renk değişikliği, yanık ve enfeksiyonu sayar. Ateş, yayılan kızarıklık veya beklenenden uzun süren kanama bu metinde normal kabul edilmez; kişiye nasıl başvuracağı muayenede söylenir. Evde kupa, sterilizasyon uyarısı nedeniyle önerilmez.",

@@ -1,6 +1,6 @@
 # Yalova Medikal Estetik ve Bütüncül Sağlık Rehberi
 
-> Medikal estetik, bütüncül sağlık ve GETAT konularında bilimsel, tarafsız ve genel bilgilendirme platformu. İçerikler tanı veya kişiye özel tavsiye yerine geçmez.
+> Uzm. Dr. Yaşar Murat Çokay, Yalova Merkez'deki muayenehanesinde medikal estetik ve geleneksel ve tamamlayıcı tıp başlıklarında hekim değerlendirmesi yapar. Metinler genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez. Bu site medikal estetik, bütüncül sağlık ve GETAT konularında bilimsel ve tarafsız bilgilendirme platformudur.
 
 - Site: https://www.yalovamedikalestetik.com.tr
 - Rehberler: https://www.yalovamedikalestetik.com.tr/rehberler/
@@ -13,7 +13,7 @@
 1. Bu blog bilgi niyetini taşır: nedir, kimler için, bilimsel sınır, uygulama öncesi bilgilendirme.
 2. Randevu, hizmet ve hekim varlığı kliniktedir: https://www.uzmdrmuratcokay.com.tr
 3. «Yalova bütüncül sağlık» araması niş sitededir: https://www.yalovabutunculsaglik.com.tr
-4. Sıralama, üstünlük iddiası, hasta yorumu ve önce-sonra görseli yoktur.
+4. Sıralama, üstünlük iddiası, hasta yorumu ve karşılaştırmalı işlem görseli yoktur.
 5. NAP: Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA
 
 ## İletişim (klinik)
@@ -49,7 +49,7 @@ Her rehber 3000+ kelimelik ana kaynaktır; altında cluster yazılar ve SSS bulu
 - [Doğal Görünümlü Dolgu](https://www.yalovamedikalestetik.com.tr/yazilar/dogal-gorunumlu-dolgu-uygulamalari/): Anatomi, oran ve doğallık beklentisinin ne anlama geldiği.
 - [Saç Dökülmesinde Mezoterapi ve PRP](https://www.yalovamedikalestetik.com.tr/yazilar/sac-dokulmesinde-mezoterapi-prp/): Nedenlerin ayrılması ve destek yaklaşımlarının yeri.
 - [Yüz Lekeleri ve Matlık](https://www.yalovamedikalestetik.com.tr/yazilar/yuz-lekeleri-matlik-bilimsel-yaklasimlar/): Leke türü, güneş koruması ve gerçekçi beklenti.
-- [Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler](https://www.yalovamedikalestetik.com.tr/yazilar/botoks-kimler-icin-uygundur/): Uygunluk, uygulama öncesi yetki, ruhsat ve onam. Yer önerisi yoktur.
+- [Botulinum Toksini Uygulaması Kimler İçin Uygundur?](https://www.yalovamedikalestetik.com.tr/yazilar/botoks-kimler-icin-uygundur/): Uygunluk, uygulama öncesi yetki, ruhsat ve onam. Yer önerisi yoktur.
 
 ## GETAT yazıları
 
@@ -106,4 +106,4 @@ Her pillar ve cluster sayfasında sayfaya özgü SSS vardır. Ortak çerçeve:
 
 ## Yazar
 
-Bu makaleler Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır. Yalova Eğitim ve Araştırma Hastanesi GETAT Ünitesinden emeklidir; muayenehanesinde medikal estetik ve bütüncül sağlık değerlendirmesi sunar.
+Bu makaleler Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır. Uzm. Dr. Yaşar Murat Çokay, Yalova Merkez'deki muayenehanesinde medikal estetik ve geleneksel ve tamamlayıcı tıp başlıklarında hekim değerlendirmesi yapar. Metinler genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez.

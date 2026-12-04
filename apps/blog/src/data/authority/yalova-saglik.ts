@@ -45,7 +45,7 @@ export const pillar = createPillar({
       id: "turizm",
       title: "Sağlık Turizmi: Sakin Tanım",
       paragraphs: [
-        "Yalova'da sağlık turizmi; termal konaklama, günübirlik değerlendirme ve belirli hekimlik alanlarına erişimi kapsayabilir. 'Şifa tatili' sloganı, tıbbi belirsizliği gizler. Kişi, ne için geldiğini ve sonra nerede izleneceğini baştan konuşmalıdır.",
+        "Yalova'da sağlık turizmi; termal konaklama, günübirlik değerlendirme ve belirli hekimlik alanlarına erişimi kapsayabilir. 'İyileşme tatili' sloganı, tıbbi belirsizliği gizler. Kişi, ne için geldiğini ve sonra nerede izleneceğini baştan konuşmalıdır.",
         "Sınır ötesi veya başka ilden gelenlerde dil, kayıt, önceki raporlar ve ilaç listesi kritiktir. Bilinmeyen bir ürün veya işlem üzerine ekleme yapmak risklidir.",
         "Konaklama tesisi tıbbi birim değildir. Havuz, sauna veya masaj, hekim planının yerine geçmez. Termal suyun olası katkısı ayrı yazıda, sınırlarıyla anlatılır.",
         "Yasal çerçeve, sağlık turizmini reklam yarışına çevirmeyi yasaklar. Bu rehber kuruluş adı ezberletmez; tür ve işlev öğretir.",
@@ -55,7 +55,7 @@ export const pillar = createPillar({
       id: "termal",
       title: "Termal Sular ve Sağlık",
       paragraphs: [
-        "Yalova'nın termal kimliği kentin tanıtımında öne çıkar. Suyun mineral içeriği ve sıcaklığı, bazı kas-iskelet yakınmalarında konfor ve gevşeme bağlamında konuşulabilir. Bu, tanı veya tedavi garantisi değildir.",
+        "Yalova'nın termal kimliği kentin tanıtımında öne çıkar. Suyun mineral içeriği ve sıcaklığı, bazı kas-iskelet yakınmalarında konfor ve gevşeme bağlamında konuşulabilir. Bu, tanı veya sonuç vaadi değildir.",
         "Kalp, tansiyon, ateşli hastalık, açık yara veya gebelik gibi durumlarda termal kullanım hekime danışılmadan artırılmamalıdır. 'Sıcak su herkese iyi gelir' cümlesi tıbbi değildir.",
         "Termal ve GETAT aynı şey değildir. Biri çevresel kaynak ve konaklama ekosistemi, diğeri hekim yetkisiyle konuşulan uygulamadır. Karışıklık, yanlış kapıya gitmeyi kolaylaştırır.",
         "Yaz ve hafta sonu yoğunluğu hijyen ve dinlenme niteliğini etkiler. Kalabalık, iyileşme ortamı sayılmaz. Kişi, kendi tahammülünü tesisisin ritmine feda etmemelidir.",
@@ -95,7 +95,7 @@ export const pillar = createPillar({
       id: "yasal",
       title: "Yasal Dil ve Yazar",
       paragraphs: [
-        "Bu metin üstünlük, fiyat, yorum ve öncesi-sonrası içermez. Yönetim, destek ve yaklaşım dili bilinçli seçilmiştir.",
+        "Bu metin üstünlük, fiyat, yorum ve karşılaştırmalı işlem görseli içermez. Yönetim, destek ve yaklaşım dili bilinçli seçilmiştir.",
         "Kuruluş listeleri zamanla değişir. Rehber, resmi kaynaklara yönlendirir; ezber liste vaat etmez.",
         "Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanan bu rehber, Yalova'da yaşayan ve Yalova'ya gelen okura sakin bir harita sunar. Karar, doğru kapı ve yüz yüze değerlendirmeden çıkar.",
       ],
@@ -105,7 +105,7 @@ export const pillar = createPillar({
     {
       question: "Yalova'da sağlık turizmi nedir?",
       answer:
-        "Termal konaklama ve hekim değerlendirmesine erişimi kapsayabilir. Şifa tatili veya garanti sonuç anlamına gelmez.",
+        "Termal konaklama ve hekim değerlendirmesine erişimi kapsayabilir. İyileşme tatili veya sonuç vaadi anlamına gelmez.",
     },
     {
       question: "Acil durumda nereye gidilir?",
@@ -113,9 +113,9 @@ export const pillar = createPillar({
         "112 ve en yakın acil servis geçerlidir. Randevulu klinik veya blog acil kanal değildir.",
     },
     {
-      question: "Termal su tedavi eder mi?",
+      question: "Termal su hastalık giderir mi?",
       answer:
-        "Tedavi garantisi yoktur. Bazı kişilerde konfor bağlamında konuşulabilir; hekime danışılmadan artırılmamalıdır.",
+        "Sonuç vaadi yoktur. Bazı kişilerde konfor bağlamında konuşulabilir; hekime danışılmadan artırılmamalıdır.",
     },
     {
       question: "Bütüncül sağlık tek adres midir?",
@@ -147,14 +147,14 @@ export const clusters = [
     keywords: ["sağlık turizmi", "Yalova"],
     introduction: [
       "Yalova'da sağlık turizmi, termal kimlik ve büyük kentlere yakınlık nedeniyle konuşulur. Bu yazı paket tatil satmaz; kişinin yola çıkmadan önce sorması gerekenleri sıralar.",
-      "Amaç, şifa vaadi yerine değerlendirme, kayıt ve izlem dilini yerleştirmektir. Dilimiz yönetim ve destektir.",
+      "Amaç, iyileşme vaadi yerine değerlendirme, kayıt ve izlem dilini yerleştirmektir. Dilimiz yönetim ve destektir.",
     ],
     sections: [
       {
         id: "tanim",
         title: "Sakin Bir Tanım",
         paragraphs: [
-          "Sağlık turizmi, başka bir yerde yaşayan kişinin Yalova'da hekim veya termal imkânlara erişmesidir. Erişim, sonuç garantisi değildir.",
+          "Sağlık turizmi, başka bir yerde yaşayan kişinin Yalova'da hekim veya termal imkânlara erişmesidir. Erişim, sonuç vaadi değildir.",
           "Günübirlik geliş ile konaklamalı plan farklı risk taşır. Yol, deniz ve trafik, işlem gününü bozabilir.",
         ],
       },
@@ -202,7 +202,7 @@ export const clusters = [
     sources: [commonSources.kulturTermal, commonSources.yalovaValilik, commonSources.ttbEtik],
     faqs: [
       {
-        question: "Yalova sağlık turizminde garanti sonuç var mıdır?",
+        question: "Yalova sağlık turizminde sonuç vaadi var mıdır?",
         answer:
           "Yoktur. Erişim ve konaklama, tıbbi sonuç vaadi değildir.",
       },
@@ -340,7 +340,7 @@ export const clusters = [
     lastUpdated: contentReviewDate,
     keywords: ["termal su", "Yalova Termal"],
     introduction: [
-      "Yalova'nın termal suları kent kimliğinin parçasıdır. Sağlık anlatısında konfor ve gevşeme bağlamı kurulabilir; tanı ve tedavi garantisi kurulamaz.",
+      "Yalova'nın termal suları kent kimliğinin parçasıdır. Sağlık anlatısında konfor ve gevşeme bağlamı kurulabilir; tanı ve sonuç vaadi kurulamaz.",
       "Bu yazı, suya girmeden önce sorulması gerekenleri ve tesisin tıbbi birim olmadığını hatırlatır.",
     ],
     sections: [
@@ -389,16 +389,16 @@ export const clusters = [
         title: "Yazar Notu",
         paragraphs: [
           "Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.",
-          "Yazı tesis reklamı veya şifa vaadi değildir.",
+          "Yazı tesis reklamı veya iyileşme vaadi değildir.",
         ],
       },
     ],
     sources: [commonSources.kulturTermal, commonSources.yalovaValilik, commonSources.whoTm],
     faqs: [
       {
-        question: "Termal su hastalık tedavi eder mi?",
+        question: "Termal su hastalığı giderir mi?",
         answer:
-          "Tedavi garantisi yoktur. Konfor bağlamı ile tedavi iddiası ayrıdır.",
+          "Sonuç vaadi yoktur. Konfor bağlamı ile tedavi iddiası ayrıdır.",
       },
       {
         question: "Herkes girebilir mi?",
@@ -493,7 +493,7 @@ export const clusters = [
     sources: [commonSources.yalovaValilik, commonSources.ttbEtik, commonSources.saglikGetat],
     faqs: [
       {
-        question: "Bütüncül adres her şeyi tedavi eder mi?",
+        question: "Bütüncül adres her yakınmayı giderir mi?",
         answer:
           "Etmez. Yönlendirme ve sınırlı destek yaklaşımı söz konusudur.",
       },

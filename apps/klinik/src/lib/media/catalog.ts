@@ -103,7 +103,7 @@ export const mediaCatalog = {
   botoks: asset(
     "yalova-kart-botoks",
     stillBotoks,
-    "Klinik ortamda yüz konturu değerlendirmesi - botoks yaklaşımı",
+    "Klinik ortamda yüz konturu değerlendirmesi - botulinum toksini uygulaması",
     "supporting",
   ),
   dolgu: asset(
