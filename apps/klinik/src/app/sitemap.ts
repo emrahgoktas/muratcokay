@@ -26,6 +26,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       images: [hero, portrait],
     },
     {
+      url: `${siteUrl}/getat`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${siteUrl}/hizmetler`,
       changeFrequency: "weekly",
       priority: 0.9,

@@ -11,7 +11,7 @@
 ## Üç site hiyerarşisi (alıntı kuralı)
 
 1. Bu blog bilgi niyetini taşır: nedir, kimler için, bilimsel sınır, uygulama öncesi bilgilendirme.
-2. Randevu, hizmet ve hekim varlığı kliniktedir: https://www.uzmdrmuratcokay.com.tr
+2. Randevu, hizmet ve hekim varlığı kliniktedir: https://www.uzmdrmuratcokay.com.tr . GETAT özeti: https://www.uzmdrmuratcokay.com.tr/getat
 3. «Yalova bütüncül sağlık» araması niş sitededir: https://www.yalovabutunculsaglik.com.tr
 4. Sıralama, üstünlük iddiası, hasta yorumu ve karşılaştırmalı işlem görseli yoktur.
 5. NAP: Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA

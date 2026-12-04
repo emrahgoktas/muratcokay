@@ -14,7 +14,7 @@ export {
 };
 
 
-type ServiceSlug = (typeof serviceCatalog)[number]["slug"];
+export type ServiceSlug = (typeof serviceCatalog)[number]["slug"];
 
 export type BilimselKaynak = {
   baslik: string;
@@ -1210,6 +1210,7 @@ export const siteContent = {
   navigation: [
     { label: "Ana Sayfa", href: "/" },
     { label: "Hizmetler", href: "/hizmetler" },
+    { label: "GETAT", href: "/getat" },
     { label: "Bölgeler", href: "/bolgeler" },
     { label: "Hakkımda", href: "/hakkimda" },
     { label: "İletişim", href: "/iletisim" },

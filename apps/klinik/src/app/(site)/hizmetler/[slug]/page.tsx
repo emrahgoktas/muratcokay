@@ -24,6 +24,7 @@ import {
 } from "@/lib/content";
 import { mediaForService } from "@/lib/media/catalog";
 import { CrossSiteCta } from "@/components/seo/CrossSiteCta";
+import { EvidenceBox } from "@/components/seo/EvidenceBox";
 import { HealthReviewNotice } from "@/components/seo/HealthReviewNotice";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { LinkifiedText } from "@/components/seo/LinkifiedText";
@@ -37,6 +38,7 @@ import { CrossSiteLink } from "@muratcokay/ui";
 import { serviceBlogGuides, serviceBlogTargets } from "@/lib/seo/internal-links";
 import { withSocialMeta } from "@/lib/seo/metadata";
 import { servicePageGraph } from "@/lib/seo/schema";
+import { serviceAnswerLead } from "@/lib/service-answers";
 import { serviceLongform } from "@/lib/service-longform";
 
 type ServiceDetailPageProps = {
@@ -197,7 +199,11 @@ export default async function ServiceDetailPage({
           <h1 className="mt-4 text-4xl font-bold tracking-tight text-primary sm:text-5xl">
             {heading}
           </h1>
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-foreground">
+            {serviceAnswerLead[service.slug]}
+          </p>
           <HealthReviewNotice updatedOn={service.sonGuncelleme} />
+          <EvidenceBox slug={service.slug} />
           {longform ? (
             longform.lead.map((paragraph) => (
               <p
@@ -402,6 +408,8 @@ export default async function ServiceDetailPage({
             <CrossSiteLink
               href={blogGuide.url}
               currentSite={sites.klinik}
+              follow
+              literal
               className="group flex min-h-36 flex-col rounded-2xl border border-secondary/30 bg-background p-5 transition-all hover:-translate-y-1 hover:shadow-md"
             >
               <span className="text-xs font-semibold tracking-wide text-secondary uppercase">
@@ -422,6 +430,8 @@ export default async function ServiceDetailPage({
               <CrossSiteLink
                 href={blogLocal.url}
                 currentSite={sites.klinik}
+                follow
+                literal
                 className="group flex min-h-36 flex-col rounded-2xl border border-secondary/30 bg-background p-5 transition-all hover:-translate-y-1 hover:shadow-md"
               >
                 <span className="text-xs font-semibold tracking-wide text-secondary uppercase">

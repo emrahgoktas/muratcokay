@@ -15,6 +15,7 @@ export const pillar = createPillar({
     "ozon-tedavisinin-kullanim-alanlari",
   ],
   introduction: [
+    "GETAT, hacamat, akupunktur, tıbbi sülük ve ozon gibi başlıkların yetkili hekim ortamında konuşulmasıdır. Mevcut tanı ve ilaç takibinin yerine geçmez. Bu rehber her başlığın sınırını ayırır ve sonuç bildirmez. Bu karar ancak muayeneden sonra kurulur.",
     "Geleneksel ve tamamlayıcı tıp (GETAT), hekim değerlendirmesiyle ve yürürlükteki mevzuat çerçevesinde konuşulabilen yaklaşımları kapsar. Yalova'da hacamat, akupunktur, sülük ve ozon başlıkları sık aranır. Bu rehber, bu başlıkları mucize vaadi olmadan, yönetim ve destek dilinde açıklar.",
     "GETAT, kanıta dayalı tıbbın yerine geçmez. Tanısı konmuş bir hastalıkta ilgili hekimlik alanı ertelenemez. Tamamlayıcı sözcüğü, 'yerine' değil 'yanında ve uygunsa' anlamına gelir. Bu ayrım, güvenliğin ilk cümlesidir.",
     "Sağlık Bakanlığı'nın GETAT birim ve uygulama çerçevesi, yetki, hijyen ve kayıt yükümlülüğünü belirler. Evde veya yetkisiz ortamda yapılan uygulamalar bu rehberin konusu değildir ve önerilmez. Kişi, uygulayıcının hekimliğini ve ortamın niteliğini sorma hakkına sahiptir.",

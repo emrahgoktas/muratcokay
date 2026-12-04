@@ -71,7 +71,12 @@ const defaultSocial = withSocialMeta({
 export const siteMetadata: Metadata = {
   metadataBase: new URL(siteContent.seo.siteUrl),
   verification: {
-    google: "aJE1MNmOz2Vmnj_WjRXDuWB8MHzfG0aaBMp6Q-9Su8k",
+    google:
+      process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ||
+      "aJE1MNmOz2Vmnj_WjRXDuWB8MHzfG0aaBMp6Q-9Su8k",
+    other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+      : undefined,
   },
   title: {
     default: siteContent.brand.siteName,
