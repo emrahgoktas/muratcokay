@@ -25,3 +25,9 @@ export function formatReviewDate(iso: string = contentReviewDate) {
   const monthName = MONTHS[Number(month) - 1] ?? month;
   return `${Number(day)} ${monthName} ${year}`;
 }
+
+/** `YYYY-MM-DD` → `29.11.2026`. */
+export function formatReviewDateNumeric(iso: string = contentReviewDate) {
+  const [year, month, day] = iso.split("-");
+  return `${day}.${month}.${year}`;
+}

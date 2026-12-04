@@ -5,5 +5,9 @@ export {
   serviceCategories,
 } from "./catalog";
 export { crossSiteRel, neutralBrandAnchor } from "./cross-site";
-export { contentReviewDate, formatReviewDate } from "./dates";
+export {
+  contentReviewDate,
+  formatReviewDate,
+  formatReviewDateNumeric,
+} from "./dates";
 export { contact, doctor, legalNotice, sites } from "./identity";

@@ -67,6 +67,10 @@ export const clinicServiceUrls = {
 
 export const articleToClinic: Record<string, { url: string; title: string }> = {
   "botoks-kimler-icin-uygundur": { url: clinicServiceUrls.botoks, title: "Yalova botoks uygulaması" },
+  "botulinum-toksini-etkisi-ne-kadar-surer": { url: clinicServiceUrls.botoks, title: "Botulinum Toksini Uygulaması" },
+  "botulinum-toksini-sonrasi-dikkat": { url: clinicServiceUrls.botoks, title: "Botulinum Toksini Uygulaması" },
+  "dolgu-sonrasi-nelere-dikkat-edilir": { url: clinicServiceUrls.dolgu, title: "Dolgu ile Yüzde Hacimlendirme" },
+  "dolgu-kimlere-uygulanmaz": { url: clinicServiceUrls.dolgu, title: "Dolgu ile Yüzde Hacimlendirme" },
   "dogal-gorunumlu-dolgu-uygulamalari": { url: clinicServiceUrls.dolgu, title: "Yalova dolgu uygulaması" },
   "sivi-yuz-germe-hacim-vermeden-sikilasma": { url: clinicServiceUrls.siviYuz, title: "Yalova sıvı yüz germe" },
   "sivi-yuz-germe-nedir": { url: clinicServiceUrls.siviYuz, title: "Yalova sıvı yüz germe" },

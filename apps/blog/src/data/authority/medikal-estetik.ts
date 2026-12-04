@@ -21,6 +21,10 @@ export const pillar = createPillar({
     "yalovada-mezoterapi-yapan-yerler",
     "yalovada-lazer-yapan-yerler",
     "yalovada-ip-aski-yapan-yerler",
+    "botulinum-toksini-etkisi-ne-kadar-surer",
+    "botulinum-toksini-sonrasi-dikkat",
+    "dolgu-sonrasi-nelere-dikkat-edilir",
+    "dolgu-kimlere-uygulanmaz",
   ],
   introduction: [
     "Medikal estetik, yüz ve cilt görünümüne yönelik hekim değerlendirmesiyle planlanan uygulamaları kapsar. Yalova'da bu alana ilgi artarken bilgi kirliliği de artmıştır. Bu rehber, botoks, dolgu, sıvı yüz germe, leke-matlık yönetimi ve saç dökülmesi başlıklarını abartısız bir dille açıklar. Amaç, kişinin hekimle daha nitelikli soru sormasını sağlamaktır.",

@@ -27,9 +27,25 @@ export type PillarContent = {
   faqs: readonly ContentFaq[];
 };
 
+export type PageLink = {
+  href: string;
+  title: string;
+};
+
+export type ProcedureFacts = {
+  procedureType?: string;
+  bodyLocation?: string;
+  howPerformed?: string;
+  preparation?: string;
+  followup?: string;
+  contraindication?: string;
+};
+
 export type ClusterContent = {
   slug: string;
   title: string;
+  /** Belge başlığı. Doluysa marka soneki eklenmez ve 60 karakteri geçmez. */
+  metaTitle?: string;
   pillarSlug: string;
   category: "estetik" | "butuncul-saglik" | "getat" | "yalova-saglik";
   description: string;
@@ -39,4 +55,6 @@ export type ClusterContent = {
   sources: readonly ExternalSource[];
   faqs: readonly ContentFaq[];
   keywords: readonly string[];
+  procedure?: ProcedureFacts;
+  outgoing?: readonly PageLink[];
 };

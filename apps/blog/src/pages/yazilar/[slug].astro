@@ -11,6 +11,7 @@ import RelatedContent from "../../components/RelatedContent.astro";
 import { clusters, getPillar } from "../../data/authority";
 import type { ClusterContent } from "../../data/authority/types";
 import { clinicLinks } from "../../data/links";
+import { editorialCards } from "../../data/authority/editorial-cards";
 import { articleToClinic, clusterTwins } from "../../lib/seo/internal-links";
 import { site } from "../../data/site";
 import BaseLayout from "../../layouts/BaseLayout.astro";
@@ -77,16 +78,17 @@ const articleSchema = articlePageGraph({
 });
 const lastUpdatedLabel = formatDateTr(clusterPost.lastUpdated);
 const twin = clusterTwins[post.slug];
+const cards = editorialCards[post.slug] ?? [];
 ---
 
 <BaseLayout
-  title={post.title}
+  title={post.metaTitle ?? post.title}
   description={post.description}
+  exactTitle={Boolean(post.metaTitle) || post.slug === "botoks-kimler-icin-uygundur"}
   ogType="article"
   datePublished={clusterPost.lastUpdated}
   dateModified={clusterPost.lastUpdated}
   section={categoryLabel}
-  exactTitle={post.slug === "botoks-kimler-icin-uygundur"}
 >
   <script
     is:inline
@@ -215,6 +217,38 @@ const twin = clusterTwins[post.slug];
               )
             }
 
+            {
+              clusterPost.outgoing && clusterPost.outgoing.length > 0 && (
+                <section id="ilgili-sayfalar" aria-labelledby="ilgili-sayfalar-title">
+                  <h2 id="ilgili-sayfalar-title">İlgili sayfalar</h2>
+                  <ul>
+                    {clusterPost.outgoing.map((link) => (
+                      <li>
+                        <a href={link.href} rel={crossSiteRel(link.href, site.url)}>
+                          {link.title}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )
+            }
+            {
+              cards.length > 0 && (
+                <section id="yeni-bilgilendirme" aria-labelledby="yeni-bilgilendirme-title">
+                  <h2 id="yeni-bilgilendirme-title">İlgili bilgilendirme</h2>
+                  <ul>
+                    {cards.map((link) => (
+                      <li>
+                        <a href={link.href} rel={crossSiteRel(link.href, site.url)}>
+                          {link.title}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )
+            }
             <section id="ilgili-yazilar" aria-labelledby="ilgili-yazilar-title">
               <h2 id="ilgili-yazilar-title">Aynı Konudaki Diğer Yazılar</h2>
               <div class="visual-card-grid">
@@ -264,6 +298,9 @@ const twin = clusterTwins[post.slug];
               </aside>
             )}
 
+            <p class="article-note">
+              Bu sayfa genel bilgilendirme amaçlıdır; tanı ve tedavi yerine geçmez.
+            </p>
             <AuthorBox />
           </article>
         </div>
