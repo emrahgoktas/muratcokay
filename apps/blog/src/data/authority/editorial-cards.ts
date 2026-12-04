@@ -1,6 +1,7 @@
 import type { PageLink } from "./types";
 
 const blog = "https://www.yalovamedikalestetik.com.tr";
+const nis = "https://www.yalovabutunculsaglik.com.tr";
 
 /** Mevcut yazılardan yeni sayfalara. Görünen metin hedef H1'dir. */
 export const editorialCards: Record<string, readonly PageLink[]> = {
@@ -34,6 +35,26 @@ export const editorialCards: Record<string, readonly PageLink[]> = {
     {
       href: `${blog}/yazilar/sacta-prp-kac-seans/`,
       title: "Saçta PRP Uygulaması Kaç Seans Konuşulabilir?",
+    },
+  ],
+  "hacamat-nedir-bilimsel-perspektif": [
+    {
+      href: `${nis}/yazilar/kuru-yas-hacamat-farki/`,
+      title: "Kuru Hacamat ile Yaş Hacamat Arasındaki Fark Nedir?",
+    },
+    {
+      href: `${nis}/yazilar/hacamat-sonrasi-dikkat/`,
+      title: "Hacamat Sonrası Nelere Dikkat Edilir?",
+    },
+  ],
+  "akupunktur-hangi-durumlarda-tercih-edilir": [
+    {
+      href: `${nis}/yazilar/akupunktur-etkisi-ne-kadar-surer/`,
+      title: "Akupunkturun Etkisi Ne Kadar Süre Konuşulabilir?",
+    },
+    {
+      href: `${nis}/yazilar/akupunktur-kimlere-uygulanmaz/`,
+      title: "Akupunktur Kimlere Uygulanmaz?",
     },
   ],
   "dogal-gorunumlu-dolgu-uygulamalari": [

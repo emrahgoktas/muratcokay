@@ -70,3 +70,10 @@ Uygulamalar Yalova Merkez'deki muayenehanede yapılır. Çevre ilçelerden gelen
 2. Plan — uygun bulunan seçenekler, sınırlar ve riskler.
 3. Uygulama — mevzuat, yöntem ve hijyen standartları.
 4. Takip — gerekli görülürse kontrol planı.
+
+## Bilgilendirme yazıları
+
+- [Kuru Hacamat ile Yaş Hacamat Arasındaki Fark Nedir?](https://www.yalovabutunculsaglik.com.tr/yazilar/kuru-yas-hacamat-farki/): Kuru kupa deriyi delmez; yaş kupa kan alır. Hijyen ve anemi riski farklıdır.
+- [Hacamat Sonrası Nelere Dikkat Edilir?](https://www.yalovabutunculsaglik.com.tr/yazilar/hacamat-sonrasi-dikkat/): İz, pansuman ve duş işlem türüne göre değişir. Ateş beklenmeden bildirilir.
+- [Akupunkturun Etkisi Ne Kadar Süre Konuşulabilir?](https://www.yalovabutunculsaglik.com.tr/yazilar/akupunktur-etkisi-ne-kadar-surer/): Süre tanıya göre değişir. Sabit ay veya seans vaadi yoktur.
+- [Akupunktur Kimlere Uygulanmaz?](https://www.yalovabutunculsaglik.com.tr/yazilar/akupunktur-kimlere-uygulanmaz/): Enfeksiyon, kontrolsüz kanama ve acil tabloda iğne ertelenir.

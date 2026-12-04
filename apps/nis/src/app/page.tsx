@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import {
   contact,
   crossSiteRel,
@@ -20,6 +22,7 @@ import {
   readingMedia,
   situationMedia,
 } from "@/lib/media";
+import { getatArticles } from "@/lib/getat-yazilari";
 import { siteContent } from "@/lib/page-content";
 import { homeJsonLd } from "@/lib/schema";
 
@@ -304,6 +307,19 @@ export default function HomePage() {
             })}
           </div>
         </div>
+      </section>
+
+      <section id="bilgilendirme" className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+        <h2 className="font-serif text-3xl text-primary">Bilgilendirme yazıları</h2>
+        <ul className="mt-4 list-disc space-y-2 pl-5">
+          {getatArticles.map((article) => (
+            <li key={article.slug}>
+              <Link href={`/yazilar/${article.slug}/`} className="underline">
+                {article.title}
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section id="surec" className="relative scroll-mt-24 overflow-hidden">
