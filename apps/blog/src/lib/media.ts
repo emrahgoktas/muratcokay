@@ -106,7 +106,7 @@ export const mediaCatalog = {
   botoks: asset(
     "yalova-kart-botoks",
     stillBotoks,
-    "Ucu damlacıklı steril enjektör iğnesi — botoks hazırlığı",
+    "Ucu damlacıklı steril enjektör iğnesi — botulinum toksini uygulaması hazırlığı",
     "supporting",
   ),
   dolgu: asset(

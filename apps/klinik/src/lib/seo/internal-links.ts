@@ -122,7 +122,7 @@ export const serviceBlogGuides: Record<
 > = {
   botoks: {
     url: BLOG.botoks,
-    title: "Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler",
+    title: "Botulinum Toksini Uygulaması Kimler İçin Uygundur?",
   },
   "cilt-alti-subdermal-lazer": {
     url: BLOG.pillarAesthetic,
@@ -158,7 +158,7 @@ export const serviceBlogTargets: Record<
 > = {
   botoks: {
     url: BLOG.botoks,
-    title: "Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler",
+    title: "Botulinum Toksini Uygulaması Kimler İçin Uygundur?",
   },
   "cilt-alti-subdermal-lazer": {
     url: BLOG.pillarAesthetic,
@@ -193,7 +193,7 @@ const blogRecords: InternalLink[] = [
   { id: "blog-pillar-aesthetic", title: "Medikal Estetik Rehberi", url: BLOG.pillarAesthetic, path: "/rehberler/medikal-estetik/", site: "blog", kind: "pillar", category: "aesthetic", keywords: ["medikal estetik", "botoks", "dolgu"] },
   { id: "blog-pillar-getat", title: "GETAT Rehberi", url: BLOG.pillarGetat, path: "/rehberler/getat/", site: "blog", kind: "pillar", category: "getat", keywords: ["GETAT", "hacamat", "akupunktur"] },
   { id: "blog-pillar-yalova", title: "Yalova Sağlık Rehberi", url: BLOG.pillarYalova, path: "/rehberler/yalova-saglik/", site: "blog", kind: "pillar", category: "local", keywords: ["sağlık turizmi", "termal"] },
-  { id: "blog-botoks", title: "Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler", url: BLOG.botoks, path: "/yazilar/botoks-kimler-icin-uygundur/", site: "blog", kind: "article", category: "aesthetic", keywords: ["botoks", "botulinum toksini"] },
+  { id: "blog-botoks", title: "Botulinum Toksini Uygulaması Kimler İçin Uygundur?", url: BLOG.botoks, path: "/yazilar/botoks-kimler-icin-uygundur/", site: "blog", kind: "article", category: "aesthetic", keywords: ["botoks", "botulinum toksini"] },
   { id: "blog-dolgu", title: "Doğal Görünümlü Dolgu", url: BLOG.dolgu, path: "/yazilar/dogal-gorunumlu-dolgu-uygulamalari/", site: "blog", kind: "article", category: "aesthetic", keywords: ["dolgu"] },
   { id: "blog-sivi", title: "Sıvı Yüz Germe", url: BLOG.siviYuz, path: "/yazilar/sivi-yuz-germe-hacim-vermeden-sikilasma/", site: "blog", kind: "article", category: "aesthetic", keywords: ["sıvı yüz germe"] },
   { id: "blog-leke", title: "Yüz Lekeleri ve Matlık", url: BLOG.leke, path: "/yazilar/yuz-lekeleri-matlik-bilimsel-yaklasimlar/", site: "blog", kind: "article", category: "aesthetic", keywords: ["yüz lekeleri", "lazer"] },

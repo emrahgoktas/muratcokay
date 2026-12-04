@@ -26,7 +26,7 @@ export const contactFormUi = {
   error: "Ad, telefon, konu ve onay alanlarını kontrol edin.",
   topics: [
     "Genel bilgi / randevu",
-    "Botoks veya dolgu",
+    "Botulinum toksini veya dolgu",
     "Yüz ve cilt uygulamaları",
     "Saç dökülmesi",
     "Fibromiyalji",

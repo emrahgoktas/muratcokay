@@ -95,7 +95,7 @@ export function generatePhysicianSchema(): JsonLdNode {
     telephone: phone,
     email: siteContent.contact.email.display,
     jobTitle: doctor.jobTitle,
-    description: doctor.biographyParagraphs.join(" "),
+    description: doctor.shortBio,
     address: postalAddress,
     knowsAbout: [
       ...Object.values(serviceCategories),
@@ -103,11 +103,7 @@ export function generatePhysicianSchema(): JsonLdNode {
     ],
     worksFor: { "@id": schemaIds.clinic },
     affiliation: { "@id": schemaIds.organization },
-    sameAs: [
-      schemaIds.person,
-      "https://www.yalovamedikalestetik.com.tr/",
-      "https://www.yalovabutunculsaglik.com.tr/",
-    ],
+    sameAs: [...doctor.sameAs],
   };
 }
 
@@ -120,13 +116,9 @@ export function generatePersonSchema(): JsonLdNode {
     url: `${siteUrl}/hakkimda`,
     image: absoluteMediaUrl(siteUrl, mediaCatalog.portrait),
     jobTitle: doctor.jobTitle,
-    description: doctor.biographyParagraphs.join(" "),
-    alumniOf: {
-      "@type": "EducationalOrganization",
-      name: "Yalova Eğitim ve Araştırma Hastanesi GETAT Ünitesi",
-    },
+    description: doctor.shortBio,
     worksFor: { "@id": schemaIds.clinic },
-    sameAs: schemaIds.physician,
+    sameAs: [...doctor.sameAs],
   };
 }
 
@@ -141,10 +133,6 @@ export function generateMedicalClinicSchema(): JsonLdNode {
     address: postalAddress,
     geo,
     image: absoluteMediaUrl(siteUrl, mediaCatalog.hero),
-    medicalSpecialty: [
-      "Medikal Estetik",
-      "Geleneksel ve Tamamlayıcı Tıp",
-    ],
     employee: { "@id": schemaIds.physician },
     availableService: serviceCatalog.map((service) => ({
       "@id": pageId(`/hizmetler/${service.slug}`, "procedure"),

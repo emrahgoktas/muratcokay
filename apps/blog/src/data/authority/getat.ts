@@ -29,9 +29,9 @@ export const pillar = createPillar({
       title: "Yasal ve Etik Çerçeve",
       paragraphs: [
         "GETAT uygulamaları, belirli eğitim ve yetki koşullarına bağlıdır. Bu koşullar, uygulamanın 'geleneksel' oluşundan bağımsızdır. Hijyen, atık yönetimi, onam ve kayıt, modern hekimliğin parçasıdır.",
-        "Tanıtım kuralları hasta yorumu, öncesi-sonrası görsel, fiyat ve üstünlük iddiasını yasaklar. Bu sayfada bu unsurlar yoktur. Bunun yerine kimler için konuşulabileceği, kimler için ertelenmesi gerektiği ve belirsizliğin nasıl anlatılacağı yer alır.",
+        "Tanıtım kuralları hasta yorumu, karşılaştırmalı işlem görseli, fiyat ve üstünlük iddiasını yasaklar. Bu sayfada bu unsurlar yoktur. Bunun yerine kimler için konuşulabileceği, kimler için ertelenmesi gerektiği ve belirsizliğin nasıl anlatılacağı yer alır.",
         "Hekimlik etiği, kanıt düzeyini abartmamayı gerektirir. Bazı yöntemlerde geleneksel kullanım uzun, modern kanıt ise sınırlı veya karışıktır. Bu durum saklanmaz. Kişi, sınırlı kanıtı bildikten sonra karar verebilmelidir.",
-        "Yalova'daki okur, İstanbul veya başka kentlerde duyduğu iddiaları bu çerçeveyle süzebilir. 'Şifa garantisi' ile 'destek yaklaşımı' aynı cümlede durmaz. Rehber ikinci dili seçer.",
+        "Yalova'daki okur, İstanbul veya başka kentlerde duyduğu iddiaları bu çerçeveyle süzebilir. 'Sonuç vaadi' ile 'destek yaklaşımı' aynı cümlede durmaz. Rehber ikinci dili seçer.",
       ],
     },
     {
@@ -151,7 +151,7 @@ export const clusters = [
     keywords: ["hacamat", "kupa"],
     introduction: [
       "Hacamat, uzun geleneksel kullanım öyküsü olan bir uygulamadır. Modern hekimlikte mekanizma ve seçilmiş katkılar tartışılır; evrensel çözüm olarak sunulmaz. Bu yazı Yalova'daki okura bilimsel sınırları anlatır.",
-      "Amaç, 'toksin atma' sloganını bırakıp uygunluk, hijyen ve rıza diline geçmektir. Dilimiz yönetim ve destektir; şifa garantisi yoktur.",
+      "Amaç, 'toksin atma' sloganını bırakıp uygunluk, hijyen ve rıza diline geçmektir. Dilimiz yönetim ve destektir; sonuç vaadi yoktur.",
     ],
     sections: [
       {
@@ -344,7 +344,7 @@ export const clusters = [
     lastUpdated: contentReviewDate,
     keywords: ["sülük", "hirudoterapi"],
     introduction: [
-      "Sülük tedavisi, tıp tarihinde izi olan ve belirli cerrahi bağlamlarda da tartışılan bir uygulamadır. Modern yorum, romantize edilmiş 'doğal şifa' anlatısının değil; kaynak güvenliği, hijyen ve uygunluğun yorumudur.",
+      "Sülük tedavisi, tıp tarihinde izi olan ve belirli cerrahi bağlamlarda da tartışılan bir uygulamadır. Modern yorum, romantize edilmiş 'doğal iyileşme' anlatısının değil; kaynak güvenliği, hijyen ve uygunluğun yorumudur.",
       "Yalova'da varis veya hemoroid başlıklarıyla birlikte anılabilir. Bu, evrensel çözüm olduğu anlamına gelmez.",
     ],
     sections: [
@@ -497,7 +497,7 @@ export const clusters = [
     sources: [commonSources.saglikGetat, commonSources.ttbEtik, commonSources.whoTm],
     faqs: [
       {
-        question: "Ozon her hastalığı tedavi eder mi?",
+        question: "Ozon her hastalıkta kullanılır mı?",
         answer:
           "Etmez. Kullanım alanı iddiası abartılmamalıdır. İlgili hekimlik alanı ertelenmez.",
       },

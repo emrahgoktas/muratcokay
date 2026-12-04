@@ -50,7 +50,7 @@ export async function generateMetadata({
     title: {
       absolute: `${location.name} Medikal Estetik ve Bütüncül Sağlık | ${siteContent.brand.name}`,
     },
-    description: `${location.fromName} Yalova Merkez'deki kliniğimize ulaşım. Botoks, dolgu, hacamat, akupunktur ve bütüncül sağlık hizmetleri.`,
+    description: `${location.fromName} Yalova Merkez'deki kliniğimize ulaşım. Botulinum toksini, dolgu, hacamat, akupunktur ve bütüncül sağlık hizmetleri.`,
     path: `/bolgeler/${location.slug}`,
     imageTitle: `${location.name} | Yalova Sağlık`,
   });

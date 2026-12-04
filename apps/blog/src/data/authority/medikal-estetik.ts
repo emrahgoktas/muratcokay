@@ -6,7 +6,7 @@ export const pillar = createPillar({
   slug: "medikal-estetik",
   title: "Medikal Estetik Rehberi",
   description:
-    "Yalova'da botoks, dolgu, sıvı yüz germe, lazer, mezoterapi ve saç dökülmesi yaklaşımlarını bilimsel sınırlar ve etik bilgilendirme dilinde anlatan kapsamlı rehber.",
+    "Yalova'da botulinum toksini uygulaması, dolgu, sıvı yüz germe, lazer, mezoterapi ve saç dökülmesi yaklaşımlarını bilimsel sınırlar ve etik bilgilendirme dilinde anlatan kapsamlı rehber.",
   lastUpdated: contentReviewDate,
   clusterSlugs: [
     "sivi-yuz-germe-hacim-vermeden-sikilasma",
@@ -23,9 +23,9 @@ export const pillar = createPillar({
     "yalovada-ip-aski-yapan-yerler",
   ],
   introduction: [
-    "Medikal estetik, yüz ve cilt görünümüne yönelik hekim değerlendirmesiyle planlanan uygulamaları kapsar. Yalova'da bu alana ilgi artarken bilgi kirliliği de artmıştır. Bu rehber, botoks, dolgu, sıvı yüz germe, leke-matlık yönetimi ve saç dökülmesi başlıklarını abartısız bir dille açıklar. Amaç, kişinin hekimle daha nitelikli soru sormasını sağlamaktır.",
+    "Medikal estetik, yüz ve cilt görünümüne yönelik hekim değerlendirmesiyle planlanan uygulamaları kapsar. Yalova'da bu alana ilgi artarken bilgi kirliliği de artmıştır. Bu rehber, botulinum toksini uygulaması, dolgu, sıvı yüz germe, leke-matlık yönetimi ve saç dökülmesi başlıklarını abartısız bir dille açıklar. Amaç, kişinin hekimle daha nitelikli soru sormasını sağlamaktır.",
     "Estetik amaçlı bir işlem bile tıbbi işlemdir. Anatomi, kullanılan madde, uygulama derinliği, hijyen ve olası etkiler evde izlenen videolarla öğrenilemez. 'Doğal görünüm' hedefi, daha az madde kullanmak kadar doğru yer, doğru aday ve doğru beklenti demektir. Her yüz aynı planı kaldırmaz.",
-    "Yürürlükteki tanıtım kuralları hasta yorumu, öncesi-sonrası görsel, fiyat ve üstünlük iddiasını yasaklar. Bu sayfada bu unsurlar yoktur. Bunun yerine değerlendirme sırası, kimler için uygun olmayabileceği ve iyileşme sürecinin kişiye göre değişebileceği anlatılır.",
+    "Yürürlükteki tanıtım kuralları hasta yorumu, karşılaştırmalı işlem görseli, fiyat ve üstünlük iddiasını yasaklar. Bu sayfada bu unsurlar yoktur. Bunun yerine değerlendirme sırası, kimler için uygun olmayabileceği ve iyileşme sürecinin kişiye göre değişebileceği anlatılır.",
     "Rehberin alt yazıları her yöntemi ayrı derinleştirir. Buradaki metin ise ortak omurgayı kurar: önce yüz ve cilt analizi, sonra seçeneklerin sınırları, ardından rıza ve izlem. Medikal estetik, bütüncül sağlıktan kopuk değildir; uyku, güneş, sigara ve ilaçlar sonucu etkiler.",
   ],
   sections: [
@@ -35,12 +35,12 @@ export const pillar = createPillar({
       paragraphs: [
         "İyi bir plan, kişinin rahatsız olduğu tek çizgiye bakmakla başlamaz. Mimik alışkanlığı, cilt kalınlığı, yağ yastıkçıklarının dağılımı, asimetri ve diş-çene ilişkisi birlikte okunur. Fotoğraf çekmek yerine ışık altında durağan ve hareketli yüz incelenir.",
         "Cilt tipi, leke eğilimi, akne öyküsü ve daha önceki işlemler sonraki seçimi değiştirir. Lazer veya kimyasal soyma düşünülen bir ciltte aktif enfeksiyon veya taze bronzlaşma varsa plan ertelenebilir. Acele, komplikasyon riskini artırır.",
-        "Kişinin beklentisi ölçülür. 'Hiç mimik kalmasın' isteği ile 'yalnızca yorgun görünümü azaltayım' isteği aynı botoks planı değildir. Beklenti uyuşmazlığı, teknikten bağımsız memnuniyetsizlik üretir. Bu nedenle görüşmenin ilk bölümü dinlemektir.",
+        "Kişinin beklentisi ölçülür. 'Hiç mimik kalmasın' isteği ile 'yalnızca yorgun görünümü azaltayım' isteği aynı botulinum toksini planı değildir. Beklenti uyuşmazlığı, teknikten bağımsız memnuniyetsizlik üretir. Bu nedenle görüşmenin ilk bölümü dinlemektir.",
       ],
     },
     {
       id: "botoks-ve-dolgu",
-      title: "Botoks ve Dolgu: Farklı Araçlar",
+      title: "Botulinum Toksini ve Dolgu: Farklı Araçlar",
       paragraphs: [
         "Botulinum toksini, belirli kasların kasılma gücünü geçici olarak azaltmak üzere kullanılır. Dolgu ise hacim ve kontur için farklı bir araçtır. Birinin uygun olduğu yerde diğeri gereksiz, hatta zararlı olabilir. Bu ayrım, 'estetik iğne' diye tekilleştirilen anlatıları bozar.",
         "Doğal görünümlü dolgu, yüze yabancı bir maske eklemek değil; kaybolan desteği ölçülü biçimde konuşmaktır. Aşırı hacim, ışıkta ve hareket halinde daha belirgin durur. Bu yüzden plan anatomik bölgelere ve kişinin yaşına göre sınırlanır.",
@@ -97,21 +97,21 @@ export const pillar = createPillar({
       title: "Yasal ve Etik Çerçeve",
       paragraphs: [
         "Hekimlik etiği, gerçekçi olmayan vaatten kaçınmayı gerektirir. Filtreli sosyal medya görselleri tıbbi sonuç değildir. Bu rehber o görsellerle yarışmaz.",
-        "Fiyat, paket ve 'ücretsiz muayene garantisi' dili kullanılmaz. Bilgi verilir, karar kişi ve hekim arasında kalır.",
+        "Fiyat, paket ve ücretsiz muayene vaadi kullanılmaz. Bilgi verilir, karar kişi ve hekim arasında kalır.",
         "Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanan bu metin, Yalova'daki okura sakin bir sözlük ve sıra sunar. Uygulama kararı metinden değil, muayeneden çıkar.",
       ],
     },
   ],
   faqs: [
     {
-      question: "Botoks ve dolgu aynı şey midir?",
+      question: "Botulinum toksini ve dolgu aynı şey midir?",
       answer:
-        "Değildir. Botoks kas hareketini geçici azaltmaya, dolgu ise hacim ve kontura yönelik farklı araçlardır.",
+        "Değildir. Botulinum toksini uygulaması kas hareketini geçici azaltmaya, dolgu ise hacim ve kontura yönelik farklı araçlardır.",
     },
     {
-      question: "Doğal görünüm garanti midir?",
+      question: "Doğal görünüm vaat edilir mi?",
       answer:
-        "Garanti edilmez. Anatomi, ürün, teknik ve iyileşme süreci sonucu etkiler. Beklenti görüşmede netleştirilir.",
+        "Vaat edilmez. Anatomi, ürün, teknik ve iyileşme süreci sonucu etkiler. Beklenti görüşmede netleştirilir.",
     },
     {
       question: "Aynı gün tüm işlemler yapılır mı?",
@@ -305,7 +305,7 @@ export const clusters = [
           "Kullanılan maddeye ve bölgeye göre süre değişir. Kalıcılık vaat edilmez.",
       },
       {
-        question: "Botoksla aynı anda yapılır mı?",
+        question: "Botulinum toksini uygulamasıyla aynı anda yapılır mı?",
         answer:
           "Bazen aynı planda konuşulabilir. Yüz durumu ve işlem yükü hekime kalır.",
       },
@@ -322,7 +322,7 @@ export const clusters = [
       {
         question: "Herkese dolgu gerekir mi?",
         answer:
-          "Gerekmez. Bazı yüzlerde hacim değil cilt kalitesi veya botoks daha uygun olabilir.",
+          "Gerekmez. Bazı yüzlerde hacim değil cilt kalitesi veya botulinum toksini uygulaması daha uygun olabilir.",
       },
       {
         question: "Bu yazı fiyat bilgisi içerir mi?",
@@ -527,7 +527,7 @@ export const clusters = [
   }),
   createCluster({
     slug: "botoks-kimler-icin-uygundur",
-    title: "Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler",
+    title: "Botulinum Toksini Uygulaması Kimler İçin Uygundur?",
     pillarSlug: "medikal-estetik",
     category: "estetik",
     description:
@@ -535,7 +535,7 @@ export const clusters = [
     lastUpdated: contentReviewDate,
     keywords: ["botoks", "mimik"],
     introduction: [
-      "Botoks sözcüğü günlük dilde genelleşmiştir; tıbbi karşılığı ise belirli kas gruplarına yönelik geçici bir yaklaşımdır. Bu yazı, kimler için konuşulabileceğini ve kimler için ertelenmesi gerektiğini anlatır.",
+      "Botulinum toksini uygulaması, belirli kas gruplarına yönelik geçici bir yaklaşımdır. Bu yazı, kimler için konuşulabileceğini ve kimler için ertelenmesi gerektiğini anlatır.",
       "Amaç yüzü hareketsiz bırakmak değildir. Ölçülü plan, ifadeyi korumaya çalışır. Sonuç vaadi yoktur.",
     ],
     sections: [
@@ -567,7 +567,7 @@ export const clusters = [
         id: "dolgu-ayrimi",
         title: "Dolgu ile Ayrım",
         paragraphs: [
-          "Hacim kaybı botoksla düzelmez. Çizgi derinliği yerçekimi ve hacimle de ilişkilidir. Yanlış araç seçimi doğal görünümü bozar.",
+          "Hacim kaybı botulinum toksini uygulamasıyla düzelmez. Çizgi derinliği yerçekimi ve hacimle de ilişkilidir. Yanlış araç seçimi doğal görünümü bozar.",
           "Bazen iki yaklaşım farklı zamanlarda konuşulur. Otomatik kombinasyon yoktur.",
         ],
       },
@@ -586,7 +586,7 @@ export const clusters = [
           "Uygulama bir hekim işidir. Türk Tabipleri Birliği meslek etiği kuralları, bilgilendirme ve aydınlatılmış onamı hekimin sorumluluğunda tutar. Kişi, işlemi kimin yapacağını ve muayenehanenin ruhsatlı bir sağlık kuruluşu olup olmadığını sorabilir.",
           "Botulinum toksini içeren ürünler ilaçtır. Ruhsat durumu Türkiye İlaç ve Tıbbi Cihaz Kurumu kayıtlarından sorulur. Bu yazı belirli bir markayı önermez ve bir ürünün ruhsatlı olduğunu iddia etmez.",
           "Onam, sürenin ve bildirilmiş etkilerin anlatılmasından sonra anlam taşır. Kaş arası çizgiler için yapılan plasebo kontrollü çalışmada etki birçok kişide 120. güne kadar izlenmiş, göz kapağı düşüklüğü toksin grubunda yüzde 5,4 oranında bildirilmiştir. Amerikan Dermatoloji Akademisi süreyi yaklaşık 3–4 ay olarak özetler. Bu rakamlar her kişide aynı sonucu göstermez.",
-          "Yazı bir yer önermez ve klinikleri karşılaştırmaz. Sağlık hizmetlerinde tanıtım kuralları üstünlük iddiasını, hasta yorumunu ve önce-sonra görselini bu tür metinlerin dışında bırakır. Kontrol gerekip gerekmediği, işlemi yapan hekimle konuşulur.",
+          "Yazı bir yer önermez ve klinikleri karşılaştırmaz. Sağlık hizmetlerinde tanıtım kuralları üstünlük iddiasını, hasta yorumunu ve karşılaştırmalı işlem görselini bu tür metinlerin dışında bırakır. Kontrol gerekip gerekmediği, işlemi yapan hekimle konuşulur.",
         ],
       },
       {
@@ -620,7 +620,7 @@ export const clusters = [
     ],
     faqs: [
       {
-        question: "Botoks kalıcı mıdır?",
+        question: "Botulinum toksini uygulaması kalıcı mıdır?",
         answer:
           "Değildir. Etki geçicidir ve süresi kişiden kişiye değişir.",
       },
