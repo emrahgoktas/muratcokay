@@ -100,6 +100,7 @@ export const clusters: ClusterContent[] = [
         paragraphs: [
           `${adres} adresinde durağan ve gülen yüz birlikte incelenir. Uzm. Dr. Yaşar Murat Çokay, sıvı yüz germe adını cerrahi vaade çevirmez. Uygun bulunmayan kişiye başka bir iğne eklenmez.`,
           "Koru beldesinden gelen kişi sahil yolunun yaz yoğunluğunu işlem çıkışına eklememelidir. Ödemliyken uzun sıcak yol konforu düşürür. Saat, güvenliğin parçasıdır, sonucun parçası değildir.",
+          "Sıvı yüz germe adı, az dolgu ve az ip karışımı değildir. Aynı gün iki araç kullanmak, ödemin hangi maddeden geldiğini ayırt etmeyi zorlaştırır. Cerrahi bekleyen gıdı, iğne ile ertelenmez. Ürün kutusu ve eski işlem yılı olmadan adaylık yarım kalır. Gebelikte rutin aralık yoktur. Damar solukluğu evde izlenmez. Muayenehane Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindedir. Filtreli fotoğraf hedef değildir. Ret, pazarlık değildir. İkinci görüş hakkı saklıdır.",
           "Cerrahi gıdı, sıvı ile kapatılmaz. Eski kalıcı dolgunun adı bilinmiyorsa yeni madde ertelenir. Gebelik ve emzirme rutin aralık değildir. Aynı gün lazer eklenmez. Damar ağrısı ve solukluk aynı gün sorulur. Kayıt Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindedir. Telefonla adaylık kilitlenmez. Ret, eksik hizmet değildir.",
         ],
       },
@@ -184,6 +185,7 @@ export const clusters: ClusterContent[] = [
         paragraphs: [
           `${adres} adresinde lekenin türü, ilaçlar ve yaz planı aynı masada durur. Uzm. Dr. Yaşar Murat Çokay, düğünden üç gün önce derin uygulama önermez. Korunamayacak bir tatil varsa tarih kayar.`,
           "Esenköy'ün yaz nüfusu, sahilde geçirilecek günü büyütür. İşlem tam bu pencereye denk geliyorsa ertelemek leke fizyolojisine uymaktır, başarısızlık değildir.",
+          "Melazma, güneş lekesi ve şüpheli lezyon aynı kabuk takvimini paylaşmaz. Koyu tende açık ten protokolü kopyalanmaz. İzotretinoin kesme kararı leke randevusunda verilmez. Deniz, tuz ve kum açık cilde eklenmez. Gece flaşı izlem fotoğrafı değildir. Yaygın kabarcık aynı gün sorulur. İkinci asit katmanı evde eklenmez. Kayıt Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindedir. Yaz düğünü derin uygulamanın gerekçesi olmaz.",
           "Fotoğraf filtresiz ve makyajsız gün ışığında çekilir. Gece flaşı lekeyi yanlış gösterir. Şüpheli sınır değişirse protokol durur. Kabuk koparılmaz. Güneş ürünü açık yaranın üzerine gelişigüzel sürülmez. Kayıt Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindedir. Koruma süresi telefonla ezberletilmez.",
         ],
       },
