@@ -29,6 +29,8 @@ export const pillar = createPillar({
     "ip-aski-etkisi-ne-kadar-surer",
     "lazer-sonrasi-gunes",
     "sacta-prp-kac-seans",
+    "sivi-yuz-germe-kimlere-uygulanmaz",
+    "leke-uygulamasi-sonrasi",
   ],
   introduction: [
     "Medikal estetik, yüz ve cilt görünümüne yönelik hekim değerlendirmesiyle planlanan uygulamaları kapsar. Yalova'da bu alana ilgi artarken bilgi kirliliği de artmıştır. Bu rehber, botoks, dolgu, sıvı yüz germe, leke-matlık yönetimi ve saç dökülmesi başlıklarını abartısız bir dille açıklar. Amaç, kişinin hekimle daha nitelikli soru sormasını sağlamaktır.",

@@ -31,6 +31,18 @@ export const editorialCards: Record<string, readonly PageLink[]> = {
       title: "İp Askı Uygulamasının Etkisi Ne Kadar Sürer?",
     },
   ],
+  "sivi-yuz-germe-hacim-vermeden-sikilasma": [
+    {
+      href: `${blog}/yazilar/sivi-yuz-germe-kimlere-uygulanmaz/`,
+      title: "Sıvı Yüz Germe Kimlere Uygulanmaz?",
+    },
+  ],
+  "yuz-lekeleri-matlik-bilimsel-yaklasimlar": [
+    {
+      href: `${blog}/yazilar/leke-uygulamasi-sonrasi/`,
+      title: "Leke Görünümüne Yönelik Uygulama Sonrası Nelere Dikkat Edilir?",
+    },
+  ],
   "sac-dokulmesinde-mezoterapi-prp": [
     {
       href: `${blog}/yazilar/sacta-prp-kac-seans/`,

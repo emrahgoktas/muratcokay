@@ -75,6 +75,8 @@ export const articleToClinic: Record<string, { url: string; title: string }> = {
   "ip-aski-etkisi-ne-kadar-surer": { url: clinicServiceUrls.ipAski, title: "İp Askı" },
   "lazer-sonrasi-gunes": { url: clinicServiceUrls.lazer, title: "Lazer Uygulamaları" },
   "sacta-prp-kac-seans": { url: clinicServiceUrls.sac, title: "Saç Dökülmesi Tedavisi" },
+  "sivi-yuz-germe-kimlere-uygulanmaz": { url: clinicServiceUrls.siviYuz, title: "Sıvı Yüz Germe" },
+  "leke-uygulamasi-sonrasi": { url: clinicServiceUrls.leke, title: "Yüzde Matlık, Kırışıklık ve Leke Tedavisi" },
   "dogal-gorunumlu-dolgu-uygulamalari": { url: clinicServiceUrls.dolgu, title: "Yalova dolgu uygulaması" },
   "sivi-yuz-germe-hacim-vermeden-sikilasma": { url: clinicServiceUrls.siviYuz, title: "Yalova sıvı yüz germe" },
   "sivi-yuz-germe-nedir": { url: clinicServiceUrls.siviYuz, title: "Yalova sıvı yüz germe" },
