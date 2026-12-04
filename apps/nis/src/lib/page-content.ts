@@ -132,7 +132,7 @@ export const siteContent = {
       },
       "Kilo Verme Desteği": {
         blog: {
-          url: "https://www.yalovamedikalestetik.com.tr/yazilar/kilo-verme-surecinde-ozon-ve-hacamat-destegi/",
+          url: "https://www.yalovamedikalestetik.com.tr/yazilar/kilo-yonetiminde-ozon-hacamat-destegi/",
           anchor: "Yalova kilo yönetimi bütüncül sağlık rehberi",
         },
         clinic: {
@@ -142,7 +142,7 @@ export const siteContent = {
       },
       "Kronik Yorgunluk Sendromu": {
         blog: {
-          url: "https://www.yalovamedikalestetik.com.tr/yazilar/kronik-yorgunluk-sendromunda-akupunktur/",
+          url: "https://www.yalovamedikalestetik.com.tr/yazilar/kronik-yorgunluk-nedenleri-yonetimi/",
           anchor: "Yalova kronik yorgunluk ve akupunktur rehberi",
         },
         clinic: {
@@ -152,7 +152,7 @@ export const siteContent = {
       },
       "Bel Fıtıkları": {
         blog: {
-          url: "https://www.yalovamedikalestetik.com.tr/yazilar/bel-fitiklarinda-getat-yaklasimlari/",
+          url: "https://www.yalovamedikalestetik.com.tr/yazilar/bel-fitiklarinda-tamamlayici-tip/",
           anchor: "Yalova bel fıtıklarında GETAT rehberi",
         },
         clinic: {
@@ -182,7 +182,7 @@ export const siteContent = {
       },
       "Varis Desteği": {
         blog: {
-          url: "https://www.yalovamedikalestetik.com.tr/yazilar/varis-hemoroid-suluk-tedavisi-bilimsel-perspektif/",
+          url: "https://www.yalovamedikalestetik.com.tr/yazilar/varis-hemoroid-suluk-tedavisinin-yeri/",
           anchor: "Yalova varis ve sülük uygulaması rehberi",
         },
         clinic: {
@@ -192,7 +192,7 @@ export const siteContent = {
       },
       "Hemoroid Desteği": {
         blog: {
-          url: "https://www.yalovamedikalestetik.com.tr/yazilar/varis-hemoroid-suluk-tedavisi-bilimsel-perspektif/",
+          url: "https://www.yalovamedikalestetik.com.tr/yazilar/varis-hemoroid-suluk-tedavisinin-yeri/",
           anchor: "Yalova hemoroid desteği bilimsel rehberi",
         },
         clinic: {
@@ -214,7 +214,7 @@ export const siteContent = {
       },
       Sülük: {
         blog: {
-          url: "https://www.yalovamedikalestetik.com.tr/yazilar/varis-hemoroid-suluk-tedavisi-bilimsel-perspektif/",
+          url: "https://www.yalovamedikalestetik.com.tr/yazilar/varis-hemoroid-suluk-tedavisinin-yeri/",
           anchor: "Yalova tıbbi sülük bilimsel rehberi",
         },
         clinic: {
@@ -224,7 +224,7 @@ export const siteContent = {
       },
       Akupunktur: {
         blog: {
-          url: "https://www.yalovamedikalestetik.com.tr/yazilar/kronik-yorgunluk-sendromunda-akupunktur/",
+          url: "https://www.yalovamedikalestetik.com.tr/yazilar/kronik-yorgunluk-nedenleri-yonetimi/",
           anchor: "Yalova akupunktur ve kronik yorgunluk rehberi",
         },
         clinic: {
@@ -234,7 +234,7 @@ export const siteContent = {
       },
       "Ozon Tedavisi": {
         blog: {
-          url: "https://www.yalovamedikalestetik.com.tr/yazilar/kilo-verme-surecinde-ozon-ve-hacamat-destegi/",
+          url: "https://www.yalovamedikalestetik.com.tr/yazilar/kilo-yonetiminde-ozon-hacamat-destegi/",
           anchor: "Yalova ozon ve bütüncül destek rehberi",
         },
         clinic: {
@@ -244,7 +244,7 @@ export const siteContent = {
       },
       Mezoterapi: {
         blog: {
-          url: "https://www.yalovamedikalestetik.com.tr/yazilar/sac-dokulmesinde-mezoterapi-ve-prp/",
+          url: "https://www.yalovamedikalestetik.com.tr/yazilar/sac-dokulmesinde-mezoterapi-prp/",
           anchor: "Yalova mezoterapi ve PRP rehberi",
         },
         clinic: {
@@ -398,7 +398,7 @@ export const siteContent = {
       },
       {
         title: "Klinik hizmetler",
-        href: "https://www.uzmdrmuratcokay.com.tr/hizmetler/",
+        href: "https://www.uzmdrmuratcokay.com.tr/hizmetler",
         note: "Klinik",
       },
     ],

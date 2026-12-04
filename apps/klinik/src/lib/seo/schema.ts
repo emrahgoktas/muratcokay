@@ -372,6 +372,22 @@ export function aboutPageGraph(): JsonLdSchema {
   );
 }
 
+export function getatPageGraph(): JsonLdSchema {
+  return buildGraph(
+    ...coreNodes(),
+    healthWebPage({
+      name: "GETAT bilgilendirme",
+      description:
+        "Hacamat, akupunktur, tıbbi sülük ve ozon başlıklarının sınırı. Tanı veya sonuç vaadi yoktur.",
+      path: "/getat",
+    }),
+    generateBreadcrumbSchema([
+      { name: "Ana Sayfa", path: "/" },
+      { name: "GETAT", path: "/getat" },
+    ]),
+  );
+}
+
 export function servicesIndexGraph(): JsonLdSchema {
   return buildGraph(
     ...coreNodes(),

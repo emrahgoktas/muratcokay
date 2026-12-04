@@ -8,6 +8,7 @@ export function CrossSiteLink({
   className,
   children,
   literal = false,
+  follow = false,
 }: {
   href: string;
   currentSite: string;
@@ -15,8 +16,10 @@ export function CrossSiteLink({
   children: ReactNode;
   /** true: görünen metin olduğu gibi kalır (hedef H1). */
   literal?: boolean;
+  /** Klinik ile blog arasındaki editöryel bağ. Altbilgi bunu açmaz. */
+  follow?: boolean;
 }) {
-  const rel = crossSiteRel(href, currentSite);
+  const rel = crossSiteRel(href, currentSite, { follow });
   const content =
     !literal && typeof children === "string"
       ? neutralBrandAnchor(children, href)

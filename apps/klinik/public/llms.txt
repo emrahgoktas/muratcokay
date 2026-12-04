@@ -6,6 +6,7 @@
 - Hakkımda: https://www.uzmdrmuratcokay.com.tr/hakkimda
 - İletişim: https://www.uzmdrmuratcokay.com.tr/iletisim
 - Hizmetler: https://www.uzmdrmuratcokay.com.tr/hizmetler
+- GETAT bilgilendirme: https://www.uzmdrmuratcokay.com.tr/getat
 - Bölgeler: https://www.uzmdrmuratcokay.com.tr/bolgeler
 - Site içi arama: https://www.uzmdrmuratcokay.com.tr/arama
 

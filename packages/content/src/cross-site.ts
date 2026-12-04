@@ -38,8 +38,8 @@ function isRelativeHref(href: string) {
 export function crossSiteRel(
   href: string,
   currentSiteOrigin: string,
-): "nofollow noopener" | undefined {
-  // Göreli adresler bulunduğu sitede kalır; nofollow yalnızca diğer sahip siteye gider.
+  options?: { follow?: boolean },
+): "noopener" | "nofollow noopener" | undefined {
   if (!href || isRelativeHref(href) || href.startsWith("mailto:") || href.startsWith("tel:")) {
     return undefined;
   }
@@ -48,7 +48,13 @@ export function crossSiteRel(
   if (!target || !current) return undefined;
   if (!isOwnedHostname(target) || !isOwnedHostname(current)) return undefined;
   if (target === current) return undefined;
-  return "nofollow noopener";
+  const editorialPair =
+    options?.follow === true &&
+    [target, current].every(
+      (host) =>
+        host === "uzmdrmuratcokay.com.tr" || host === "yalovamedikalestetik.com.tr",
+    );
+  return editorialPair ? "noopener" : "nofollow noopener";
 }
 
 const DOCTOR_NAME = /Yaşar Murat Çokay|Murat Çokay/i;

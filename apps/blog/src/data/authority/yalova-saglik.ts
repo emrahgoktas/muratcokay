@@ -15,6 +15,7 @@ export const pillar = createPillar({
     "yalovada-butuncul-saglik-adresleri",
   ],
   introduction: [
+    "Yalova sağlık rehberi, kentteki kuruluş türlerini, termal kaynağı ve randevulu değerlendirmeyi birbirinden ayırır. Tek adres veya üstünlük iddiası yoktur. Acil kapı ile randevulu görüşme ayrıdır. Bu sayfa o ayrımı kurar.",
     "Yalova, Marmara'nın kompakt bir ili olarak hem yerleşik nüfusa hem günübirlik ve konaklamalı ziyaretçiye sağlık hizmeti sunar. Termal kimliği, İstanbul-Bursa aksı ve feribot bağlantıları kenti 'yakın ve erişilebilir' kılar. Bu rehber, Yalova sağlığını reklam diliyle değil; kuruluş türleri, termal kaynaklar ve bütüncül yaklaşım adresleri üzerinden anlatır.",
     "Yerel rehber, tek bir kliniğin üstünlüğü anlamına gelmez. Kamu hastanesi, ASM, özel muayenehane ve termal işletmeler farklı işlevler taşır. Acil durumda doğru kapı, randevulu destek yaklaşımından ayrıdır. Bu ayrımı net tutmak okura zarar vermemek demektir.",
     "Sağlık turizmi başlığı, paket tatil vaadi değildir. Kişi, işlem öncesi değerlendirme, izlem ve yasal çerçeveyi anlamadan yolculuk planlamamalıdır. Yürürlükteki tanıtım kuralları yorum, fiyat ve mucize iddiasını yasaklar; bu sayfa o yasağa uyar.",

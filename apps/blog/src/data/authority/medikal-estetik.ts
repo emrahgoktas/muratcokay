@@ -18,6 +18,7 @@ export const pillar = createPillar({
     "ip-aski-uygulamasi-oncesi-bilgiler",
   ],
   introduction: [
+    "Medikal estetik, yüz ve cilt görünümüne yönelik uygulamaların hekim değerlendirmesiyle planlanmasıdır. Botulinum toksini, dolgu, lazer ve ip askı aynı işlem değildir. Bu rehber farkı ve sınırı anlatır. Bir sonuç bildirmez.",
     "Medikal estetik, yüz ve cilt görünümüne yönelik hekim değerlendirmesiyle planlanan uygulamaları kapsar. Yalova'da bu alana ilgi artarken bilgi kirliliği de artmıştır. Bu rehber, botulinum toksini uygulaması, dolgu, sıvı yüz germe, leke-matlık yönetimi ve saç dökülmesi başlıklarını abartısız bir dille açıklar. Amaç, kişinin hekimle daha nitelikli soru sormasını sağlamaktır.",
     "Estetik amaçlı bir işlem bile tıbbi işlemdir. Anatomi, kullanılan madde, uygulama derinliği, hijyen ve olası etkiler evde izlenen videolarla öğrenilemez. 'Doğal görünüm' hedefi, daha az madde kullanmak kadar doğru yer, doğru aday ve doğru beklenti demektir. Her yüz aynı planı kaldırmaz.",
     "Yürürlükteki tanıtım kuralları hasta yorumu, karşılaştırmalı işlem görseli, fiyat ve üstünlük iddiasını yasaklar. Bu sayfada bu unsurlar yoktur. Bunun yerine değerlendirme sırası, kimler için uygun olmayabileceği ve iyileşme sürecinin kişiye göre değişebileceği anlatılır.",

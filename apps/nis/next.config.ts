@@ -18,6 +18,25 @@ const nextConfig: NextConfig = {
   serverExternalPackages: ["sharp"],
   poweredByHeader: false,
   trailingSlash: true,
+  async redirects() {
+    const klinik = "https://www.uzmdrmuratcokay.com.tr";
+    const pairs: Array<[string, string]> = [
+      ["/", `${klinik}/getat`],
+      ["/hizmetler/fibromiyalji", `${klinik}/hizmetler/fibromiyalji`],
+      ["/hizmetler/fibromiyalji/", `${klinik}/hizmetler/fibromiyalji`],
+      ["/hizmetler/kronik-yorgunluk", `${klinik}/hizmetler/kronik-yorgunluk-sendromu`],
+      ["/hizmetler/kronik-yorgunluk/", `${klinik}/hizmetler/kronik-yorgunluk-sendromu`],
+      ["/hizmetler/kilo-yonetimi", `${klinik}/hizmetler/kilo-verme-destegi`],
+      ["/hizmetler/kilo-yonetimi/", `${klinik}/hizmetler/kilo-verme-destegi`],
+      ["/hizmetler/hacamat-bilgilendirme", `${klinik}/hizmetler/hacamat`],
+      ["/hizmetler/hacamat-bilgilendirme/", `${klinik}/hizmetler/hacamat`],
+    ];
+    return pairs.map(([source, destination]) => ({
+      source,
+      destination,
+      permanent: true,
+    }));
+  },
 };
 
 export default nextConfig;

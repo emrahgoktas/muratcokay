@@ -7,10 +7,11 @@ interface Props {
   href: string;
   label?: string;
   class?: string;
+  follow?: boolean;
 }
 
-const { href, label, class: className } = Astro.props;
-const rel = crossSiteRel(href, site.url);
+const { href, label, class: className, follow = false } = Astro.props;
+const rel = crossSiteRel(href, site.url, { follow });
 const text = label ? neutralBrandAnchor(label, href) : undefined;
 ---
 
