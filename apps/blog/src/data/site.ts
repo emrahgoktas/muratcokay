@@ -21,7 +21,7 @@ export const site = {
   },
   legalNotice,
   authorName: doctor.name,
-  authorText: `${doctor.biographyParagraphs[0]} İçerik bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez.`,
+  authorText: doctor.shortBio,
   authorProfile: {
     label: "Hekim profili",
     url: `${sites.klinik}/hakkimda`,

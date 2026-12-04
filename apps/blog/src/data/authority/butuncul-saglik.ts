@@ -15,16 +15,9 @@ export const pillar = createPillar({
     "diyabet-hipertansiyon-butuncul-destek",
     "varis-hemoroid-suluk-tedavisinin-yeri",
     "kilo-yonetiminde-ozon-hacamat-destegi",
-    "yalovada-fibromiyalji-tedavisi-yapan-yerler",
-    "yalovada-kilo-verme-destegi-alan-yerler",
-    "yalovada-kronik-yorgunluk-destegi-alan-yerler",
-    "yalovada-bel-fitigi-destegi-alan-yerler",
-    "yalovada-diyabet-destegi-alan-yerler",
-    "yalovada-hipertansiyon-destegi-alan-yerler",
-    "yalovada-varis-destegi-alan-yerler",
-    "yalovada-hemoroid-destegi-alan-yerler",
   ],
   introduction: [
+    "Bütüncül sağlık, bir yakınmayı uyku, hareket, beslenme ve mevcut hekim takibiyle birlikte okumaktır. Tanı koymaz ve ilaç bırakmayı önermez. Bu rehber hangi başlığın konuşulabileceğini ve nerede durulacağını anlatır. Bu karar ancak muayeneden sonra kurulur.",
     "Bütüncül sağlık, bir yakınmayı yalnızca tek bir belirti olarak değil; uyku, hareket, beslenme, stres yükü, kullanılan ilaçlar ve mevcut branş takibiyle birlikte ele alan bir değerlendirme çerçevesidir. Bu rehber, Yalova Merkez ve çevre ilçelerden bilgi arayan kişiler için genel bir omurga sunar. Amaç tanı koymak, kişiye özel tedavi önermek veya sonuç vaat etmek değildir. Amaç, hangi başlıkların hekimle konuşulabileceğini ve hangi sınırların gözetilmesi gerektiğini açık biçimde anlatmaktır.",
     "Geleneksel ve tamamlayıcı tıp uygulamaları Türkiye'de belirli eğitim, yetki ve ortam koşullarına bağlanmıştır. Bu nedenle hacamat, akupunktur, tıbbi sülük veya ozon gibi yaklaşımlar evde, izinsiz ortamda veya mevcut ilaçların yerine kullanılacak seçenekler olarak değerlendirilmemelidir. Bütüncül yaklaşım, branş hekimliğinin rakibi değil; uygun bulunduğunda ona eşlik edebilecek bir destek katmanıdır.",
     "Yalova'nın İstanbul, Bursa ve Kocaeli'ye yakınlığı, farklı illerden bilgi ve randevu talebini artırmaktadır. Ulaşım kolaylığı tek başına bir uygulama kararı doğurmaz. Her kişi için uygunluk; sağlık geçmişi, laboratuvar veya görüntüleme sonuçları, kullanılan ilaçlar ve kişisel riskler incelendikten sonra belirlenebilir. Bu sayfada yer alan başlıklar, o incelemenin yerine geçmez.",
@@ -104,7 +97,7 @@ export const pillar = createPillar({
       id: "yasal-sinirlar",
       title: "Yasal Sınırlar ve Bilimsel Dürüstlük",
       paragraphs: [
-        "12 Kasım 2025 tarihli Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği, hasta yorumu, öncesi-sonrası görsel, fiyat ve üstünlük iddiasını yasaklar. Bu rehber o çerçeveye uygun yazılmıştır. Ayrıca içerikler tanı yerine geçmez; yönlendirici reklam dili kullanmaz.",
+        "12 Kasım 2025 tarihli Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği, hasta yorumu, karşılaştırmalı işlem görseli, fiyat ve üstünlük iddiasını yasaklar. Bu rehber o çerçeveye uygun yazılmıştır. Ayrıca içerikler tanı yerine geçmez; yönlendirici reklam dili kullanmaz.",
         "Bilimsel dürüstlük, belirsizliği saklamamayı gerektirir. Bir yöntemin geleneksel kullanımı olması, güncel kanıt düzeyinin yüksek olduğu anlamına gelmez. Kanıt sınırlıysa bu açıkça yazılır. Kişi, 'denendiği için kesin işe yarar' çıkarımını yapmamalıdır.",
         "Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanan bu metin, Yalova Eğitim ve Araştırma Hastanesi GETAT deneyimi ile muayenehane pratiğinin bilgilendirme dilini birleştirir. Metnin işlevi, okuru sakin, ölçülü ve hekimle konuşmaya hazır hale getirmektir. Karar, her zaman yüz yüze değerlendirme sonrasında kişi ve hekim tarafından birlikte alınır.",
       ],
@@ -379,7 +372,7 @@ export const clusters = [
         title: "GETAT Seçeneklerinin Yeri",
         paragraphs: [
           "Akupunktur, kupa uygulamaları veya diğer tamamlayıcı yaklaşımlar bazı kişilerde ağrı yönetimine eşlik etmek üzere konuşulabilir. Kanıt düzeyi sınırlı olabilir ve kişiye göre değişir.",
-          "Bu yöntemler fıtığı 'yerine yerleştirmez' veya 'yok etmez'. Dilimiz bu yüzden destek ve yaklaşım düzeyindedir. Cerrahi adaylığı olan kişi bu yazıdan 'ameliyattan kaçınma garantisi' çıkarmamalıdır.",
+          "Bu yöntemler fıtığı 'yerine yerleştirmez' veya 'yok etmez'. Dilimiz bu yüzden destek ve yaklaşım düzeyindedir. Cerrahi adaylığı olan kişi ameliyat kararını bu yazıya göre ertelememelidir.",
         ],
       },
       {
@@ -573,7 +566,7 @@ export const clusters = [
         title: "Kanıt Dilini Doğru Kullanmak",
         paragraphs: [
           "Bazı çalışmalarda belirli dolaşım veya doku tablolarında sülük uygulaması araştırılmıştır. Bu, her varis veya her hemoroid için yüksek düzeyde kanıt olduğu anlamına gelmez.",
-          "'Yok eder', 'ameliyatı bitirir' veya 'garantili sonuç' ifadeleri kullanılamaz. Dilimiz destek ve değerlendirme düzeyindedir.",
+          "'Yok eder' veya 'ameliyatı bitirir' ifadeleri kullanılmaz. Sonuç vaadi de kurulmaz. Dilimiz destek ve değerlendirme düzeyindedir.",
         ],
       },
       {

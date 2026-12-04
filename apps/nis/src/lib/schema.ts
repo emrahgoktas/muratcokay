@@ -23,9 +23,10 @@ export function homeJsonLd() {
         telephone: contact.phone.href.replace("tel:", ""),
         email: contact.email.display,
         jobTitle: doctor.jobTitle,
-        description: siteContent.hero.introduction,
+        description: doctor.shortBio,
         address: postalAddress(),
         worksFor: { "@id": ids.business },
+        sameAs: [...doctor.sameAs],
       },
       {
         "@type": "MedicalBusiness",

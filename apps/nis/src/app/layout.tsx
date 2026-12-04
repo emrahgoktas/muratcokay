@@ -18,8 +18,9 @@ const inter = Inter({
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin", "latin-ext"],
-  weight: ["500", "600"],
+  weight: ["600"],
   display: "swap",
+  preload: false,
   variable: "--font-serif",
 });
 
@@ -44,7 +45,12 @@ export const metadata: Metadata = {
     follow: true,
   },
   verification: {
-    google: "vt8TVqCU1ISlgHAdMGDgpORlXh38dP_7GtmV4edkmRg",
+    google:
+      process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ||
+      "vt8TVqCU1ISlgHAdMGDgpORlXh38dP_7GtmV4edkmRg",
+    other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+      : undefined,
   },
   openGraph: {
     type: "website",

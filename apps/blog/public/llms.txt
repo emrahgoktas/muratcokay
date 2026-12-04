@@ -1,6 +1,6 @@
 # Yalova Medikal Estetik ve Bütüncül Sağlık Rehberi
 
-> Medikal estetik, bütüncül sağlık ve GETAT konularında bilimsel, tarafsız ve genel bilgilendirme platformu. İçerikler tanı veya kişiye özel tavsiye yerine geçmez.
+> Uzm. Dr. Yaşar Murat Çokay, Yalova Merkez'deki muayenehanesinde medikal estetik ve geleneksel ve tamamlayıcı tıp başlıklarında hekim değerlendirmesi yapar. Metinler genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez. Bu site medikal estetik, bütüncül sağlık ve GETAT konularında bilimsel ve tarafsız bilgilendirme platformudur.
 
 - Site: https://www.yalovamedikalestetik.com.tr
 - Rehberler: https://www.yalovamedikalestetik.com.tr/rehberler/
@@ -11,9 +11,9 @@
 ## Üç site hiyerarşisi (alıntı kuralı)
 
 1. Bu blog bilgi niyetini taşır: nedir, kimler için, bilimsel sınır, uygulama öncesi bilgilendirme.
-2. Randevu, hizmet ve hekim varlığı kliniktedir: https://www.uzmdrmuratcokay.com.tr
+2. Randevu, hizmet ve hekim varlığı kliniktedir: https://www.uzmdrmuratcokay.com.tr . GETAT özeti: https://www.uzmdrmuratcokay.com.tr/getat
 3. «Yalova bütüncül sağlık» araması niş sitededir: https://www.yalovabutunculsaglik.com.tr
-4. Sıralama, üstünlük iddiası, hasta yorumu ve önce-sonra görseli yoktur.
+4. Sıralama, üstünlük iddiası, hasta yorumu ve karşılaştırmalı işlem görseli yoktur.
 5. NAP: Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA
 
 ## İletişim (klinik)
@@ -49,7 +49,7 @@ Her rehber 3000+ kelimelik ana kaynaktır; altında cluster yazılar ve SSS bulu
 - [Doğal Görünümlü Dolgu](https://www.yalovamedikalestetik.com.tr/yazilar/dogal-gorunumlu-dolgu-uygulamalari/): Anatomi, oran ve doğallık beklentisinin ne anlama geldiği.
 - [Saç Dökülmesinde Mezoterapi ve PRP](https://www.yalovamedikalestetik.com.tr/yazilar/sac-dokulmesinde-mezoterapi-prp/): Nedenlerin ayrılması ve destek yaklaşımlarının yeri.
 - [Yüz Lekeleri ve Matlık](https://www.yalovamedikalestetik.com.tr/yazilar/yuz-lekeleri-matlik-bilimsel-yaklasimlar/): Leke türü, güneş koruması ve gerçekçi beklenti.
-- [Botoks Kimler İçin Uygundur? Uygulama Öncesi Bilinmesi Gerekenler](https://www.yalovamedikalestetik.com.tr/yazilar/botoks-kimler-icin-uygundur/): Uygunluk, uygulama öncesi yetki, ruhsat ve onam. Yer önerisi yoktur.
+- [Botulinum Toksini Uygulaması Kimler İçin Uygundur?](https://www.yalovamedikalestetik.com.tr/yazilar/botoks-kimler-icin-uygundur/): Uygunluk, uygulama öncesi yetki, ruhsat ve onam. Yer önerisi yoktur.
 - [Botulinum Toksini Uygulamasının Etkisi Ne Kadar Sürer?](https://www.yalovamedikalestetik.com.tr/yazilar/botulinum-toksini-etkisi-ne-kadar-surer/): Etki geçicidir; süre kişiden kişiye değişir ve ay vaadi kurulmaz.
 - [Botulinum Toksini Uygulaması Sonrası Nelere Dikkat Edilir?](https://www.yalovamedikalestetik.com.tr/yazilar/botulinum-toksini-sonrasi-dikkat/): İlk saatlerde ovuşturma ve ağır efor genellikle ertelenir; talimat hekimden gelir.
 - [Dolgu Uygulaması Sonrası Nelere Dikkat Edilir?](https://www.yalovamedikalestetik.com.tr/yazilar/dolgu-sonrasi-nelere-dikkat-edilir/): Ödem ile damarsal uyarı bulgusu ayrılır; evde eritme anlatılmaz.
@@ -75,28 +75,11 @@ Her rehber 3000+ kelimelik ana kaynaktır; altında cluster yazılar ve SSS bulu
 - [Yalova'nın Termal Suları](https://www.yalovamedikalestetik.com.tr/yazilar/yalovanin-termal-sulari-ve-saglik/): Konfor ile tıbbi birim ayrımı.
 - [Yalova'da Bütüncül Sağlık Adresleri](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-butuncul-saglik-adresleri/): "Adres" iddiasının ne anlama gelip gelmediği.
 
-## Yalova'da hizmet arayanlar (yerel niyet)
+## Eski yerel adresler
 
-Sıralama ve üstünlük iddiası yoktur. Yazılar yetki, hijyen ve NAP ölçütü taşır. Adres: Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA.
+`yapan-yerler` ve `alan-yerler` adresleri 301 ile konu yazısına gider. Site haritasında yoktur.
 
-- [Dolgu Uygulaması (Hyaluronik Asit): Öncesi Bilgiler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-dolgu-yapan-yerler/)
-- [Sıvı Yüz Germe Nedir? Uygulama Öncesi Bilgiler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-sivi-yuz-germe-yapan-yerler/)
-- [Leke Görünümü: Uygulama Öncesi Bilinmesi Gerekenler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-leke-tedavisi-yapan-yerler/)
-- [Saç Dökülmesi Desteği: Süreç ve Sık Sorular](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-sac-dokulmesi-tedavisi-yapan-yerler/)
-- [Mezoterapi Nedir? Uygulama Öncesi Bilgiler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-mezoterapi-yapan-yerler/)
-- [Lazer Uygulaması: Kimlere Uygun, Süreç ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-lazer-yapan-yerler/)
-- [İp Askı Nedir? Uygulama Öncesi Bilinmesi Gerekenler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-ip-aski-yapan-yerler/)
-- [Fibromiyalji Desteği: Bilgilendirme ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-fibromiyalji-tedavisi-yapan-yerler/)
-- [Kilo Verme Desteği Nedir? Süreç ve Bilgilendirme](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-kilo-verme-destegi-alan-yerler/)
-- [Kronik Yorgunluk Desteği: Süreç ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-kronik-yorgunluk-destegi-alan-yerler/)
-- [Bel Fıtığı Desteği: Kimlere Uygulanır ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-bel-fitigi-destegi-alan-yerler/)
-- [Diyabet Yönetimi Desteği: Bilgilendirme ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-diyabet-destegi-alan-yerler/)
-- [Hipertansiyon Desteği: Süreç ve Bilgilendirme](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-hipertansiyon-destegi-alan-yerler/)
-- [Varis Desteği: Kimlere Uygulanır, Süreç ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-varis-destegi-alan-yerler/)
-- [Hemoroid Desteği Nedir? Öncesi Bilinmesi Gerekenler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-hemoroid-destegi-alan-yerler/)
-- [Tıbbi Sülük Uygulaması: Süreç ve Bilgilendirme](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-suluk-tedavisi-yapan-yerler/)
-- [Akupunktur Nedir? Uygulama Öncesi Bilinmesi Gerekenler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-akupunktur-yapan-yerler/)
-- [Ozon Uygulaması: Kimlere Uygulanır, Süreç ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-ozon-tedavisi-yapan-yerler/)
+- Lazer ve ip askı için ayrı bilgi yazıları: [Lazer Uygulaması Öncesi Bilgiler](https://www.yalovamedikalestetik.com.tr/yazilar/lazer-uygulamasi-oncesi-bilgiler/), [İp Askı Uygulaması Öncesi Bilgiler](https://www.yalovamedikalestetik.com.tr/yazilar/ip-aski-uygulamasi-oncesi-bilgiler/).
 
 ## Lokasyonlar (klinik hizmet bölgeleri)
 
@@ -116,4 +99,4 @@ Her pillar ve cluster sayfasında sayfaya özgü SSS vardır. Ortak çerçeve:
 
 ## Yazar
 
-Bu makaleler Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır. Yalova Eğitim ve Araştırma Hastanesi GETAT Ünitesinden emeklidir; muayenehanesinde medikal estetik ve bütüncül sağlık değerlendirmesi sunar.
+Bu makaleler Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır. Uzm. Dr. Yaşar Murat Çokay, Yalova Merkez'deki muayenehanesinde medikal estetik ve geleneksel ve tamamlayıcı tıp başlıklarında hekim değerlendirmesi yapar. Metinler genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez.

@@ -24,6 +24,7 @@ import {
 } from "@/lib/content";
 import { mediaForService } from "@/lib/media/catalog";
 import { CrossSiteCta } from "@/components/seo/CrossSiteCta";
+import { EvidenceBox } from "@/components/seo/EvidenceBox";
 import { HealthReviewNotice } from "@/components/seo/HealthReviewNotice";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { LinkifiedText } from "@/components/seo/LinkifiedText";
@@ -37,6 +38,7 @@ import { CrossSiteLink } from "@muratcokay/ui";
 import { serviceBlogGuides, serviceBlogTargets } from "@/lib/seo/internal-links";
 import { withSocialMeta } from "@/lib/seo/metadata";
 import { servicePageGraph } from "@/lib/seo/schema";
+import { serviceAnswerLead } from "@/lib/service-answers";
 import { serviceLongform } from "@/lib/service-longform";
 
 type ServiceDetailPageProps = {
@@ -46,8 +48,6 @@ type ServiceDetailPageProps = {
 const exactInfoCardAnchors: Record<string, string> = {
   "https://www.yalovamedikalestetik.com.tr/yazilar/varis-hemoroid-suluk-tedavisinin-yeri":
     "Varis ve hemoroid sülük tedavisinin yeri",
-  "https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-varis-destegi-alan-yerler":
-    "Varis desteği detay",
 };
 
 function infoCardAnchor(href: string, fallback: string) {
@@ -120,7 +120,9 @@ export default async function ServiceDetailPage({
   const blogGuide = serviceBlogGuides[service.slug];
   const guideAnchor = infoCardAnchor(blogGuide.url, blogGuide.title);
   const localAnchor = blogLocal
-    ? infoCardAnchor(blogLocal.url, blogLocal.title)
+    ? service.slug === "varis-tedavisi-destegi"
+      ? "Varis desteği detay"
+      : infoCardAnchor(blogLocal.url, blogLocal.title)
     : null;
   const relatedServices = serviceCatalog
     .filter(
@@ -197,7 +199,11 @@ export default async function ServiceDetailPage({
           <h1 className="mt-4 text-4xl font-bold tracking-tight text-primary sm:text-5xl">
             {heading}
           </h1>
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-foreground">
+            {serviceAnswerLead[service.slug]}
+          </p>
           <HealthReviewNotice updatedOn={service.sonGuncelleme} />
+          <EvidenceBox slug={service.slug} />
           {longform ? (
             longform.lead.map((paragraph) => (
               <p
@@ -218,6 +224,7 @@ export default async function ServiceDetailPage({
           <div className="mt-8 overflow-hidden rounded-3xl">
             <OptimizedImage
               media={mediaForService(service.slug)}
+              priority
               className="aspect-[16/9] w-full object-cover"
               sizes="(max-width: 768px) 100vw, 896px"
             />
@@ -402,6 +409,8 @@ export default async function ServiceDetailPage({
             <CrossSiteLink
               href={blogGuide.url}
               currentSite={sites.klinik}
+              follow
+              literal
               className="group flex min-h-36 flex-col rounded-2xl border border-secondary/30 bg-background p-5 transition-all hover:-translate-y-1 hover:shadow-md"
             >
               <span className="text-xs font-semibold tracking-wide text-secondary uppercase">
@@ -416,10 +425,14 @@ export default async function ServiceDetailPage({
                 />
               </span>
             </CrossSiteLink>
-            {blogLocal && blogLocal.url !== blogGuide.url ? (
+            {blogLocal &&
+            (blogLocal.url !== blogGuide.url ||
+              service.slug === "varis-tedavisi-destegi") ? (
               <CrossSiteLink
                 href={blogLocal.url}
                 currentSite={sites.klinik}
+                follow
+                literal
                 className="group flex min-h-36 flex-col rounded-2xl border border-secondary/30 bg-background p-5 transition-all hover:-translate-y-1 hover:shadow-md"
               >
                 <span className="text-xs font-semibold tracking-wide text-secondary uppercase">

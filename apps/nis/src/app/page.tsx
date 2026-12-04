@@ -384,7 +384,7 @@ export default function HomePage() {
             </p>
             <ul className="mt-8 grid gap-3 text-sm sm:grid-cols-2">
               {[
-                "GETAT ünitesi deneyimi",
+                "Geleneksel ve tamamlayıcı tıp uygulamaları",
                 "Yalova Merkez muayenehane",
                 "Randevu ile görüşme",
                 "Mevcut takiple birlikte değerlendirme",

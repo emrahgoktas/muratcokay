@@ -97,18 +97,19 @@ export function ServicesGrid() {
             {siteContent.services.ui.featuredTitle}
           </h3>
           <div className="mt-6 grid min-w-0 gap-5 md:grid-cols-2">
-            {featuredServices.map((service) => (
+            {featuredServices.map((service, index) => (
               <article
                 key={service.slug}
                 itemScope
                 itemType="https://schema.org/MedicalProcedure"
                 className="hover-lift group flex min-w-0 flex-col overflow-hidden rounded-[1.7rem] bg-background shadow-[0_22px_50px_-32px_rgba(15,76,129,0.45)] ring-1 ring-primary/8"
-                data-reveal
+                {...(index < 2 ? {} : { "data-reveal": true })}
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <OptimizedImage
                     media={mediaForService(service.slug)}
                     fill
+                    priority={index < 2}
                     className="media-zoom object-cover"
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />

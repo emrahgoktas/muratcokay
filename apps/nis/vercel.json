@@ -18,6 +18,15 @@
       "has": [{ "type": "host", "value": "yalovabutunculsaglik.com.tr" }],
       "destination": "https://www.yalovabutunculsaglik.com.tr/:path*",
       "statusCode": 308
-    }
+    },
+    { "source": "/", "destination": "https://www.uzmdrmuratcokay.com.tr/getat", "statusCode": 301 },
+    { "source": "/hizmetler/fibromiyalji", "destination": "https://www.uzmdrmuratcokay.com.tr/hizmetler/fibromiyalji", "statusCode": 301 },
+    { "source": "/hizmetler/fibromiyalji/", "destination": "https://www.uzmdrmuratcokay.com.tr/hizmetler/fibromiyalji", "statusCode": 301 },
+    { "source": "/hizmetler/kronik-yorgunluk", "destination": "https://www.uzmdrmuratcokay.com.tr/hizmetler/kronik-yorgunluk-sendromu", "statusCode": 301 },
+    { "source": "/hizmetler/kronik-yorgunluk/", "destination": "https://www.uzmdrmuratcokay.com.tr/hizmetler/kronik-yorgunluk-sendromu", "statusCode": 301 },
+    { "source": "/hizmetler/kilo-yonetimi", "destination": "https://www.uzmdrmuratcokay.com.tr/hizmetler/kilo-verme-destegi", "statusCode": 301 },
+    { "source": "/hizmetler/kilo-yonetimi/", "destination": "https://www.uzmdrmuratcokay.com.tr/hizmetler/kilo-verme-destegi", "statusCode": 301 },
+    { "source": "/hizmetler/hacamat-bilgilendirme", "destination": "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat", "statusCode": 301 },
+    { "source": "/hizmetler/hacamat-bilgilendirme/", "destination": "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat", "statusCode": 301 }
   ]
 }

@@ -1,4 +1,3 @@
-import { localPlaceSeeds } from "./yalova-hizmet-yerleri";
 import type { ClusterContent, ContentSection, PillarContent } from "./types";
 
 type DepthSeed = {
@@ -16,61 +15,21 @@ function chunk<T>(items: readonly T[], size: number) {
   return groups;
 }
 
-function weave(title: string, beats: readonly string[], kind: "pillar" | "cluster") {
-  const bridges = [
-    "Önce öykü, ilaç listesi ve varsa eski raporlar masaya gelir; yöntem adı cümlenin sonundadır.",
-    "Güvenlik süzgeci reklam cümlesinden önce çalışır: kimler için konuşulabileceği kadar kimler için ertelenmesi gerektiği de anlatılır.",
-    "Kanıt sınırı gizlenmez. Geleneksel yaygınlık veya sosyal medya iddiası, güncel kanıtın yerine geçmez.",
-    "Yalova'nın feribot, kara yolu ve ilçe mesafeleri aynı gün hem uzun değerlendirme hem uygulama dayatmayı zorlaştırabilir.",
-    "12 Kasım 2025 tanıtım çerçevesi hasta yorumu, öncesi-sonrası görsel, fiyat ve üstünlük iddiasını yasaklar; bu metin o yasağa uyar.",
-    "İzlem ölçütü tek bir his, tartı veya fotoğraf karesi değildir. Uyku, günlük işlev, tahammül ve erken uyarı birlikte okunur.",
-    "Anlaşılmayan onam onam değildir. Kişi, neyin neden konuşulduğunu ve neyin neden bekletildiğini sorma hakkına sahiptir.",
-    kind === "pillar"
-      ? "Bu ana rehber haritadır; her alt yazı kendi kırmızı bayrağını ve kaynaklarını taşır."
-      : "Bu alt yazı ana rehbere döner ve aynı kümedeki diğer başlıklarla konuşur; tek başına tüm planı bitirmez.",
-  ];
-  const practice = [
-    "Pratikte bu, randevu gününe ilaç kutusu, son tetkik çıktısı ve mümkünse bir yakının eşlik etmesi; işlem veya görüşme sonrası ise erken uyarı bulgusunu beklememek demektir. Açlık, uzun yol ve sıcak termal program aynı güne yığılırsa tahammül düşer. Plan, kişinin işi, bakım yükü ve dönüş arasında sığmalıdır.",
-    "Hekim, uygun olmayan talebi erteleyebilir veya hiç konuşmayabilir. Bu red, hizmet eksikliği değil güvenlik kararıdır. Kişi ikinci görüş hakkını saklar; kamu izlemi ve ilgili uzmanlık alanı blog yazısıyla kapanmaz.",
-    "Yalova Merkez'deki değerlendirme, İstanbul veya Bursa'da başlamış belirsiz bir dizinin üzerine körlemesine ekleme yapmak zorunda değildir. Kayıt yoksa önce netleştirme gelir. Sözel hafıza, ürün adı, doz veya önceki kırmızı bayrağı eksik bırakabilir.",
-    "Sık sorulan 'kaç seans, ne zaman biter, kesin işe yarar mı' sorularının dürüst yanıtı sabittir: sayı kilitlenmez, süre vaat edilmez, sonuç garanti edilmez. Konuşulabilir hedef, daha düzenli uyku, izlenebilir işlev veya daha sakin bir beklentidir.",
-    "Çocuk, gebe, ağır bağışıklığı baskılanmış veya kontrolsüz kronik hastalığı olan kişilerde eşik yüksektir. Bu gruplarda tamamlayıcı veya estetik başlık çoğu zaman bekler. Acele sosyal takvim, tıbbi eşiği indirmez.",
-    "İç bağlantılar dofollow'dur çünkü okurun ilgili derin yazıya geçmesi istenir; otomatik terim bağları ise aynı sözcüğü her geçişte tekrar linklemez. Böylece metin hem okunur hem taranabilir kalır.",
-  ];
-
-  return beats.flatMap((beat, index) => {
-    const opener =
-      index === 0
-        ? `${title} derinleştirilirken ilk iş, beklentiyi yönetim ve destek diline çekmektir.`
-        : `${title} başlığının ${index + 1}. katmanı, acele sonucu değil sırayı korumaktır.`;
-    const bridge = bridges[index % bridges.length];
-    const city =
-      index % 2 === 0
-        ? "Çınarcık, Termal, Çiftlikköy, Altınova ve Armutlu'dan gelen kişilerde yol yorgunluğu planın parçasıdır."
-        : "Merkez'de oturan kişi daha sık kısa izlem konuşabilir; uzak güzergâhta hedefler sadeleşebilir.";
-    const closer =
-      index % 2 === 0
-        ? "Kişiye özel plan yalnızca yüz yüze uygunluk, bilgilendirilmiş rıza ve gerektiğinde ilgili branş koordinasyonu ile kurulur."
-        : "Metin tanı, reçete veya sonuç vaadi değildir; hekimle daha nitelikli soru sormak içindir.";
-    const companion = `${title} günlük hayatta şöyle görünür: ${beat} ${practice[index % practice.length]} Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanan bu anlatım ürün, paket veya şifa satmaz; sırayı ve sınırı görünür kılar.`;
-    const third =
-      kind === "pillar"
-        ? `${title} ana rehberinde bu katman, cluster yazılara geçmeden önce ortak sözlüğü kurar. ${beat} Okur; fibromiyalji, hacamat, botoks, dolgu, akupunktur, sülük, ozon, saç dökülmesi veya termal gibi anahtar terimleri gördüğünde ilgili sayfaya dofollow bağ ile gidebilir. Yine de bağ, kişiye özel uygunluk kararı değildir. Acil tabloda 112 ve en yakın acil servis geçerlidir. Tanıtım yasağına uygun olarak yorum, fiyat ve öncesi-sonrası bu metinde yoktur.`
-        : `${title} yazısında bu katman, pillar sayfaya geri döner ve küme içi diğer yazılara bağlanır. ${beat} Dış kaynaklar TTB, Sağlık Bakanlığı, WHO, NICE veya NCCIH gibi kurumlara aittir; ev tarifi veya doz şeması yoktur. Yalova'dan gelen kişi yol, izlem ve acil kapısını randevu günü netleştirmelidir. Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.`;
-    return [`${opener} ${beat} ${bridge} ${city} ${closer}`, companion, third];
-  });
-}
+const sharedDisclaimer =
+  "Bu metin bilgilendirme amaçlıdır; tanı, reçete veya sonuç vaadi değildir.";
 
 function sectionsFromSeed(seed: DepthSeed): ContentSection[] {
   const groups = chunk(seed.beats, Math.ceil(seed.beats.length / seed.titles.length));
-  return seed.titles.map((title, index) => {
-    const id = `${seed.slug}-derinlik-${index + 1}`;
-    const beats = groups[index] ?? [];
-    return {
-      id,
-      title,
-      paragraphs: weave(title, beats, seed.kind),
-    };
+  return seed.titles.flatMap((title, index) => {
+    const beats = (groups[index] ?? []).filter((beat) => beat.trim().length > 0);
+    if (beats.length === 0) return [];
+    return [
+      {
+        id: `${seed.slug}-derinlik-${index + 1}`,
+        title,
+        paragraphs: [...beats],
+      },
+    ];
   });
 }
 
@@ -109,9 +68,9 @@ const seeds: DepthSeed[] = [
       "Etik Red ve Yalova Ritmi",
     ],
     beats: [
-      "Botoks, dolgu, sıvı yüz germe, leke-matlık ve saç dökülmesi aynı 'estetik iğne' değildir. Yanlış araç, doğal görünümü bozar.",
+      "Botulinum toksini uygulaması, dolgu, sıvı yüz germe, leke-matlık ve saç dökülmesi aynı 'estetik iğne' değildir. Yanlış araç, doğal görünümü bozar.",
       "Filtreli fotoğraf tıbbi hedef olamaz. Değerlendirme durağan ve hareketli yüzde, gün ışığına yakın koşulda yapılır.",
-      "Hiç mimik kalmasın isteği ile yorgun bakışı azaltayım isteği aynı botoks planı değildir. İlk iş dinlemektir.",
+      "Hiç mimik kalmasın isteği ile yorgun bakışı azaltayım isteği aynı botulinum toksini planı değildir. İlk iş dinlemektir.",
       "Dolgu, damar anatomisi ve nadir damarsal komplikasyon anlatılmadan konuşulmamalıdır. Kişi erken uyarıyı öğrenmeden rıza vermiş sayılmaz.",
       "Sıvı yüz germe cerrahi yüz germenin eşdeğeri değildir. Hacim eksikliği sıkılık gibi duruyorsa yalnızca kalite konuşmak yetersiz kalır.",
       "Leke türü ayrılmadan lazer veya soyma denemek lekeyi belirginleştirebilir. Güneş koruması işlemden bağımsız temel başlıktır.",
@@ -137,7 +96,7 @@ const seeds: DepthSeed[] = [
       "Hacamat, akupunktur, sülük ve ozon aynı risk profilini paylaşmaz. Tek 'doğal yöntem' başlığı yanıltır.",
       "Sağlık Bakanlığı çerçevesi evde veya yetkisiz ortamı kapsamamaktadır. Bu rehber ev uygulamasını önermez.",
       "Kanıt düzeyi tanıya göre değişir. Bir başlıkta tartışma yoğun, diğerinde seyrek olabilir; bu dağılım saklanmaz.",
-      "Toksin atma, şifa garantisi ve paket seans dili bilimsel anlatının yerini tutmaz. Vücudun atık yönetimi organ sistemleriyle yürür.",
+      "Toksin atma, iyileşme vaadi ve paket seans dili bilimsel anlatının yerini tutmaz. Vücudun atık yönetimi organ sistemleriyle yürür.",
       "Anemi, kanama eğilimi, gebelik, enfeksiyon ve bağışıklık baskılanması sık duraklatma nedenleridir. Liste öyküyle genişler.",
       "Fibromiyalji, yorgunluk, bel fıtığı veya kilo yazılarında GETAT destek katmanı olabilir; omurga değildir.",
       "Medikal estetik ile aynı güne yığmak izlemi bozar. Otomatik birleştirme yoktur.",
@@ -160,9 +119,9 @@ const seeds: DepthSeed[] = [
       "Göğüs ağrısı, nefes darlığı, ani güçsüzlük ve bilinç değişikliği randevulu blog kapısına değil 112 ve acile aittir.",
       "Aile hekimliği ve poliklinik omurgadır. Bütüncül veya estetik görüşme bu omurgayı ikame etmez.",
       "İstanbul-Bursa aksı ve feribot, aynı gün işlem-dönüş planını bozabilir. Deniz ve trafik izlem payıdır.",
-      "Sağlık turizmi şifa tatili değildir. Kişi ne için geldiğini ve sonra nerede izleneceğini baştan konuşmalıdır.",
+      "Sağlık turizmi iyileşme tatili değildir. Kişi ne için geldiğini ve sonra nerede izleneceğini baştan konuşmalıdır.",
       "Konaklama tesisi tıbbi birim değildir. Havuz, sauna ve masaj hekim planının yerine geçmez.",
-      "Termal su bazı kas yakınmalarında konfor bağlamında konuşulabilir; tanı ve tedavi garantisi taşımaz.",
+      "Termal su bazı kas yakınmalarında konfor bağlamında konuşulabilir; tanı koymaz ve sonuç vaat etmez.",
       "Kalp, tansiyon, ateş, açık yara ve gebelikte termal kullanım hekime danışılmadan artırılmamalıdır.",
       "Kuruluş isimleri değişir. Rehber tür ve işlev öğretir; ezber telefon vaat etmez. Teyit resmi kaynaktandır.",
       "Bütüncül adres tek kapı dayatması değildir. İkinci görüş ve kamu izlemi saklıdır.",
@@ -279,7 +238,7 @@ const seeds: DepthSeed[] = [
       "Ozon veya hacamat kilo kaybının ana yöntemi değildir. Destek diye anılmaları zorunlu oldukları anlamına gelmez.",
       "Toksin ve yağ eritme sloganı bilimsel anlatı değildir. Karaciğer, böbrek ve solunum yok sayılmaz.",
       "Diyabet veya tansiyon ilacı olan kişide beslenme değişikliği ilgili hekimle koordine edilir.",
-      "Paket seans ve tartı garantisi bu yazıda yoktur. İzlem tartıdan ibaret de olmayabilir.",
+      "Paket seans ve tartı hedefi vaadi bu yazıda yoktur. İzlem tartıdan ibaret de olmayabilir.",
       "Yalova'ya günübirlik gelen kişide aynı gün yoğun uygulama ve uzun dönüş önerilmeyebilir.",
       "Yeme bozukluğu şüphesi tamamlayıcı işleme değil uygun değerlendirmeye yönlendirilir.",
       "Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.",
@@ -299,7 +258,7 @@ const seeds: DepthSeed[] = [
       "Sıvı yüz germe, cerrahi yüz germenin yumuşak kopyası gibi anlatılamaz. Kıyas yanlış beklenti üretir.",
       "Şişlik, kızarıklık ve hassasiyet olabilir. Sosyal hayata dönüş süresi vaat edilmez.",
       "Termal ve yaz döneminde bazı adımlar ertelenir. Güneş, kalite hedefini bozabilir.",
-      "Dolgu veya botoks ihtiyacı olan yüzde yalnızca bu başlığı konuşmak eksik kalabilir.",
+      "Dolgu veya botulinum toksini uygulaması ihtiyacı olan yüzde yalnızca bu başlığı konuşmak eksik kalabilir.",
       "Bilinmeyen önceki ürüne ekleme yapılmayabilir.",
       "Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.",
     ],
@@ -319,7 +278,7 @@ const seeds: DepthSeed[] = [
       "Gebelik, enfeksiyon ve gerçekçi olmayan beklenti planı durdurur. Geçmiş işlem kayıtları paylaşılmalıdır.",
       "Hekim talebi olduğu gibi uygulamak zorunda değildir. Yüzü korumak etik görevidir.",
       "Tören öncesi acele, düzeltme için yeterli süre bırakmaz.",
-      "Botoks ile otomatik aynı seans yoktur; yük hekime kalır.",
+      "Botulinum toksini uygulaması ile otomatik aynı seans yoktur; yük hekime kalır.",
       "Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.",
     ],
   },
@@ -374,7 +333,7 @@ const seeds: DepthSeed[] = [
       "Yanlış kas seçimi asimetri veya ağır kapak görünümü yaratabilir. Anatomi vazgeçilmezdir.",
       "Halk özeti bir dışlama listesi yayımlamaz. Ürün bilgisine ait başlıklar burada tekrar edilmez; uygunluk muayenede belirlenir.",
       "Etki hemen tam belirgin olmayabilir. Erken hüküm yanıltır; kontrol hekim belirler.",
-      "Hacim kaybı botoksla düzelmez. Yanlış araç doğal görünümü bozar.",
+      "Hacim kaybı botulinum toksini uygulamasıyla düzelmez. Yanlış araç doğal görünümü bozar.",
       "Toplantı veya tören öncesi acele, düzeltme payını siler.",
       "Marka ve doz tarifesi bu yazıda yoktur. Karar muayeneye aittir.",
       "Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.",
@@ -427,7 +386,7 @@ const seeds: DepthSeed[] = [
       "Risk Anlatımı",
     ],
     beats: [
-      "Modern yorum romantize şifa değil; kaynak, saklama, tek hasta ve atık yönetiminin yorumudur.",
+      "Modern yorum romantize edilmiş iyileşme anlatısı değil; kaynak, saklama, tek hasta ve atık yönetiminin yorumudur.",
       "Tarihsel iz, her dolaşım şikâyetinde ilk tercih demek değildir.",
       "Anemi, kanama, enfeksiyon, gebelik ve bağışıklık baskılanması planı durdurabilir.",
       "Varis ve hemoroid kesişiminde sülük yerine geçen tedavi değildir. Kırmızı bayrak acile aittir.",
@@ -532,7 +491,6 @@ const seeds: DepthSeed[] = [
       "Bu içerik bilgilendirmedir; karar kişi ve hekim arasında kalır.",
     ],
   },
-  ...localPlaceSeeds,
 ];
 
 const extraBySlug = new Map(
@@ -540,13 +498,22 @@ const extraBySlug = new Map(
 );
 
 export function applyExpansion<T extends PillarContent | ClusterContent>(content: T): T {
-  const extra = extraBySlug.get(content.slug);
-  if (!extra) {
-    return content;
-  }
+  const extra = extraBySlug.get(content.slug) ?? [];
+  const already = content.sections.some((section) =>
+    section.paragraphs.some((paragraph) => paragraph.includes(sharedDisclaimer)),
+  );
+  const disclaimer: ContentSection[] = already
+    ? []
+    : [
+        {
+          id: `${content.slug}-sorumluluk`,
+          title: "Sorumluluk",
+          paragraphs: [sharedDisclaimer],
+        },
+      ];
 
   return {
     ...content,
-    sections: [...content.sections, ...extra],
+    sections: [...content.sections, ...extra, ...disclaimer],
   };
 }

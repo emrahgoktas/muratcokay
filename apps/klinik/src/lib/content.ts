@@ -14,7 +14,7 @@ export {
 };
 
 
-type ServiceSlug = (typeof serviceCatalog)[number]["slug"];
+export type ServiceSlug = (typeof serviceCatalog)[number]["slug"];
 
 export type BilimselKaynak = {
   baslik: string;
@@ -767,7 +767,7 @@ export const locationCatalog = [
     introduction:
       "Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindeki kliniğimiz, Yalova Merkez'de medikal estetik ve bütüncül sağlık alanlarında genel bilgilendirme ve hekim değerlendirmesi sunar. Randevu planı kişinin sağlık geçmişi ve ihtiyaçları ele alındıktan sonra oluşturulur.",
     access:
-      "Merkezde yaşayanlar için klinik, şehir içi ana ulaşım noktalarından Bora Sk. yönüne ilerlenerek erişilebilecek konumdadır. Kısa mesafe, randevu öncesi ve sonrası ulaşım planını kolaylaştırır.",
+      "Merkezde yaşayanlar için klinik, şehir içi ana ulaşım noktalarından Bora Sk. yönüne ilerlenerek erişilebilecek konumdadır. Kısa mesafe, randevu günündeki gidiş ve dönüş planını kolaylaştırır.",
     transport:
       "Merkez içi otobüs, minibüs ve taksi seçenekleri kullanılabilir; yürüyüş mesafesi çıkış noktasına göre değişir.",
     parking:
@@ -820,7 +820,7 @@ export const locationCatalog = [
     transport:
       "Termal ile Yalova Merkez arasında çalışan minibüsler ve bölgesel toplu taşıma seçenekleri kullanılabilir.",
     parking:
-      "Merkeze ulaşıldığında Bora Sk. çevresindeki güncel park imkânları değerlendirilebilir; kliniğin özel otopark garantisi bulunmamaktadır.",
+      "Merkeze ulaşıldığında Bora Sk. çevresindeki güncel park imkânları değerlendirilebilir; kliniğin ayrılmış bir otoparkı bulunmamaktadır.",
     travelTime: "Termal'den yaklaşık 20 dakika",
     travelNote:
       "Tahmin normal trafik koşulları içindir ve çıkış noktasına göre farklılaşabilir.",
@@ -928,7 +928,7 @@ export const locationCatalog = [
     transport:
       "Orhangazi–Yalova yönündeki otobüs ve minibüs seferleri kullanılabilir; güncel saatler ilgili taşıyıcılardan doğrulanmalıdır.",
     parking:
-      "Özel araçla gelenler Yalova Merkez'de kliniğe yakın genel park seçeneklerini değerlendirebilir; yer garantisi verilmemektedir.",
+      "Özel araçla gelenler Yalova Merkez'de kliniğe yakın genel park seçeneklerini değerlendirebilir; park yeri önceden ayrılmaz.",
     travelTime: "Orhangazi'den yaklaşık 35 dakika",
     travelNote:
       "Ana yol trafiği ve Orhangazi içindeki başlangıç noktası tahmini süreyi etkiler.",
@@ -1201,7 +1201,7 @@ export const serviceDocumentTitles: Partial<
 > = {
   botoks: {
     title: "Botulinum Toksini Uygulaması",
-    metaTitle: "Botulinum Toksini (Botoks) Uygulaması Yalova: Süreç ve SSS",
+    metaTitle: "Botulinum Toksini Uygulaması Yalova: Süreç ve SSS",
     description:
       "Botulinum toksini uygulaması nedir, hangi bölgelerde değerlendirilir, etkisi ne kadar sürer, kimlere uygulanmaz? Yalova Merkez'de hekim değerlendirmesi ve SSS.",
   },
@@ -1237,7 +1237,7 @@ export const siteContent = {
     siteName: doctor.name,
     domain: "uzmdrmuratcokay.com.tr",
     tagline: "Medikal Estetik & Bütüncül Sağlık",
-    biography: doctor.biographyParagraphs.join(" "),
+    biography: doctor.shortBio,
     values: ["Bilimsel yaklaşım", "Şeffaf bilgilendirme", "Etik sağlık iletişimi"],
   },
   colors: brandColors,
@@ -1274,6 +1274,7 @@ export const siteContent = {
   navigation: [
     { label: "Ana Sayfa", href: "/" },
     { label: "Hizmetler", href: "/hizmetler" },
+    { label: "GETAT", href: "/getat" },
     { label: "Bölgeler", href: "/bolgeler" },
     { label: "Hakkımda", href: "/hakkimda" },
     { label: "İletişim", href: "/iletisim" },
@@ -1326,11 +1327,11 @@ export const siteContent = {
       trustBadges: [
         {
           icon: "hospital",
-          text: "Yalova Eğitim ve Araştırma Hastanesi deneyimi",
+          text: "Yalova Devlet Hastanesi ve Çınarcık Devlet Hastanesi deneyimi",
         },
         {
           icon: "stethoscope",
-          text: "GETAT Ünitesi kurucusu",
+          text: "Sağlık Bakanlığı onaylı sertifikalar",
         },
         {
           icon: "microscope",
@@ -1464,7 +1465,7 @@ export const siteContent = {
         error: "Ad, telefon, konu ve onay alanlarını kontrol edin.",
         topics: [
           "Genel bilgi / randevu",
-          "Botoks veya dolgu",
+          "Botulinum toksini veya dolgu",
           "Yüz ve cilt uygulamaları",
           "Saç dökülmesi",
           "Fibromiyalji",

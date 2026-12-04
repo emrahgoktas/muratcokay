@@ -49,7 +49,7 @@ function localCluster(spec: LocalPlaceSpec): ClusterContent {
     keywords: spec.keywords,
     introduction: [
       `«${spec.title}» araması, sıralı bir yer listesi veya üstünlük iddiası istemez; Yalova'da ${spec.service} konuşulacak ortamın nasıl süzüleceğini sorar. ${spec.intent}`,
-      `Tanıtım kuralları üstünlük iddiası, yorum ve önce-sonra görseli istemez. Bu yazı yer seçiminde hekimlik, yetki, hijyen ve rıza ölçütlerini anlatır. Tek adres dayatması yoktur.`,
+      `Tanıtım kuralları üstünlük iddiası, yorum ve karşılaştırmalı işlem görseli istemez. Bu yazı yer seçiminde hekimlik, yetki, hijyen ve rıza ölçütlerini anlatır. Tek adres dayatması yoktur.`,
       `Yalova Merkez, Termal, Çınarcık, Çiftlikköy, Altınova ve Armutlu ile İstanbul-Bursa feribot hattı aynı gün hem uzun yol hem işlem dayatmayı zorlaştırabilir. Adres bilgisi: ${NAP}. Bu, lisanslı bir muayenehane seçeneğidir; kamu izlemi ve ikinci görüş saklıdır.`,
     ],
     sections: [
@@ -289,7 +289,7 @@ const specs: readonly LocalPlaceSpec[] = [
       "Ev tipi cihaz kontrolsüz kullanılmamalıdır.",
       "Hormonal dönem planı değiştirebilir.",
       "Çınarcık sahil rutini maruziyeti artırabilir.",
-      "Öncesi-sonrası görsel yoktur.",
+      "Karşılaştırmalı işlem görseli yoktur.",
       "İlgili dermatoloji geciktirilmez.",
       "Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.",
     ],
@@ -554,7 +554,7 @@ const specs: readonly LocalPlaceSpec[] = [
       "Tek kapı «tedavi merkezi» dayatması yoktur. Önce örüntü ve diğer nedenlerin süzülmesi gelir.",
     what: [
       "Tek kan testi fibromiyaljiyi kanıtlamaz.",
-      "Uyku, hareket ve tahammül izlenir; şifa vaadi kurulmaz.",
+      "Uyku, hareket ve tahammül izlenir; iyileşme vaadi kurulmaz.",
       "GETAT katmanı zorunlu omurga değildir.",
     ],
     choose: [
@@ -593,7 +593,7 @@ const specs: readonly LocalPlaceSpec[] = [
       "Fizik tedavi varsa ikame edilmez.",
       "Termal konfor tedavi iddiası taşımaz.",
       "Çınarcık'tan gelen kişide aynı gün yük artabilir.",
-      "Paket şifa yoktur.",
+      "Paket vaadi yoktur.",
       "Kamu izlemi saklıdır.",
       "Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.",
     ],
@@ -848,7 +848,7 @@ const specs: readonly LocalPlaceSpec[] = [
       "Ozon otomatik eklenmez.",
       "Feribot ve öğün saati planlanır.",
       "Endokrin randevusu ertelenmez.",
-      "Paket şifa yoktur.",
+      "Paket vaadi yoktur.",
       "Acil kapısı saklıdır.",
       "Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.",
     ],
@@ -976,7 +976,7 @@ const specs: readonly LocalPlaceSpec[] = [
       "Kompresyon veya girişim saklanmaz.",
       "Feribot oturuşu planı etkiler.",
       "Termal sıcaklık hekime danışılır.",
-      "Paket şifa yoktur.",
+      "Paket vaadi yoktur.",
       "İkinci görüş saklıdır.",
       "Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.",
     ],
@@ -1064,7 +1064,7 @@ const specs: readonly LocalPlaceSpec[] = [
     educationalPath: "/yazilar/suluk-tedavisi-modern-yorumu/",
     educationalLabel: "Sülük Tedavisi: Modern Yorumu",
     intent:
-      "Modern yorum romantize şifa değil; kaynak, saklama, tek hasta ve atık yönetiminin yorumudur.",
+      "Modern yorum romantize edilmiş iyileşme anlatısı değil; kaynak, saklama, tek hasta ve atık yönetiminin yorumudur.",
     what: [
       "Tarihsel iz, her dolaşım şikâyetinde ilk tercih demek değildir.",
       "Enfeksiyon ve uzamış kanama yok sayılamaz.",
@@ -1101,7 +1101,7 @@ const specs: readonly LocalPlaceSpec[] = [
     seedTitles: ["Kaynak", "Kanama ve Enfeksiyon", "Ev Dışı"],
     beats: [
       "Tek hasta ve atık yönetimi evden ayrılır.",
-      "Cerrahi bağlam saklanarak şifa satılmaz.",
+      "Cerrahi bağlam saklanarak iyileşme vaadi satılmaz.",
       "Erken uyarı işlem günü anlatılır.",
       "Yol ve sıcak program dolaşımı etkiler.",
       "Hemoroid kesişimi ilgili yazıdadır.",
@@ -1240,6 +1240,7 @@ const specs: readonly LocalPlaceSpec[] = [
   },
 ];
 
+/** Yayınlanmaz. Eski sluglar `legacy-redirects` ile 301 olur. */
 export const clusters = specs.map(localCluster);
 
 export const localPlaceSeeds: LocalPlaceSeed[] = specs.map((spec) => ({
@@ -1259,8 +1260,31 @@ export const localPlaceClinicLinks = Object.fromEntries(
   ]),
 ) as Record<string, { url: string; anchor: string }>;
 
-export const localPlaceKeywordRules = specs.flatMap((spec) => [
-  { term: spec.title.replace("Yalova'da ", "Yalova'da ").toLocaleLowerCase("tr-TR"), url: `/yazilar/${spec.slug}/` },
-  { term: spec.keywords[0], url: `/yazilar/${spec.slug}/` },
-  { term: spec.keywords[1], url: `/yazilar/${spec.slug}/` },
-]);
+const movedSlug: Record<string, string> = {
+  "yalovada-dolgu-yapan-yerler": "dogal-gorunumlu-dolgu-uygulamalari",
+  "yalovada-sivi-yuz-germe-yapan-yerler": "sivi-yuz-germe-hacim-vermeden-sikilasma",
+  "yalovada-leke-tedavisi-yapan-yerler": "yuz-lekeleri-matlik-bilimsel-yaklasimlar",
+  "yalovada-sac-dokulmesi-tedavisi-yapan-yerler": "sac-dokulmesinde-mezoterapi-prp",
+  "yalovada-mezoterapi-yapan-yerler": "sac-dokulmesinde-mezoterapi-prp",
+  "yalovada-lazer-yapan-yerler": "lazer-uygulamasi-oncesi-bilgiler",
+  "yalovada-ip-aski-yapan-yerler": "ip-aski-uygulamasi-oncesi-bilgiler",
+  "yalovada-fibromiyalji-tedavisi-yapan-yerler": "fibromiyalji-ile-yasam",
+  "yalovada-kilo-verme-destegi-alan-yerler": "kilo-yonetiminde-ozon-hacamat-destegi",
+  "yalovada-kronik-yorgunluk-destegi-alan-yerler": "kronik-yorgunluk-nedenleri-yonetimi",
+  "yalovada-bel-fitigi-destegi-alan-yerler": "bel-fitiklarinda-tamamlayici-tip",
+  "yalovada-diyabet-destegi-alan-yerler": "diyabet-hipertansiyon-butuncul-destek",
+  "yalovada-hipertansiyon-destegi-alan-yerler": "diyabet-hipertansiyon-butuncul-destek",
+  "yalovada-varis-destegi-alan-yerler": "varis-hemoroid-suluk-tedavisinin-yeri",
+  "yalovada-hemoroid-destegi-alan-yerler": "varis-hemoroid-suluk-tedavisinin-yeri",
+  "yalovada-suluk-tedavisi-yapan-yerler": "suluk-tedavisi-modern-yorumu",
+  "yalovada-akupunktur-yapan-yerler": "akupunktur-hangi-durumlarda-tercih-edilir",
+  "yalovada-ozon-tedavisi-yapan-yerler": "ozon-tedavisinin-kullanim-alanlari",
+};
+
+export const localPlaceKeywordRules = specs.flatMap((spec) => {
+  const slug = movedSlug[spec.slug] ?? spec.slug;
+  return [
+    { term: spec.keywords[0], url: `/yazilar/${slug}/` },
+    { term: spec.keywords[1], url: `/yazilar/${slug}/` },
+  ];
+});
