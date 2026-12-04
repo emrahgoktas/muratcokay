@@ -49,7 +49,7 @@ function localCluster(spec: LocalPlaceSpec): ClusterContent {
     keywords: spec.keywords,
     introduction: [
       `«${spec.title}» araması, sıralı bir yer listesi veya üstünlük iddiası istemez; Yalova'da ${spec.service} konuşulacak ortamın nasıl süzüleceğini sorar. ${spec.intent}`,
-      `12 Kasım 2025 tanıtım çerçevesi «en iyi», yorum, fiyat ve öncesi-sonrası dilini yasaklar. Bu yazı o yasağa uyar: yer seçiminde hekimlik, yetki, hijyen ve rıza ölçütlerini anlatır. Tek adres dayatması yoktur.`,
+      `Tanıtım kuralları üstünlük iddiası, yorum ve önce-sonra görseli istemez. Bu yazı yer seçiminde hekimlik, yetki, hijyen ve rıza ölçütlerini anlatır. Tek adres dayatması yoktur.`,
       `Yalova Merkez, Termal, Çınarcık, Çiftlikköy, Altınova ve Armutlu ile İstanbul-Bursa feribot hattı aynı gün hem uzun yol hem işlem dayatmayı zorlaştırabilir. Adres bilgisi: ${NAP}. Bu, lisanslı bir muayenehane seçeneğidir; kamu izlemi ve ikinci görüş saklıdır.`,
     ],
     sections: [
@@ -57,7 +57,7 @@ function localCluster(spec: LocalPlaceSpec): ClusterContent {
         id: "arama-niyeti",
         title: `${spec.title} ne anlama gelir?`,
         paragraphs: [
-          `Arama kutusu çoğu zaman «Yalova'da ${spec.service} nerede yapılır» ile «hangi ölçütle gidilir»i birlikte taşır. İlk soru marka adı değil; uygulayıcının hekimliği, ortamın niteliği ve kaydın tutulup tutulmadığıdır.`,
+          `Arama çoğu zaman «hangi ölçütle gidilir» sorusunu taşır. İlk soru marka adı değil; uygulayıcının hekimliği, ortamın niteliği ve kaydın tutulup tutulmadığıdır.`,
           spec.what[0],
           `Derinleştirilmiş bilimsel çerçeve için ${spec.educationalLabel} yazısı okunmalıdır. Bu sayfa o çerçevenin yerel, coğrafi katmanıdır.`,
         ],
@@ -118,25 +118,25 @@ function localCluster(spec: LocalPlaceSpec): ClusterContent {
 const specs: readonly LocalPlaceSpec[] = [
   {
     slug: "yalovada-dolgu-yapan-yerler",
-    title: "Yalova'da Dolgu Yapan Yerler",
+    title: "Dolgu Uygulaması (Hyaluronik Asit): Öncesi Bilgiler",
     pillarSlug: "medikal-estetik",
     category: "estetik",
     clinicPath: "/hizmetler/dolgu",
     clinicAnchor: "Yalova dolgu uygulaması hakkında bilgi",
     keywords: [
-      "Yalova'da dolgu yapan yerler",
+      "dolgu uygulaması hyaluronik asit",
       "Yalova'da dolgu",
       "dudak dolgusu Yalova",
     ],
     description:
-      "Yalova'da dolgu yaptırmak isteyenler için anatomi, damarsal risk anlatımı, yer ölçütleri ve yerel ulaşım bağlamında bilgilendirme.",
+      "Dolgu uygulaması (hyaluronik asit) nedir, hangi yüz bölgesinde konuşulur, uygulama öncesinde neler sorulur? Bilgilendirme ve yerel planlama.",
     service: "dolgu",
     educationalPath: "/yazilar/dogal-gorunumlu-dolgu-uygulamalari/",
     educationalLabel: "Doğal Görünümlü Dolgu Uygulamaları",
     intent:
       "Doğallık, daha fazla ürün değil; oran, ışık ve hareket halinde bozulmayan görünümdür.",
     what: [
-      "Dolgu hacim ve kontur aracıdır. Botoks ile aynı iş değildir.",
+      "Dolgu uygulaması (hyaluronik asit) hacim ve kontur aracıdır. Botulinum toksini uygulaması ile aynı iş değildir.",
       "Bir bölgeye eklenen hacim komşu gölgeyi değiştirir.",
       "Nadir damarsal komplikasyon saklanmaz; iletişim yolu işlem öncesi verilir.",
     ],
@@ -150,7 +150,7 @@ const specs: readonly LocalPlaceSpec[] = [
     ],
     faqs: [
       {
-        question: "Yalova'da dudak dolgusu yapan yer var mı?",
+        question: "Dudak bölgesine dolgu herkese uygun mudur?",
         answer:
           "Uygunluk yüz ve sağlık durumuna bağlıdır. Bölge adı tek başına karar değildir.",
       },
@@ -159,7 +159,7 @@ const specs: readonly LocalPlaceSpec[] = [
         answer: "Kalıcılık vaat edilmez. Süre kişiye ve bölgeye göre değişir.",
       },
       {
-        question: "Aynı gün botoks ile birlikte yapılır mı?",
+        question: "Aynı gün botulinum toksini uygulaması ile birlikte yapılır mı?",
         answer: "Otomatik kombinasyon yoktur. Yük hekime kalır.",
       },
     ],
@@ -171,25 +171,25 @@ const specs: readonly LocalPlaceSpec[] = [
       "Tören takvimi düzeltme payı bırakmalıdır.",
       "Geçmiş ürün kaydı paylaşılmalıdır.",
       "Feribot günü ağır plan önerilmeyebilir.",
-      "Fiyat ve paket dili yoktur.",
+      "Paket dili yoktur.",
       "İkinci görüş saklıdır.",
       "Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.",
     ],
   },
   {
     slug: "yalovada-sivi-yuz-germe-yapan-yerler",
-    title: "Yalova'da Sıvı Yüz Germe Yapan Yerler",
+    title: "Sıvı Yüz Germe Nedir? Uygulama Öncesi Bilgiler",
     pillarSlug: "medikal-estetik",
     category: "estetik",
     clinicPath: "/hizmetler/sivi-yuz-germe",
     clinicAnchor: "Yalova sıvı yüz germe yaklaşımı hakkında bilgi",
     keywords: [
-      "Yalova'da sıvı yüz germe yapan yerler",
+      "sıvı yüz germe bilgilendirme",
       "Yalova'da sıvı yüz germe",
       "ameliyatsız yüz germe Yalova",
     ],
     description:
-      "Yalova'da sıvı yüz germe arayanlar için cerrahi kıyasın yanlışlığı, adaylık ve yerel planlama hakkında genel bilgi.",
+      "Sıvı yüz germe nedir, hacim vermeden sıkılaşma arayışı ne anlama gelir, kimlerde ertelenir? Bilgilendirme.",
     service: "sıvı yüz germe",
     educationalPath: "/yazilar/sivi-yuz-germe-hacim-vermeden-sikilasma/",
     educationalLabel: "Sıvı Yüz Germe: Hacim Vermeden Sıkılaşma",
@@ -237,18 +237,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-leke-tedavisi-yapan-yerler",
-    title: "Yalova'da Leke Tedavisi Yapan Yerler",
+    title: "Leke Görünümü: Uygulama Öncesi Bilinmesi Gerekenler",
     pillarSlug: "medikal-estetik",
     category: "estetik",
     clinicPath: "/hizmetler/yuzde-matlik-kirisiklik-leke-tedavisi",
     clinicAnchor: "Yalova leke ve matlık yaklaşımları",
     keywords: [
-      "Yalova'da leke tedavisi yapan yerler",
+      "leke görünümü bilgilendirme",
       "Yalova'da leke tedavisi",
       "yüz leke Yalova",
     ],
     description:
-      "Yalova'da yüz lekesi ve matlık için yer arayanlara leke tipi, güneş koruması ve hekimlik ölçütleri hakkında bilgi.",
+      "Leke görünümü nedir, güneş ve leke tipi neden ayrılır, uygulama öncesinde neler sorulur? Bilgilendirme.",
     service: "leke ve matlık yaklaşımı",
     educationalPath: "/yazilar/yuz-lekeleri-matlik-bilimsel-yaklasimlar/",
     educationalLabel: "Yüz Lekeleri ve Matlık: Bilimsel Yaklaşımlar",
@@ -269,7 +269,7 @@ const specs: readonly LocalPlaceSpec[] = [
     ],
     faqs: [
       {
-        question: "Yalova'da leke tamamen geçer mi?",
+        question: "Leke görünümü herkeste aynı mı değişir?",
         answer: "Kaybolur iddiası uygun değildir. Tip ve koruma yönetimin parçasıdır.",
       },
       {
@@ -296,18 +296,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-sac-dokulmesi-tedavisi-yapan-yerler",
-    title: "Yalova'da Saç Dökülmesi Tedavisi Yapan Yerler",
+    title: "Saç Dökülmesi Desteği: Süreç ve Sık Sorular",
     pillarSlug: "medikal-estetik",
     category: "estetik",
     clinicPath: "/hizmetler/sac-dokulmesi-tedavisi",
     clinicAnchor: "Yalova saç dökülmesi destek yaklaşımları",
     keywords: [
-      "Yalova'da saç dökülmesi tedavisi yapan yerler",
+      "saç dökülmesi desteği",
       "Yalova'da saç dökülmesi",
       "saç mezoterapisi Yalova",
     ],
     description:
-      "Yalova'da saç dökülmesi için yer arayanlara neden araştırması, mezoterapi-PRP sınırı ve yerel izlem hakkında bilgi.",
+      "Saç dökülmesi desteği nedir, neden araştırması neden önce gelir, mezoterapi ve PRP nerede durur? Bilgilendirme.",
     service: "saç dökülmesi desteği",
     educationalPath: "/yazilar/sac-dokulmesinde-mezoterapi-prp/",
     educationalLabel: "Saç Dökülmesinde Mezoterapi ve PRP",
@@ -355,18 +355,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-mezoterapi-yapan-yerler",
-    title: "Yalova'da Mezoterapi Yapan Yerler",
+    title: "Mezoterapi Nedir? Uygulama Öncesi Bilgiler",
     pillarSlug: "medikal-estetik",
     category: "estetik",
     clinicPath: "/hizmetler/mezoterapi",
     clinicAnchor: "Yalova mezoterapi yaklaşımı hakkında bilgi",
     keywords: [
-      "Yalova'da mezoterapi yapan yerler",
+      "mezoterapi bilgilendirme",
       "Yalova'da mezoterapi",
       "mezoterapi Yalova",
     ],
     description:
-      "Yalova'da mezoterapi yaptırmak isteyenler için yüz-saç-bölge ayrımı, içerik belirsizliği, hekimlik ölçütü ve yerel planlama.",
+      "Mezoterapi nedir, yüz ve saç uygulaması neden ayrılır, uygulama öncesinde içerik neden sorulur? Bilgilendirme.",
     service: "mezoterapi",
     educationalPath: "/yazilar/sac-dokulmesinde-mezoterapi-prp/",
     educationalLabel: "Saç Dökülmesinde Mezoterapi ve PRP",
@@ -387,7 +387,7 @@ const specs: readonly LocalPlaceSpec[] = [
     ],
     faqs: [
       {
-        question: "Yalova'da mezoterapi yapan yerler nerede?",
+        question: "Mezoterapi her bölgeye aynı şekilde mi uygulanır?",
         answer:
           "Hekimlik ortamında, içerik ve bölge netleştikten sonra konuşulur. Sıralama yoktur.",
       },
@@ -416,18 +416,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-lazer-yapan-yerler",
-    title: "Yalova'da Lazer Yapan Yerler",
+    title: "Lazer Uygulaması: Kimlere Uygun, Süreç ve SSS",
     pillarSlug: "medikal-estetik",
     category: "estetik",
     clinicPath: "/hizmetler/lazer",
     clinicAnchor: "Yalova lazer uygulaması hakkında bilgi",
     keywords: [
-      "Yalova'da lazer yapan yerler",
+      "lazer uygulaması bilgilendirme",
       "Yalova'da lazer",
       "lazer epilasyon Yalova",
     ],
     description:
-      "Yalova'da lazer uygulaması arayanlara cilt tipi, endikasyon ayrımı, güneş ve hekimlik ortamı hakkında bilgi.",
+      "Lazer uygulaması nedir, cilt tipi ve güneş neden sorulur, kimlerde ertelenir? Bilgilendirme ve SSS.",
     service: "lazer uygulaması",
     educationalPath: "/yazilar/yuz-lekeleri-matlik-bilimsel-yaklasimlar/",
     educationalLabel: "Yüz Lekeleri ve Matlık: Bilimsel Yaklaşımlar",
@@ -448,7 +448,7 @@ const specs: readonly LocalPlaceSpec[] = [
     ],
     faqs: [
       {
-        question: "Yalova'da lazer epilasyon yapan yerler güvenli midir?",
+        question: "Lazer uygulaması her cilt tipinde aynı mıdır?",
         answer:
           "Güvenlik cihaz, cilt tipi ve uygulayıcıya bağlıdır. Yer adı tek başına yeterli değildir.",
       },
@@ -476,18 +476,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-ip-aski-yapan-yerler",
-    title: "Yalova'da İp Askı Yapan Yerler",
+    title: "İp Askı Nedir? Uygulama Öncesi Bilinmesi Gerekenler",
     pillarSlug: "medikal-estetik",
     category: "estetik",
     clinicPath: "/hizmetler/ip-aski",
     clinicAnchor: "Yalova ip askı yaklaşımı hakkında bilgi",
     keywords: [
-      "Yalova'da ip askı yapan yerler",
+      "ip askı bilgilendirme",
       "Yalova'da ip askı",
       "ip askı Yalova",
     ],
     description:
-      "Yalova'da ip askı düşünenler için anatomi, adaylık, cerrahi kıyasın sınırı ve yerel izlem hakkında bilgi.",
+      "İp askı nedir, yüz anatomisi neden önce değerlendirilir, cerrahi seçenekle nasıl karıştırılmamalıdır? Bilgilendirme.",
     service: "ip askı",
     educationalPath: "/yazilar/sivi-yuz-germe-hacim-vermeden-sikilasma/",
     educationalLabel: "Sıvı Yüz Germe: Hacim Vermeden Sıkılaşma",
@@ -525,7 +525,7 @@ const specs: readonly LocalPlaceSpec[] = [
     beats: [
       "Yüz ağırlığı ve asimetri yok sayılırsa sonuç hayal kırıklığı üretir.",
       "Enfeksiyon ve görünürlük riski işlem günü anlatılır.",
-      "Dolgu veya botoks ihtiyacı gizlenmez.",
+      "Dolgu veya botulinum toksini uygulaması ihtiyacı gizlenmez.",
       "Tören takvimi acele ettirmez.",
       "Feribot dönüşü yüzüstü uyku ve eğilmeyi etkileyebilir.",
       "Malzeme adı reklam değildir.",
@@ -535,18 +535,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-fibromiyalji-tedavisi-yapan-yerler",
-    title: "Yalova'da Fibromiyalji Desteği Alan Yerler",
+    title: "Fibromiyalji Desteği: Bilgilendirme ve SSS",
     pillarSlug: "butuncul-saglik",
     category: "butuncul-saglik",
     clinicPath: "/hizmetler/fibromiyalji",
     clinicAnchor: "Yalova fibromiyalji bütüncül destek yaklaşımı",
     keywords: [
-      "Yalova'da fibromiyalji tedavisi yapan yerler",
+      "fibromiyalji desteği",
       "Yalova'da fibromiyalji",
       "fibromiyalji Yalova",
     ],
     description:
-      "Yalova'da fibromiyalji için yer arayanlara ayırıcı değerlendirme, bütüncül destek sınırı ve kamu-branş izlemi hakkında bilgi.",
+      "Fibromiyalji desteği nedir, ayırıcı değerlendirme neden önce gelir, tamamlayıcı katman nerede durur? Bilgilendirme.",
     service: "fibromiyalji desteği",
     educationalPath: "/yazilar/fibromiyalji-ile-yasam/",
     educationalLabel: "Fibromiyalji ile Yaşam: Bütüncül Yaklaşım",
@@ -567,7 +567,7 @@ const specs: readonly LocalPlaceSpec[] = [
     ],
     faqs: [
       {
-        question: "Yalova'da fibromiyalji nerede tedavi edilir?",
+        question: "Fibromiyalji desteği nerede konuşulur?",
         answer:
           "Tanı ve izlem ilgili hekimlik alanındadır. Bütüncül ortam destek katmanı olabilir.",
       },
@@ -600,30 +600,30 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-kilo-verme-destegi-alan-yerler",
-    title: "Yalova'da Kilo Verme Desteği Alan Yerler",
+    title: "Kilo Verme Desteği Nedir? Süreç ve Bilgilendirme",
     pillarSlug: "butuncul-saglik",
     category: "butuncul-saglik",
     clinicPath: "/hizmetler/kilo-verme-destegi",
     clinicAnchor: "Yalova kilo yönetimi desteği hakkında bilgi",
     keywords: [
-      "Yalova'da kilo verme desteği alan yerler",
+      "kilo verme desteği",
       "Yalova'da kilo yönetimi",
       "kilo verme Yalova",
     ],
     description:
-      "Yalova'da kilo yönetimi için yer arayanlara enerji dengesi, ilaç güvenliği ve tamamlayıcı yöntemlerin sınırı hakkında bilgi.",
+      "Kilo verme desteği nedir, enerji dengesi ve ilaç güvenliği neden önce gelir? Bilgilendirme, sonuç sözü yoktur.",
     service: "kilo yönetimi desteği",
     educationalPath: "/yazilar/kilo-yonetiminde-ozon-hacamat-destegi/",
     educationalLabel: "Kilo Yönetiminde Ozon ve Hacamat Desteği",
     intent:
-      "Ozon veya hacamat kilo kaybının ana yöntemi değildir. Tartı garantisi yoktur.",
+      "Ozon veya hacamat kilo desteğinin ana yöntemi değildir. Tartı sözü verilmez.",
     what: [
       "Omurga; uyku, beslenme, kas koruyan hareket ve varsa endokrin-ilaç süzgecidir.",
       "Toksin ve yağ eritme sloganı tıbbi anlatı değildir.",
       "Yeme bozukluğu şüphesi işleme değil uygun değerlendirmeye gider.",
     ],
     choose: [
-      "İlaç kesme veya «haftada X kilo» vaadi veren yer süzülmelidir.",
+      "İlaç kesme veya «haftada belirli kilo» sözü veren anlatı süzülmelidir.",
       "Diyabet veya tansiyon ilacı olan kişide plan ilgili hekimle koordine edilir.",
     ],
     notFor: [
@@ -632,17 +632,17 @@ const specs: readonly LocalPlaceSpec[] = [
     ],
     faqs: [
       {
-        question: "Yalova'da hacamatla kilo verilir mi?",
+        question: "Hacamat kilo desteğinin ana yöntemi midir?",
         answer:
           "Hacamat kilo yönetiminin ana yöntemi değildir. Slogan tıbbi anlatı değildir.",
       },
       {
-        question: "Ozon zayıflatır mı?",
+        question: "Ozon uygulaması kilo desteğinin yerine geçer mi?",
         answer: "Sistemik iddia kurulmaz. Önce neden ve enerji dengesi konuşulur.",
       },
       {
         question: "Paket seans var mıdır?",
-        answer: "Paket ve tartı garantisi bu yazıda yoktur.",
+        answer: "Paket ve tartı sözü bu yazıda yoktur.",
       },
     ],
     sources: [
@@ -664,18 +664,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-kronik-yorgunluk-destegi-alan-yerler",
-    title: "Yalova'da Kronik Yorgunluk Desteği Alan Yerler",
+    title: "Kronik Yorgunluk Desteği: Süreç ve SSS",
     pillarSlug: "butuncul-saglik",
     category: "butuncul-saglik",
     clinicPath: "/hizmetler/kronik-yorgunluk-sendromu",
     clinicAnchor: "Yalova kronik yorgunluk yönetimi yaklaşımı",
     keywords: [
-      "Yalova'da kronik yorgunluk tedavisi yapan yerler",
+      "kronik yorgunluk desteği",
       "Yalova'da kronik yorgunluk",
       "kronik yorgunluk Yalova",
     ],
     description:
-      "Yalova'da uzun süren yorgunluk için yer arayanlara ayırıcı değerlendirme, acil ayrımı ve destek sırası hakkında bilgi.",
+      "Kronik yorgunluk desteği nedir, ayırıcı değerlendirme ve acil ayrımı neden önce gelir? Bilgilendirme ve SSS.",
     service: "kronik yorgunluk desteği",
     educationalPath: "/yazilar/kronik-yorgunluk-nedenleri-yonetimi/",
     educationalLabel: "Kronik Yorgunluk Sendromu: Nedenleri ve Yönetimi",
@@ -728,18 +728,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-bel-fitigi-destegi-alan-yerler",
-    title: "Yalova'da Bel Fıtığı Desteği Alan Yerler",
+    title: "Bel Fıtığı Desteği: Kimlere Uygulanır ve SSS",
     pillarSlug: "butuncul-saglik",
     category: "butuncul-saglik",
     clinicPath: "/hizmetler/bel-fitiklari-omurga-sagligi",
     clinicAnchor: "Yalova bel ve omurga sağlığı destek yaklaşımı",
     keywords: [
-      "Yalova'da bel fıtığı tedavisi yapan yerler",
+      "bel fıtığı desteği",
       "Yalova'da bel fıtığı",
       "bel fıtığı Yalova",
     ],
     description:
-      "Yalova'da bel fıtığı için yer arayanlara kırmızı bayrak, görüntüleme ve tamamlayıcı katmanın sınırı hakkında bilgi.",
+      "Bel fıtığı desteği nedir, kırmızı bayrak ve görüntüleme neden önce gelir? Bilgilendirme ve SSS.",
     service: "bel ve omurga desteği",
     educationalPath: "/yazilar/bel-fitiklarinda-tamamlayici-tip/",
     educationalLabel: "Bel Fıtıklarında Tamamlayıcı Tıp Yaklaşımları",
@@ -756,7 +756,7 @@ const specs: readonly LocalPlaceSpec[] = [
     ],
     notFor: [
       "İlerleyici nöroloji randevulu GETAT kapısına bırakılmaz.",
-      "«Ameliyatsız garanti» dili uygun değildir.",
+      "Ameliyatsız sonuç sözü uygun değildir.",
     ],
     faqs: [
       {
@@ -765,7 +765,7 @@ const specs: readonly LocalPlaceSpec[] = [
           "Kırmızı bayrakta acil ve ilgili uzmanlık. Destek katmanı ayrı süzgeçtir.",
       },
       {
-        question: "Hacamat bel fıtığını çeker mi?",
+        question: "Hacamat bel fıtığı desteğinin yerine geçer mi?",
         answer: "Çeker iddiası yoktur. Destek diye anılması zorunluluk değildir.",
       },
       {
@@ -792,18 +792,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-diyabet-destegi-alan-yerler",
-    title: "Yalova'da Diyabet Yönetimi Desteği Alan Yerler",
+    title: "Diyabet Yönetimi Desteği: Bilgilendirme ve SSS",
     pillarSlug: "butuncul-saglik",
     category: "butuncul-saglik",
     clinicPath: "/hizmetler/diyabet-yonetimi-destegi",
     clinicAnchor: "Yalova diyabet yönetimi desteği hakkında bilgi",
     keywords: [
-      "Yalova'da diyabet tedavisi yapan yerler",
+      "diyabet yönetimi desteği",
       "Yalova'da diyabet yönetimi",
       "diyabet Yalova",
     ],
     description:
-      "Yalova'da diyabet desteği arayanlara ilaç omurgasının bozulmaması, ölçüm ve tamamlayıcı sınır hakkında bilgi.",
+      "Diyabet yönetimi desteği nedir, ilaç ve ölçüm neden omurgada kalır? Bilgilendirme ve SSS.",
     service: "diyabet yönetimi desteği",
     educationalPath: "/yazilar/diyabet-hipertansiyon-butuncul-destek/",
     educationalLabel: "Diyabet ve Hipertansiyonda Bütüncül Destek",
@@ -828,7 +828,7 @@ const specs: readonly LocalPlaceSpec[] = [
         answer: "Değildir. İlaç ve ilgili hekim omurgadır.",
       },
       {
-        question: "Hacamat şekeri düşürür mü?",
+        question: "Hacamat kan şekeri takibinin yerine geçer mi?",
         answer: "Böyle bir vaat yoktur. Ölçüm ve ilaç saklanır.",
       },
       {
@@ -855,18 +855,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-hipertansiyon-destegi-alan-yerler",
-    title: "Yalova'da Hipertansiyon Desteği Alan Yerler",
+    title: "Hipertansiyon Desteği: Süreç ve Bilgilendirme",
     pillarSlug: "butuncul-saglik",
     category: "butuncul-saglik",
     clinicPath: "/hizmetler/hipertansiyon-destegi",
     clinicAnchor: "Yalova hipertansiyon desteği hakkında bilgi",
     keywords: [
-      "Yalova'da hipertansiyon tedavisi yapan yerler",
+      "hipertansiyon desteği",
       "Yalova'da tansiyon",
       "hipertansiyon Yalova",
     ],
     description:
-      "Yalova'da tansiyon desteği arayanlara ilaç güvenliği, yaşam biçimi ve tamamlayıcı sınır hakkında bilgi.",
+      "Hipertansiyon desteği nedir, ilaç güvenliği ve yaşam biçimi neden önce gelir? Bilgilendirme.",
     service: "hipertansiyon desteği",
     educationalPath: "/yazilar/diyabet-hipertansiyon-butuncul-destek/",
     educationalLabel: "Diyabet ve Hipertansiyonda Bütüncül Destek",
@@ -892,7 +892,7 @@ const specs: readonly LocalPlaceSpec[] = [
           "Uygunluk ayrıdır ve zorunlu değildir. İlaç omurgası bozulmaz.",
       },
       {
-        question: "Termal su tansiyonu düzenler mi?",
+        question: "Termal su tansiyon takibinin yerine geçer mi?",
         answer: "Konfor iddiası tedavi değildir. Eşik kişiye göre yükselir.",
       },
       {
@@ -919,18 +919,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-varis-destegi-alan-yerler",
-    title: "Yalova'da Varis Desteği Alan Yerler",
+    title: "Varis Desteği: Kimlere Uygulanır, Süreç ve SSS",
     pillarSlug: "butuncul-saglik",
     category: "butuncul-saglik",
     clinicPath: "/hizmetler/varis-tedavisi-destegi",
     clinicAnchor: "Yalova varis desteği hakkında bilgi",
     keywords: [
-      "Yalova'da varis tedavisi yapan yerler",
+      "varis desteği",
       "Yalova'da varis",
       "varis Yalova",
     ],
     description:
-      "Yalova'da varis için yer arayanlara dolaşım değerlendirmesi, acil ayrımı ve sülük sınırına dair bilgi.",
+      "Varis desteği nedir, dolaşım değerlendirmesi neden önce gelir, sülük nerede durur? Bilgilendirme ve SSS.",
     service: "varis desteği",
     educationalPath: "/yazilar/varis-hemoroid-suluk-tedavisinin-yeri/",
     educationalLabel: "Varis ve Hemoroid: Sülük Tedavisinin Yeri",
@@ -951,8 +951,8 @@ const specs: readonly LocalPlaceSpec[] = [
     ],
     faqs: [
       {
-        question: "Yalova'da varis sülükle geçer mi?",
-        answer: "Geçer iddiası yoktur. Sülük yerine geçen tedavi değildir.",
+        question: "Sülük uygulaması varis takibinin yerine geçer mi?",
+        answer: "Yerine geçtiği söylenmez. Uygunluk hekime aittir.",
       },
       {
         question: "Hangi hekime gidilir?",
@@ -983,18 +983,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-hemoroid-destegi-alan-yerler",
-    title: "Yalova'da Hemoroid Desteği Alan Yerler",
+    title: "Hemoroid Desteği Nedir? Öncesi Bilinmesi Gerekenler",
     pillarSlug: "butuncul-saglik",
     category: "butuncul-saglik",
     clinicPath: "/hizmetler/hemoroid-tedavisi-destegi",
     clinicAnchor: "Yalova hemoroid desteği hakkında bilgi",
     keywords: [
-      "Yalova'da hemoroid tedavisi yapan yerler",
+      "hemoroid desteği",
       "Yalova'da hemoroid",
       "hemoroid Yalova",
     ],
     description:
-      "Yalova'da hemoroid için yer arayanlara muayene önceliği, kanama uyarısı ve tamamlayıcı sınır hakkında bilgi.",
+      "Hemoroid desteği nedir, muayene ve kanama uyarısı neden önce gelir? Bilgilendirme.",
     service: "hemoroid desteği",
     educationalPath: "/yazilar/varis-hemoroid-suluk-tedavisinin-yeri/",
     educationalLabel: "Varis ve Hemoroid: Sülük Tedavisinin Yeri",
@@ -1015,9 +1015,9 @@ const specs: readonly LocalPlaceSpec[] = [
     ],
     faqs: [
       {
-        question: "Yalova'da hemoroid sülükle tedavi edilir mi?",
+        question: "Sülük uygulaması hemoroid desteğinin yerine geçer mi?",
         answer:
-          "Tedavi iddiası yoktur. Uygunluk ve yönlendirme hekime aittir.",
+          "Yerine geçtiği söylenmez. Uygunluk ve yönlendirme hekime aittir.",
       },
       {
         question: "Hangi bölüme gidilir?",
@@ -1048,18 +1048,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-suluk-tedavisi-yapan-yerler",
-    title: "Yalova'da Sülük Tedavisi Yapan Yerler",
+    title: "Tıbbi Sülük Uygulaması: Süreç ve Bilgilendirme",
     pillarSlug: "getat",
     category: "getat",
     clinicPath: "/hizmetler/suluk-tedavisi",
     clinicAnchor: "Yalova tıbbi sülük uygulaması hakkında bilgi",
     keywords: [
-      "Yalova'da sülük tedavisi yapan yerler",
+      "tıbbi sülük uygulaması",
       "Yalova'da sülük",
       "sülük tedavisi Yalova",
     ],
     description:
-      "Yalova'da tıbbi sülük arayanlara kaynak güvenliği, yetki, enfeksiyon ve ev pratiğinin dışı hakkında bilgi.",
+      "Tıbbi sülük uygulaması nedir, kaynak güvenliği ve yetki neden sorulur? Bilgilendirme, ev uygulaması yoktur.",
     service: "tıbbi sülük",
     educationalPath: "/yazilar/suluk-tedavisi-modern-yorumu/",
     educationalLabel: "Sülük Tedavisi: Modern Yorumu",
@@ -1080,7 +1080,7 @@ const specs: readonly LocalPlaceSpec[] = [
     ],
     faqs: [
       {
-        question: "Yalova'da sülük tedavisi nerede yapılır?",
+        question: "Tıbbi sülük uygulaması evde yapılır mı?",
         answer:
           "Yetkili hekimlik ortamında. Ev ve yetkisiz ortam önerilmez.",
       },
@@ -1112,18 +1112,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-akupunktur-yapan-yerler",
-    title: "Yalova'da Akupunktur Yapan Yerler",
+    title: "Akupunktur Nedir? Uygulama Öncesi Bilinmesi Gerekenler",
     pillarSlug: "getat",
     category: "getat",
     clinicPath: "/hizmetler/akupunktur",
     clinicAnchor: "Yalova akupunktur yaklaşımı hakkında bilgi",
     keywords: [
-      "Yalova'da akupunktur yapan yerler",
+      "akupunktur bilgilendirme",
       "Yalova'da akupunktur",
       "akupunktur Yalova",
     ],
     description:
-      "Yalova'da akupunktur arayanlara tanıya göre kanıt, iğne güvenliği, ilaç ilişkisi ve yer ölçütleri hakkında bilgi.",
+      "Akupunktur nedir, iğne güvenliği ve ilaç ilişkisi neden sorulur? Uygulama öncesi bilgilendirme.",
     service: "akupunktur",
     educationalPath: "/yazilar/akupunktur-hangi-durumlarda-tercih-edilir/",
     educationalLabel: "Akupunktur Hangi Durumlarda Tercih Edilir?",
@@ -1176,18 +1176,18 @@ const specs: readonly LocalPlaceSpec[] = [
   },
   {
     slug: "yalovada-ozon-tedavisi-yapan-yerler",
-    title: "Yalova'da Ozon Tedavisi Yapan Yerler",
+    title: "Ozon Uygulaması: Kimlere Uygulanır, Süreç ve SSS",
     pillarSlug: "getat",
     category: "getat",
     clinicPath: "/hizmetler/ozon-tedavisi",
     clinicAnchor: "Yalova ozon uygulaması hakkında bilgi",
     keywords: [
-      "Yalova'da ozon tedavisi yapan yerler",
+      "ozon uygulaması bilgilendirme",
       "Yalova'da ozon",
       "ozon tedavisi Yalova",
     ],
     description:
-      "Yalova'da ozon arayanlara uygulama yollarının ayrımı, cihaz-yetki, ev tipi anlatının dışı ve yerel güvenlik hakkında bilgi.",
+      "Ozon uygulaması nedir, uygulama yolları neden karıştırılmaz, kimlerde ertelenir? Bilgilendirme ve SSS.",
     service: "ozon uygulaması",
     educationalPath: "/yazilar/ozon-tedavisinin-kullanim-alanlari/",
     educationalLabel: "Ozon Tedavisinin Kullanım Alanları",
@@ -1208,12 +1208,12 @@ const specs: readonly LocalPlaceSpec[] = [
     ],
     faqs: [
       {
-        question: "Yalova'da ozon tedavisi nerede yapılır?",
+        question: "Ozon uygulaması ev tipi cihazla yapılır mı?",
         answer:
           "Yetkili hekimlik ve uygun cihazda. Ev tipi anlatı önerilmez.",
       },
       {
-        question: "Ozon zayıflatır mı?",
+        question: "Ozon uygulaması kilo desteğinin yerine geçer mi?",
         answer: "Ana yöntem değildir. Önce neden konuşulur.",
       },
       {

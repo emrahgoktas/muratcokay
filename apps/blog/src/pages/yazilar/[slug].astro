@@ -86,7 +86,11 @@ const twin = clusterTwins[post.slug];
   datePublished={clusterPost.lastUpdated}
   dateModified={clusterPost.lastUpdated}
   section={categoryLabel}
-  exactTitle={post.slug === "botoks-kimler-icin-uygundur"}
+  exactTitle={
+    post.slug === "botoks-kimler-icin-uygundur" ||
+    post.slug.includes("yapan-yerler") ||
+    post.slug.includes("alan-yerler")
+  }
 >
   <script
     is:inline
