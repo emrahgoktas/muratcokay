@@ -10,11 +10,11 @@ import {
 import { buildGraph, schemaIds, serializeJsonLd } from "@muratcokay/seo";
 import { CrossSiteLink } from "@muratcokay/ui";
 
-import { getatArticles, getGetatArticle } from "@/lib/getat-yazilari";
+import { getatArticles, getGetatArticle } from "@/lib/getat/articles";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
-const siteUrl = sites.nis;
+const siteUrl = sites.klinik;
 
 export function generateStaticParams() {
   return getatArticles.map((article) => ({ slug: article.slug }));
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const article = getGetatArticle(slug);
   if (!article) return { title: "Yazı bulunamadı" };
-  const url = new URL(`/yazilar/${article.slug}/`, siteUrl).toString();
+  const url = new URL(`/getat/${article.slug}`, siteUrl).toString();
   return {
     title: { absolute: article.metaTitle },
     description: article.description,
@@ -50,7 +50,7 @@ export default async function GetatArticlePage({ params }: PageProps) {
   const article = getGetatArticle(slug);
   if (!article) notFound();
 
-  const path = `/yazilar/${article.slug}/`;
+  const path = `/getat/${article.slug}`;
   const url = new URL(path, siteUrl).toString();
   const ids = schemaIds(siteUrl);
   const procedure = article.procedure
@@ -129,18 +129,23 @@ export default async function GetatArticlePage({ params }: PageProps) {
         "@id": `${url}#breadcrumb`,
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Ana Sayfa", item: `${siteUrl}/` },
-          { "@type": "ListItem", position: 2, name: article.title, item: url },
+          { "@type": "ListItem", position: 2, name: "GETAT", item: `${siteUrl}/getat` },
+          { "@type": "ListItem", position: 3, name: article.title, item: url },
         ],
       },
     ),
   );
 
   return (
-    <main id="icerik" className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+    <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
       <nav aria-label="Sayfa yolu" className="text-sm text-[var(--muted-foreground)]">
         <Link href="/" className="hover:underline">
           Ana Sayfa
+        </Link>
+        <span aria-hidden="true"> / </span>
+        <Link href="/getat" className="hover:underline">
+          GETAT
         </Link>
         <span aria-hidden="true"> / </span>
         <span aria-current="page">{article.title}</span>
@@ -207,6 +212,6 @@ export default async function GetatArticlePage({ params }: PageProps) {
       <p className="mt-8 text-sm leading-6">
         Bu sayfa genel bilgilendirme amaçlıdır; tanı ve tedavi yerine geçmez.
       </p>
-    </main>
+    </article>
   );
 }

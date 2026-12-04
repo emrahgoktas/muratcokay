@@ -24,7 +24,6 @@ const updated = "2026-12-04";
 const adres = "Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA";
 const clinic = "https://www.uzmdrmuratcokay.com.tr";
 const blog = "https://www.yalovamedikalestetik.com.tr";
-const nis = "https://www.yalovabutunculsaglik.com.tr";
 
 const getat = {
   title: "Geleneksel ve Tamamlayıcı Tıp Uygulamaları Yönetmeliği",
@@ -47,7 +46,7 @@ const nice = {
   url: "https://www.nice.org.uk/guidance/ng193",
 };
 
-import { getatMore } from "./getat-yazilari-2";
+import { getatMore } from "./more";
 
 const getatBase: readonly GetatArticle[] = [
   {
@@ -134,7 +133,7 @@ const getatBase: readonly GetatArticle[] = [
     ],
     outgoing: [
       { href: `${clinic}/hizmetler/hacamat`, title: "Hacamat Nedir?" },
-      { href: `${nis}/yazilar/hacamat-sonrasi-dikkat/`, title: "Hacamat Sonrası Nelere Dikkat Edilir?" },
+      { href: `${clinic}/getat/hacamat-sonrasi-dikkat`, title: "Hacamat Sonrası Nelere Dikkat Edilir?" },
       { href: `${blog}/yazilar/hacamat-nedir-bilimsel-perspektif/`, title: "Hacamat Nedir? Bilimsel Perspektif" },
     ],
   },
@@ -220,14 +219,14 @@ const getatBase: readonly GetatArticle[] = [
     ],
     outgoing: [
       { href: `${clinic}/hizmetler/hacamat`, title: "Hacamat Nedir?" },
-      { href: `${nis}/yazilar/kuru-yas-hacamat-farki/`, title: "Kuru Hacamat ile Yaş Hacamat Arasındaki Fark Nedir?" },
+      { href: `${clinic}/getat/kuru-yas-hacamat-farki`, title: "Kuru Hacamat ile Yaş Hacamat Arasındaki Fark Nedir?" },
       { href: `${clinic}/bolgeler/cinarcik`, title: "Çınarcık'ta Medikal Estetik ve Bütüncül Sağlık Hizmeti" },
     ],
   },
   {
     slug: "akupunktur-etkisi-ne-kadar-surer",
-    title: "Akupunkturun Etkisi Ne Kadar Süre Konuşulabilir?",
-    metaTitle: "Akupunktur Etkisi Ne Kadar Sürer",
+    title: "Akupunkturun Etkisi Ne Kadar Sürer?",
+    metaTitle: "Akupunkturun Etkisi Ne Kadar Sürer?",
     description:
       "Akupunkturda etki süresi tanıya ve kişiye göre değişir. Ağrı çalışmalarında yarar bir yıla kadar izlenmiş olabilir. Süre vaadi yoktur.",
     updated,
@@ -308,7 +307,7 @@ const getatBase: readonly GetatArticle[] = [
     ],
     outgoing: [
       { href: `${clinic}/hizmetler/akupunktur`, title: "Akupunktur Nedir?" },
-      { href: `${nis}/yazilar/akupunktur-kimlere-uygulanmaz/`, title: "Akupunktur Kimlere Uygulanmaz?" },
+      { href: `${clinic}/getat/akupunktur-kimlere-uygulanmaz`, title: "Akupunktur Kimlere Uygulanmaz?" },
       { href: `${blog}/rehberler/getat/`, title: "Geleneksel ve Tamamlayıcı Tıp Rehberi" },
     ],
   },
@@ -396,7 +395,7 @@ const getatBase: readonly GetatArticle[] = [
     ],
     outgoing: [
       { href: `${clinic}/hizmetler/akupunktur`, title: "Akupunktur Nedir?" },
-      { href: `${nis}/yazilar/akupunktur-etkisi-ne-kadar-surer/`, title: "Akupunkturun Etkisi Ne Kadar Süre Konuşulabilir?" },
+      { href: `${clinic}/getat/akupunktur-etkisi-ne-kadar-surer`, title: "Akupunkturun Etkisi Ne Kadar Sürer?" },
       { href: `${blog}/yazilar/akupunktur-hangi-durumlarda-tercih-edilir/`, title: "Akupunktur Hangi Durumlarda Tercih Edilir?" },
     ],
   },

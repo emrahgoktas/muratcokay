@@ -18,6 +18,28 @@ const nextConfig: NextConfig = {
   serverExternalPackages: ["sharp"],
   poweredByHeader: false,
   trailingSlash: true,
+  async redirects() {
+    const slugs = [
+      "kuru-yas-hacamat-farki",
+      "hacamat-sonrasi-dikkat",
+      "akupunktur-etkisi-ne-kadar-surer",
+      "akupunktur-kimlere-uygulanmaz",
+      "ozon-kimlere-uygulanmaz",
+      "ozon-uygulama-yollari",
+    ];
+    return slugs.flatMap((slug) => [
+      {
+        source: `/yazilar/${slug}`,
+        destination: `https://www.uzmdrmuratcokay.com.tr/getat/${slug}`,
+        permanent: true,
+      },
+      {
+        source: `/yazilar/${slug}/`,
+        destination: `https://www.uzmdrmuratcokay.com.tr/getat/${slug}`,
+        permanent: true,
+      },
+    ]);
+  },
 };
 
 export default nextConfig;

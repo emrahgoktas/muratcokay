@@ -1,10 +1,9 @@
-import type { GetatArticle } from "./getat-yazilari";
+import type { GetatArticle } from "./articles";
 
 const updated = "2026-12-04";
 const adres = "Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA";
 const clinic = "https://www.uzmdrmuratcokay.com.tr";
 const blog = "https://www.yalovamedikalestetik.com.tr";
-const nis = "https://www.yalovabutunculsaglik.com.tr";
 
 const getat = {
   title: "Geleneksel ve Tamamlayıcı Tıp Uygulamaları Yönetmeliği",
@@ -102,7 +101,7 @@ export const getatMore: readonly GetatArticle[] = [
     ],
     outgoing: [
       { href: `${clinic}/hizmetler/ozon-tedavisi`, title: "Ozon Tedavisi Nedir?" },
-      { href: `${nis}/yazilar/ozon-uygulama-yollari/`, title: "Ozon Uygulama Yolları Birbirinin Yerine Geçer mi?" },
+      { href: `${clinic}/getat/ozon-uygulama-yollari`, title: "Ozon Uygulama Yolları Birbirinin Yerine Geçer mi?" },
       { href: `${blog}/yazilar/ozon-tedavisinin-kullanim-alanlari/`, title: "Ozon Tedavisinin Kullanım Alanları" },
     ],
   },
@@ -189,7 +188,7 @@ export const getatMore: readonly GetatArticle[] = [
     ],
     outgoing: [
       { href: `${clinic}/hizmetler/ozon-tedavisi`, title: "Ozon Tedavisi Nedir?" },
-      { href: `${nis}/yazilar/ozon-kimlere-uygulanmaz/`, title: "Ozon Uygulaması Kimlere Uygulanmaz?" },
+      { href: `${clinic}/getat/ozon-kimlere-uygulanmaz`, title: "Ozon Uygulaması Kimlere Uygulanmaz?" },
       { href: `${blog}/rehberler/getat/`, title: "Geleneksel ve Tamamlayıcı Tıp Rehberi" },
     ],
   },

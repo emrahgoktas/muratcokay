@@ -7,6 +7,7 @@ import {
   serviceCatalog,
   siteContent,
 } from "@/lib/content";
+import { getatArticles } from "@/lib/getat/articles";
 import {
   absoluteMediaUrl,
   mediaCatalog,
@@ -25,6 +26,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
       images: [hero, portrait],
     },
+    {
+      url: `${siteUrl}/getat`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    ...getatArticles.map((article) => ({
+      url: `${siteUrl}/getat/${article.slug}`,
+      lastModified: article.updated,
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
     {
       url: `${siteUrl}/hizmetler`,
       changeFrequency: "weekly",

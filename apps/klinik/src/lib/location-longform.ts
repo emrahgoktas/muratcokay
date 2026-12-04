@@ -92,7 +92,7 @@ export const locationLongform: Record<string, LocationLongform> = {
     ],
     outgoing: [
       { href: "/hizmetler/hacamat", title: "Hacamat Nedir?" },
-      { href: "https://www.yalovabutunculsaglik.com.tr/yazilar/hacamat-sonrasi-dikkat/", title: "Hacamat Sonrası Nelere Dikkat Edilir?" },
+      { href: "https://www.uzmdrmuratcokay.com.tr/getat/hacamat-sonrasi-dikkat", title: "Hacamat Sonrası Nelere Dikkat Edilir?" },
       { href: "/bolgeler/cinarcik", title: "Çınarcık'ta Medikal Estetik ve Bütüncül Sağlık Hizmeti" },
     ],
   },
@@ -255,7 +255,7 @@ export const locationLongform: Record<string, LocationLongform> = {
     ],
     outgoing: [
       { href: "/hizmetler/ozon-tedavisi", title: "Ozon Tedavisi Nedir?" },
-      { href: "https://www.yalovabutunculsaglik.com.tr/yazilar/ozon-kimlere-uygulanmaz/", title: "Ozon Uygulaması Kimlere Uygulanmaz?" },
+      { href: "https://www.uzmdrmuratcokay.com.tr/getat/ozon-kimlere-uygulanmaz", title: "Ozon Uygulaması Kimlere Uygulanmaz?" },
       { href: "/bolgeler/altinova", title: "Altınova'da Medikal Estetik ve Bütüncül Sağlık Hizmeti" },
     ],
   },
@@ -336,7 +336,7 @@ export const locationLongform: Record<string, LocationLongform> = {
     ],
     outgoing: [
       { href: "/hizmetler/akupunktur", title: "Akupunktur Nedir?" },
-      { href: "https://www.yalovabutunculsaglik.com.tr/yazilar/akupunktur-kimlere-uygulanmaz/", title: "Akupunktur Kimlere Uygulanmaz?" },
+      { href: "https://www.uzmdrmuratcokay.com.tr/getat/akupunktur-kimlere-uygulanmaz", title: "Akupunktur Kimlere Uygulanmaz?" },
       { href: "/bolgeler/termal", title: "Termal'de Medikal Estetik ve Bütüncül Sağlık Hizmeti" },
     ],
   },

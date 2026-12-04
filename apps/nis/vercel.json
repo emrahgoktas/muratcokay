@@ -1,6 +1,18 @@
 {
   "trailingSlash": true,
   "redirects": [
+    { "source": "/yazilar/kuru-yas-hacamat-farki", "destination": "https://www.uzmdrmuratcokay.com.tr/getat/kuru-yas-hacamat-farki", "statusCode": 301 },
+    { "source": "/yazilar/kuru-yas-hacamat-farki/", "destination": "https://www.uzmdrmuratcokay.com.tr/getat/kuru-yas-hacamat-farki", "statusCode": 301 },
+    { "source": "/yazilar/hacamat-sonrasi-dikkat", "destination": "https://www.uzmdrmuratcokay.com.tr/getat/hacamat-sonrasi-dikkat", "statusCode": 301 },
+    { "source": "/yazilar/hacamat-sonrasi-dikkat/", "destination": "https://www.uzmdrmuratcokay.com.tr/getat/hacamat-sonrasi-dikkat", "statusCode": 301 },
+    { "source": "/yazilar/akupunktur-etkisi-ne-kadar-surer", "destination": "https://www.uzmdrmuratcokay.com.tr/getat/akupunktur-etkisi-ne-kadar-surer", "statusCode": 301 },
+    { "source": "/yazilar/akupunktur-etkisi-ne-kadar-surer/", "destination": "https://www.uzmdrmuratcokay.com.tr/getat/akupunktur-etkisi-ne-kadar-surer", "statusCode": 301 },
+    { "source": "/yazilar/akupunktur-kimlere-uygulanmaz", "destination": "https://www.uzmdrmuratcokay.com.tr/getat/akupunktur-kimlere-uygulanmaz", "statusCode": 301 },
+    { "source": "/yazilar/akupunktur-kimlere-uygulanmaz/", "destination": "https://www.uzmdrmuratcokay.com.tr/getat/akupunktur-kimlere-uygulanmaz", "statusCode": 301 },
+    { "source": "/yazilar/ozon-kimlere-uygulanmaz", "destination": "https://www.uzmdrmuratcokay.com.tr/getat/ozon-kimlere-uygulanmaz", "statusCode": 301 },
+    { "source": "/yazilar/ozon-kimlere-uygulanmaz/", "destination": "https://www.uzmdrmuratcokay.com.tr/getat/ozon-kimlere-uygulanmaz", "statusCode": 301 },
+    { "source": "/yazilar/ozon-uygulama-yollari", "destination": "https://www.uzmdrmuratcokay.com.tr/getat/ozon-uygulama-yollari", "statusCode": 301 },
+    { "source": "/yazilar/ozon-uygulama-yollari/", "destination": "https://www.uzmdrmuratcokay.com.tr/getat/ozon-uygulama-yollari", "statusCode": 301 },
     {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "yalovabutunculsaglik.com.tr" }],

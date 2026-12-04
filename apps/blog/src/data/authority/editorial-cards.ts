@@ -1,7 +1,7 @@
 import type { PageLink } from "./types";
 
 const blog = "https://www.yalovamedikalestetik.com.tr";
-const nis = "https://www.yalovabutunculsaglik.com.tr";
+const clinic = "https://www.uzmdrmuratcokay.com.tr";
 
 /** Mevcut yazılardan yeni sayfalara. Görünen metin hedef H1'dir. */
 export const editorialCards: Record<string, readonly PageLink[]> = {
@@ -46,36 +46,36 @@ export const editorialCards: Record<string, readonly PageLink[]> = {
   "sac-dokulmesinde-mezoterapi-prp": [
     {
       href: `${blog}/yazilar/sacta-prp-kac-seans/`,
-      title: "Saçta PRP Uygulaması Kaç Seans Konuşulabilir?",
+      title: "Saçta PRP Uygulaması Kaç Seans Planlanır?",
     },
   ],
   "hacamat-nedir-bilimsel-perspektif": [
     {
-      href: `${nis}/yazilar/kuru-yas-hacamat-farki/`,
+      href: `${clinic}/getat/kuru-yas-hacamat-farki`,
       title: "Kuru Hacamat ile Yaş Hacamat Arasındaki Fark Nedir?",
     },
     {
-      href: `${nis}/yazilar/hacamat-sonrasi-dikkat/`,
+      href: `${clinic}/getat/hacamat-sonrasi-dikkat`,
       title: "Hacamat Sonrası Nelere Dikkat Edilir?",
     },
   ],
   "ozon-tedavisinin-kullanim-alanlari": [
     {
-      href: `${nis}/yazilar/ozon-kimlere-uygulanmaz/`,
+      href: `${clinic}/getat/ozon-kimlere-uygulanmaz`,
       title: "Ozon Uygulaması Kimlere Uygulanmaz?",
     },
     {
-      href: `${nis}/yazilar/ozon-uygulama-yollari/`,
+      href: `${clinic}/getat/ozon-uygulama-yollari`,
       title: "Ozon Uygulama Yolları Birbirinin Yerine Geçer mi?",
     },
   ],
   "akupunktur-hangi-durumlarda-tercih-edilir": [
     {
-      href: `${nis}/yazilar/akupunktur-etkisi-ne-kadar-surer/`,
-      title: "Akupunkturun Etkisi Ne Kadar Süre Konuşulabilir?",
+      href: `${clinic}/getat/akupunktur-etkisi-ne-kadar-surer`,
+      title: "Akupunkturun Etkisi Ne Kadar Sürer?",
     },
     {
-      href: `${nis}/yazilar/akupunktur-kimlere-uygulanmaz/`,
+      href: `${clinic}/getat/akupunktur-kimlere-uygulanmaz`,
       title: "Akupunktur Kimlere Uygulanmaz?",
     },
   ],

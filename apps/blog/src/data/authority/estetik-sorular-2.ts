@@ -320,8 +320,8 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "sacta-prp-kac-seans",
-    metaTitle: "Saçta PRP ve Seans",
-    title: "Saçta PRP Uygulaması Kaç Seans Konuşulabilir?",
+    metaTitle: "Saçta PRP Uygulaması Kaç Seans Planlanır?",
+    title: "Saçta PRP Uygulaması Kaç Seans Planlanır?",
     description:
       "Saçta PRP için standart seans sayısı yoktur. Önce dökülmenin nedeni ayrılır. Sabit kür vaadi kurulmaz.",
     keywords: ["saçta PRP kaç seans", "PRP saç sonrası", "PRP saç kimlere uygulanmaz"],

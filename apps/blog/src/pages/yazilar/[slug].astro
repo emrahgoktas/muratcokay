@@ -84,7 +84,12 @@ const cards = editorialCards[post.slug] ?? [];
 <BaseLayout
   title={post.metaTitle ?? post.title}
   description={post.description}
-  exactTitle={Boolean(post.metaTitle) || post.slug === "botoks-kimler-icin-uygundur"}
+  exactTitle={
+    Boolean(post.metaTitle) ||
+    post.slug === "botoks-kimler-icin-uygundur" ||
+    post.slug.includes("yapan-yerler") ||
+    post.slug.includes("alan-yerler")
+  }
   ogType="article"
   datePublished={clusterPost.lastUpdated}
   dateModified={clusterPost.lastUpdated}
