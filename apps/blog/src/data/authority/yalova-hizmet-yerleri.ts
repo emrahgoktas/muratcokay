@@ -1240,6 +1240,7 @@ const specs: readonly LocalPlaceSpec[] = [
   },
 ];
 
+/** Yayınlanmaz. Eski sluglar `legacy-redirects` ile 301 olur. */
 export const clusters = specs.map(localCluster);
 
 export const localPlaceSeeds: LocalPlaceSeed[] = specs.map((spec) => ({
@@ -1259,8 +1260,31 @@ export const localPlaceClinicLinks = Object.fromEntries(
   ]),
 ) as Record<string, { url: string; anchor: string }>;
 
-export const localPlaceKeywordRules = specs.flatMap((spec) => [
-  { term: spec.title.replace("Yalova'da ", "Yalova'da ").toLocaleLowerCase("tr-TR"), url: `/yazilar/${spec.slug}/` },
-  { term: spec.keywords[0], url: `/yazilar/${spec.slug}/` },
-  { term: spec.keywords[1], url: `/yazilar/${spec.slug}/` },
-]);
+const movedSlug: Record<string, string> = {
+  "yalovada-dolgu-yapan-yerler": "dogal-gorunumlu-dolgu-uygulamalari",
+  "yalovada-sivi-yuz-germe-yapan-yerler": "sivi-yuz-germe-hacim-vermeden-sikilasma",
+  "yalovada-leke-tedavisi-yapan-yerler": "yuz-lekeleri-matlik-bilimsel-yaklasimlar",
+  "yalovada-sac-dokulmesi-tedavisi-yapan-yerler": "sac-dokulmesinde-mezoterapi-prp",
+  "yalovada-mezoterapi-yapan-yerler": "sac-dokulmesinde-mezoterapi-prp",
+  "yalovada-lazer-yapan-yerler": "lazer-uygulamasi-oncesi-bilgiler",
+  "yalovada-ip-aski-yapan-yerler": "ip-aski-uygulamasi-oncesi-bilgiler",
+  "yalovada-fibromiyalji-tedavisi-yapan-yerler": "fibromiyalji-ile-yasam",
+  "yalovada-kilo-verme-destegi-alan-yerler": "kilo-yonetiminde-ozon-hacamat-destegi",
+  "yalovada-kronik-yorgunluk-destegi-alan-yerler": "kronik-yorgunluk-nedenleri-yonetimi",
+  "yalovada-bel-fitigi-destegi-alan-yerler": "bel-fitiklarinda-tamamlayici-tip",
+  "yalovada-diyabet-destegi-alan-yerler": "diyabet-hipertansiyon-butuncul-destek",
+  "yalovada-hipertansiyon-destegi-alan-yerler": "diyabet-hipertansiyon-butuncul-destek",
+  "yalovada-varis-destegi-alan-yerler": "varis-hemoroid-suluk-tedavisinin-yeri",
+  "yalovada-hemoroid-destegi-alan-yerler": "varis-hemoroid-suluk-tedavisinin-yeri",
+  "yalovada-suluk-tedavisi-yapan-yerler": "suluk-tedavisi-modern-yorumu",
+  "yalovada-akupunktur-yapan-yerler": "akupunktur-hangi-durumlarda-tercih-edilir",
+  "yalovada-ozon-tedavisi-yapan-yerler": "ozon-tedavisinin-kullanim-alanlari",
+};
+
+export const localPlaceKeywordRules = specs.flatMap((spec) => {
+  const slug = movedSlug[spec.slug] ?? spec.slug;
+  return [
+    { term: spec.keywords[0], url: `/yazilar/${slug}/` },
+    { term: spec.keywords[1], url: `/yazilar/${slug}/` },
+  ];
+});
