@@ -1,7 +1,5 @@
 ---
-import cormorantLatin from "@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-normal.woff2?url";
 import cormorantLatinExt from "@fontsource/cormorant-garamond/files/cormorant-garamond-latin-ext-500-normal.woff2?url";
-import interLatin from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url";
 import interLatinExt from "@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2?url";
 
 import SiteFooter from "../components/SiteFooter.astro";
@@ -63,9 +61,7 @@ const currentPath = Astro.url.pathname;
       title={site.name}
       href={new URL("/rss.xml", site.url)}
     />
-    <link rel="preload" href={cormorantLatin} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={cormorantLatinExt} as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href={interLatin} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={interLatinExt} as="font" type="font/woff2" crossorigin />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{pageTitle}</title>
@@ -107,38 +103,30 @@ const currentPath = Astro.url.pathname;
     <meta name="twitter:image" content={ogImage} />
     <meta name="twitter:image:alt" content={pageMedia.alt} />
     {
-      gtmId && (
-        <script is:inline define:vars={{ gtmId }}>
-          (function (w, d, s, l, i) {
-            w[l] = w[l] || [];
-            w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-            var f = d.getElementsByTagName(s)[0],
-              j = d.createElement(s),
-              dl = l != "dataLayer" ? "&l=" + l : "";
-            j.async = true;
-            j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-            f.parentNode.insertBefore(j, f);
-          })(window, document, "script", "dataLayer", gtmId);
-        </script>
-      )
-    }
-    {
-      gaId && (
-        <>
-          <script
-            is:inline
-            async
-            src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
-          />
-          <script is:inline define:vars={{ gaId }}>
+      (gtmId || gaId) && (
+        <script is:inline define:vars={{ gtmId, gaId }}>
+          window.addEventListener("load", function () {
             window.dataLayer = window.dataLayer || [];
-            function gtag() {
-              dataLayer.push(arguments);
+            if (gtmId) {
+              window.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+              var gtm = document.createElement("script");
+              gtm.async = true;
+              gtm.src = "https://www.googletagmanager.com/gtm.js?id=" + gtmId;
+              document.head.appendChild(gtm);
             }
-            gtag("js", new Date());
-            gtag("config", gaId);
-          </script>
-        </>
+            if (gaId) {
+              var ga = document.createElement("script");
+              ga.async = true;
+              ga.src = "https://www.googletagmanager.com/gtag/js?id=" + gaId;
+              document.head.appendChild(ga);
+              function gtag() {
+                window.dataLayer.push(arguments);
+              }
+              gtag("js", new Date());
+              gtag("config", gaId);
+            }
+          });
+        </script>
       )
     }
   </head>

@@ -224,6 +224,7 @@ export default async function ServiceDetailPage({
           <div className="mt-8 overflow-hidden rounded-3xl">
             <OptimizedImage
               media={mediaForService(service.slug)}
+              priority
               className="aspect-[16/9] w-full object-cover"
               sizes="(max-width: 768px) 100vw, 896px"
             />
