@@ -65,28 +65,11 @@ Her rehber 3000+ kelimelik ana kaynaktır; altında cluster yazılar ve SSS bulu
 - [Yalova'nın Termal Suları](https://www.yalovamedikalestetik.com.tr/yazilar/yalovanin-termal-sulari-ve-saglik/): Konfor ile tıbbi birim ayrımı.
 - [Yalova'da Bütüncül Sağlık Adresleri](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-butuncul-saglik-adresleri/): "Adres" iddiasının ne anlama gelip gelmediği.
 
-## Yalova'da hizmet arayanlar (yerel niyet)
+## Eski yerel adresler
 
-Sıralama ve üstünlük iddiası yoktur. Yazılar yetki, hijyen ve NAP ölçütü taşır. Adres: Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA.
+`yapan-yerler` ve `alan-yerler` adresleri 301 ile konu yazısına gider. Site haritasında yoktur.
 
-- [Dolgu Uygulaması (Hyaluronik Asit): Öncesi Bilgiler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-dolgu-yapan-yerler/)
-- [Sıvı Yüz Germe Nedir? Uygulama Öncesi Bilgiler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-sivi-yuz-germe-yapan-yerler/)
-- [Leke Görünümü: Uygulama Öncesi Bilinmesi Gerekenler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-leke-tedavisi-yapan-yerler/)
-- [Saç Dökülmesi Desteği: Süreç ve Sık Sorular](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-sac-dokulmesi-tedavisi-yapan-yerler/)
-- [Mezoterapi Nedir? Uygulama Öncesi Bilgiler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-mezoterapi-yapan-yerler/)
-- [Lazer Uygulaması: Kimlere Uygun, Süreç ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-lazer-yapan-yerler/)
-- [İp Askı Nedir? Uygulama Öncesi Bilinmesi Gerekenler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-ip-aski-yapan-yerler/)
-- [Fibromiyalji Desteği: Bilgilendirme ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-fibromiyalji-tedavisi-yapan-yerler/)
-- [Kilo Verme Desteği Nedir? Süreç ve Bilgilendirme](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-kilo-verme-destegi-alan-yerler/)
-- [Kronik Yorgunluk Desteği: Süreç ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-kronik-yorgunluk-destegi-alan-yerler/)
-- [Bel Fıtığı Desteği: Kimlere Uygulanır ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-bel-fitigi-destegi-alan-yerler/)
-- [Diyabet Yönetimi Desteği: Bilgilendirme ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-diyabet-destegi-alan-yerler/)
-- [Hipertansiyon Desteği: Süreç ve Bilgilendirme](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-hipertansiyon-destegi-alan-yerler/)
-- [Varis Desteği: Kimlere Uygulanır, Süreç ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-varis-destegi-alan-yerler/)
-- [Hemoroid Desteği Nedir? Öncesi Bilinmesi Gerekenler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-hemoroid-destegi-alan-yerler/)
-- [Tıbbi Sülük Uygulaması: Süreç ve Bilgilendirme](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-suluk-tedavisi-yapan-yerler/)
-- [Akupunktur Nedir? Uygulama Öncesi Bilinmesi Gerekenler](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-akupunktur-yapan-yerler/)
-- [Ozon Uygulaması: Kimlere Uygulanır, Süreç ve SSS](https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-ozon-tedavisi-yapan-yerler/)
+- Lazer ve ip askı için ayrı bilgi yazıları: [Lazer Uygulaması Öncesi Bilgiler](https://www.yalovamedikalestetik.com.tr/yazilar/lazer-uygulamasi-oncesi-bilgiler/), [İp Askı Uygulaması Öncesi Bilgiler](https://www.yalovamedikalestetik.com.tr/yazilar/ip-aski-uygulamasi-oncesi-bilgiler/).
 
 ## Lokasyonlar (klinik hizmet bölgeleri)
 

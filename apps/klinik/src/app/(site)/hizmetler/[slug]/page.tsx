@@ -46,8 +46,6 @@ type ServiceDetailPageProps = {
 const exactInfoCardAnchors: Record<string, string> = {
   "https://www.yalovamedikalestetik.com.tr/yazilar/varis-hemoroid-suluk-tedavisinin-yeri":
     "Varis ve hemoroid sülük tedavisinin yeri",
-  "https://www.yalovamedikalestetik.com.tr/yazilar/yalovada-varis-destegi-alan-yerler":
-    "Varis desteği detay",
 };
 
 function infoCardAnchor(href: string, fallback: string) {
@@ -120,7 +118,9 @@ export default async function ServiceDetailPage({
   const blogGuide = serviceBlogGuides[service.slug];
   const guideAnchor = infoCardAnchor(blogGuide.url, blogGuide.title);
   const localAnchor = blogLocal
-    ? infoCardAnchor(blogLocal.url, blogLocal.title)
+    ? service.slug === "varis-tedavisi-destegi"
+      ? "Varis desteği detay"
+      : infoCardAnchor(blogLocal.url, blogLocal.title)
     : null;
   const relatedServices = serviceCatalog
     .filter(
@@ -416,7 +416,9 @@ export default async function ServiceDetailPage({
                 />
               </span>
             </CrossSiteLink>
-            {blogLocal && blogLocal.url !== blogGuide.url ? (
+            {blogLocal &&
+            (blogLocal.url !== blogGuide.url ||
+              service.slug === "varis-tedavisi-destegi") ? (
               <CrossSiteLink
                 href={blogLocal.url}
                 currentSite={sites.klinik}

@@ -1,4 +1,3 @@
-import { localPlaceSeeds } from "./yalova-hizmet-yerleri";
 import type { ClusterContent, ContentSection, PillarContent } from "./types";
 
 type DepthSeed = {
@@ -16,61 +15,21 @@ function chunk<T>(items: readonly T[], size: number) {
   return groups;
 }
 
-function weave(title: string, beats: readonly string[], kind: "pillar" | "cluster") {
-  const bridges = [
-    "Önce öykü, ilaç listesi ve varsa eski raporlar masaya gelir; yöntem adı cümlenin sonundadır.",
-    "Güvenlik süzgeci reklam cümlesinden önce çalışır: kimler için konuşulabileceği kadar kimler için ertelenmesi gerektiği de anlatılır.",
-    "Kanıt sınırı gizlenmez. Geleneksel yaygınlık veya sosyal medya iddiası, güncel kanıtın yerine geçmez.",
-    "Yalova'nın feribot, kara yolu ve ilçe mesafeleri aynı gün hem uzun değerlendirme hem uygulama dayatmayı zorlaştırabilir.",
-    "12 Kasım 2025 tanıtım çerçevesi hasta yorumu, karşılaştırmalı işlem görseli, fiyat ve üstünlük iddiasını yasaklar; bu metin o çerçeveye uyar.",
-    "İzlem ölçütü tek bir his, tartı veya fotoğraf karesi değildir. Uyku, günlük işlev, tahammül ve erken uyarı birlikte okunur.",
-    "Anlaşılmayan onam onam değildir. Kişi, neyin neden konuşulduğunu ve neyin neden bekletildiğini sorma hakkına sahiptir.",
-    kind === "pillar"
-      ? "Bu ana rehber haritadır; her alt yazı kendi kırmızı bayrağını ve kaynaklarını taşır."
-      : "Bu alt yazı ana rehbere döner ve aynı kümedeki diğer başlıklarla konuşur; tek başına tüm planı bitirmez.",
-  ];
-  const practice = [
-    "Pratikte bu, randevu gününe ilaç kutusu, son tetkik çıktısı ve mümkünse bir yakının eşlik etmesi; işlem veya görüşme sonrası ise erken uyarı bulgusunu beklememek demektir. Açlık, uzun yol ve sıcak termal program aynı güne yığılırsa tahammül düşer. Plan, kişinin işi, bakım yükü ve dönüş arasında sığmalıdır.",
-    "Hekim, uygun olmayan talebi erteleyebilir veya hiç konuşmayabilir. Bu red, hizmet eksikliği değil güvenlik kararıdır. Kişi ikinci görüş hakkını saklar; kamu izlemi ve ilgili uzmanlık alanı blog yazısıyla kapanmaz.",
-    "Yalova Merkez'deki değerlendirme, İstanbul veya Bursa'da başlamış belirsiz bir dizinin üzerine körlemesine ekleme yapmak zorunda değildir. Kayıt yoksa önce netleştirme gelir. Sözel hafıza, ürün adı, doz veya önceki kırmızı bayrağı eksik bırakabilir.",
-    "Sık sorulan 'kaç seans, ne zaman biter, kesin işe yarar mı' sorularının dürüst yanıtı sabittir: sayı kilitlenmez, süre vaat edilmez, sonuç vaat edilmez. Konuşulabilir hedef, daha düzenli uyku, izlenebilir işlev veya daha sakin bir beklentidir.",
-    "Çocuk, gebe, ağır bağışıklığı baskılanmış veya kontrolsüz kronik hastalığı olan kişilerde eşik yüksektir. Bu gruplarda tamamlayıcı veya estetik başlık çoğu zaman bekler. Acele sosyal takvim, tıbbi eşiği indirmez.",
-    "İç bağlantılar dofollow'dur çünkü okurun ilgili derin yazıya geçmesi istenir; otomatik terim bağları ise aynı sözcüğü her geçişte tekrar linklemez. Böylece metin hem okunur hem taranabilir kalır.",
-  ];
-
-  return beats.flatMap((beat, index) => {
-    const opener =
-      index === 0
-        ? `${title} derinleştirilirken ilk iş, beklentiyi yönetim ve destek diline çekmektir.`
-        : `${title} başlığının ${index + 1}. katmanı, acele sonucu değil sırayı korumaktır.`;
-    const bridge = bridges[index % bridges.length];
-    const city =
-      index % 2 === 0
-        ? "Çınarcık, Termal, Çiftlikköy, Altınova ve Armutlu'dan gelen kişilerde yol yorgunluğu planın parçasıdır."
-        : "Merkez'de oturan kişi daha sık kısa izlem konuşabilir; uzak güzergâhta hedefler sadeleşebilir.";
-    const closer =
-      index % 2 === 0
-        ? "Kişiye özel plan yalnızca yüz yüze uygunluk, bilgilendirilmiş rıza ve gerektiğinde ilgili branş koordinasyonu ile kurulur."
-        : "Metin tanı, reçete veya sonuç vaadi değildir; hekimle daha nitelikli soru sormak içindir.";
-    const companion = `${title} günlük hayatta şöyle görünür: ${beat} ${practice[index % practice.length]} Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanan bu anlatım ürün, paket veya iyileşme vaadi satmaz; sırayı ve sınırı görünür kılar.`;
-    const third =
-      kind === "pillar"
-        ? `${title} ana rehberinde bu katman, cluster yazılara geçmeden önce ortak sözlüğü kurar. ${beat} Okur; fibromiyalji, hacamat, botulinum toksini uygulaması, dolgu, akupunktur, sülük, ozon, saç dökülmesi veya termal gibi anahtar terimleri gördüğünde ilgili sayfaya bağ ile gidebilir. Yine de bağ, kişiye özel uygunluk kararı değildir. Acil tabloda 112 ve en yakın acil servis geçerlidir. Tanıtım çerçevesine uygun olarak yorum, fiyat ve karşılaştırmalı işlem görseli bu metinde yoktur.`
-        : `${title} yazısında bu katman, pillar sayfaya geri döner ve küme içi diğer yazılara bağlanır. ${beat} Dış kaynaklar TTB, Sağlık Bakanlığı, WHO, NICE veya NCCIH gibi kurumlara aittir; ev tarifi veya doz şeması yoktur. Yalova'dan gelen kişi yol, izlem ve acil kapısını randevu günü netleştirmelidir. Bu içerik Uzm. Dr. Yaşar Murat Çokay tarafından hazırlanmıştır.`;
-    return [`${opener} ${beat} ${bridge} ${city} ${closer}`, companion, third];
-  });
-}
+const sharedDisclaimer =
+  "Bu metin bilgilendirme amaçlıdır; tanı, reçete veya sonuç vaadi değildir.";
 
 function sectionsFromSeed(seed: DepthSeed): ContentSection[] {
   const groups = chunk(seed.beats, Math.ceil(seed.beats.length / seed.titles.length));
-  return seed.titles.map((title, index) => {
-    const id = `${seed.slug}-derinlik-${index + 1}`;
-    const beats = groups[index] ?? [];
-    return {
-      id,
-      title,
-      paragraphs: weave(title, beats, seed.kind),
-    };
+  return seed.titles.flatMap((title, index) => {
+    const beats = (groups[index] ?? []).filter((beat) => beat.trim().length > 0);
+    if (beats.length === 0) return [];
+    return [
+      {
+        id: `${seed.slug}-derinlik-${index + 1}`,
+        title,
+        paragraphs: [...beats],
+      },
+    ];
   });
 }
 
@@ -532,7 +491,6 @@ const seeds: DepthSeed[] = [
       "Bu içerik bilgilendirmedir; karar kişi ve hekim arasında kalır.",
     ],
   },
-  ...localPlaceSeeds,
 ];
 
 const extraBySlug = new Map(
@@ -540,13 +498,22 @@ const extraBySlug = new Map(
 );
 
 export function applyExpansion<T extends PillarContent | ClusterContent>(content: T): T {
-  const extra = extraBySlug.get(content.slug);
-  if (!extra) {
-    return content;
-  }
+  const extra = extraBySlug.get(content.slug) ?? [];
+  const already = content.sections.some((section) =>
+    section.paragraphs.some((paragraph) => paragraph.includes(sharedDisclaimer)),
+  );
+  const disclaimer: ContentSection[] = already
+    ? []
+    : [
+        {
+          id: `${content.slug}-sorumluluk`,
+          title: "Sorumluluk",
+          paragraphs: [sharedDisclaimer],
+        },
+      ];
 
   return {
     ...content,
-    sections: [...content.sections, ...extra],
+    sections: [...content.sections, ...extra, ...disclaimer],
   };
 }
