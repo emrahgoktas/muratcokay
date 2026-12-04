@@ -77,3 +77,5 @@ Uygulamalar Yalova Merkez'deki muayenehanede yapılır. Çevre ilçelerden gelen
 - [Hacamat Sonrası Nelere Dikkat Edilir?](https://www.yalovabutunculsaglik.com.tr/yazilar/hacamat-sonrasi-dikkat/): İz, pansuman ve duş işlem türüne göre değişir. Ateş beklenmeden bildirilir.
 - [Akupunkturun Etkisi Ne Kadar Süre Konuşulabilir?](https://www.yalovabutunculsaglik.com.tr/yazilar/akupunktur-etkisi-ne-kadar-surer/): Süre tanıya göre değişir. Sabit ay veya seans vaadi yoktur.
 - [Akupunktur Kimlere Uygulanmaz?](https://www.yalovabutunculsaglik.com.tr/yazilar/akupunktur-kimlere-uygulanmaz/): Enfeksiyon, kontrolsüz kanama ve acil tabloda iğne ertelenir.
+- [Ozon Uygulaması Kimlere Uygulanmaz?](https://www.yalovabutunculsaglik.com.tr/yazilar/ozon-kimlere-uygulanmaz/): G6PD eksikliği, erken gebelik ve bazı kan tablolarında sistemik yol ertelenir. Doz yoktur.
+- [Ozon Uygulama Yolları Birbirinin Yerine Geçer mi?](https://www.yalovabutunculsaglik.com.tr/yazilar/ozon-uygulama-yollari/): Majör otohemoterapi, yerel uygulama ve yağ aynı işlem değildir. Soluma anlatılmaz.

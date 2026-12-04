@@ -47,6 +47,16 @@ export const editorialCards: Record<string, readonly PageLink[]> = {
       title: "Hacamat Sonrası Nelere Dikkat Edilir?",
     },
   ],
+  "ozon-tedavisinin-kullanim-alanlari": [
+    {
+      href: `${nis}/yazilar/ozon-kimlere-uygulanmaz/`,
+      title: "Ozon Uygulaması Kimlere Uygulanmaz?",
+    },
+    {
+      href: `${nis}/yazilar/ozon-uygulama-yollari/`,
+      title: "Ozon Uygulama Yolları Birbirinin Yerine Geçer mi?",
+    },
+  ],
   "akupunktur-hangi-durumlarda-tercih-edilir": [
     {
       href: `${nis}/yazilar/akupunktur-etkisi-ne-kadar-surer/`,

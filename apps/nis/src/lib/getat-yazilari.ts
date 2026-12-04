@@ -47,7 +47,9 @@ const nice = {
   url: "https://www.nice.org.uk/guidance/ng193",
 };
 
-export const getatArticles: readonly GetatArticle[] = [
+import { getatMore } from "./getat-yazilari-2";
+
+const getatBase: readonly GetatArticle[] = [
   {
     slug: "kuru-yas-hacamat-farki",
     title: "Kuru Hacamat ile Yaş Hacamat Arasındaki Fark Nedir?",
@@ -399,6 +401,8 @@ export const getatArticles: readonly GetatArticle[] = [
     ],
   },
 ];
+
+export const getatArticles: readonly GetatArticle[] = [...getatBase, ...getatMore];
 
 export function getGetatArticle(slug: string) {
   return getatArticles.find((article) => article.slug === slug);
