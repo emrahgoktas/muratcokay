@@ -21,8 +21,9 @@ const montserrat = Montserrat({
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
   subsets: ["latin", "latin-ext"],
-  weight: ["500", "600", "700"],
+  weight: ["600"],
   display: "swap",
+  preload: false,
 });
 
 export function generateMetadata(): Metadata {

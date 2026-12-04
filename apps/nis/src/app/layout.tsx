@@ -18,8 +18,9 @@ const inter = Inter({
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin", "latin-ext"],
-  weight: ["500", "600"],
+  weight: ["600"],
   display: "swap",
+  preload: false,
   variable: "--font-serif",
 });
 
