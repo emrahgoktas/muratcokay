@@ -1,11 +1,9 @@
-"use client";
-
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-import { useState } from "react";
 
 import { OptimizedImage } from "@/components/media/OptimizedImage";
 import { EditorialHeading } from "@/components/sections/EditorialHeading";
+import { ServiceCategoryTabs } from "@/components/sections/ServiceCategoryTabs";
 import {
   serviceCatalog,
   serviceCategories,
@@ -69,12 +67,8 @@ function ServiceCta({
 }
 
 export function ServicesGrid() {
-  const [activeCategory, setActiveCategory] =
-    useState<Category>("medikal-estetik");
   const { services } = siteContent.pages.home;
-  const categoryServices = serviceCatalog.filter(
-    (service) => service.kategori === activeCategory,
-  );
+  const categories = Object.keys(serviceCategories) as Category[];
 
   return (
     <section
@@ -142,44 +136,18 @@ export function ServicesGrid() {
           </div>
         </section>
 
-        <section className="mt-16" aria-labelledby="all-services-title">
-          <h3 id="all-services-title" className="sr-only">
-            {services.title}
-          </h3>
-          <div
-            role="tablist"
-            aria-label={services.title}
-            className="flex w-full max-w-full flex-wrap rounded-xl border border-[var(--gold)]/35 bg-background p-1 shadow-sm"
-          >
-            {(Object.keys(serviceCategories) as Category[]).map((category) => {
-              const isActive = activeCategory === category;
-
-              return (
-                <button
-                  key={category}
-                  type="button"
-                  role="tab"
-                  aria-selected={isActive}
-                  aria-controls="services-tab-panel"
-                  onClick={() => setActiveCategory(category)}
-                  className={`rounded-lg px-4 py-2.5 text-sm font-semibold outline-none transition-colors duration-150 focus-visible:ring-2 focus-visible:ring-ring sm:px-6 ${
-                    isActive
-                      ? "bg-primary text-primary-foreground"
-                      : "text-mutedText hover:text-foreground"
-                  }`}
-                >
-                  {siteContent.services.ui.tabs[category]}
-                </button>
-              );
-            })}
-          </div>
-
-          <div
-            id="services-tab-panel"
-            role="tabpanel"
-            className="pack-grid mt-8"
-          >
-            {categoryServices.map((service) => (
+        <ServiceCategoryTabs
+          label={services.title}
+          tabs={categories.map((category) => ({
+            id: category,
+            label: siteContent.services.ui.tabs[category],
+          }))}
+        >
+          {categories.map((category) => (
+            <div key={category} className="pack-grid mt-8">
+              {serviceCatalog
+                .filter((service) => service.kategori === category)
+                .map((service) => (
               <article
                 key={service.slug}
                 itemScope
@@ -216,8 +184,9 @@ export function ServicesGrid() {
                 </div>
               </article>
             ))}
-          </div>
-        </section>
+            </div>
+          ))}
+        </ServiceCategoryTabs>
       </div>
     </section>
   );

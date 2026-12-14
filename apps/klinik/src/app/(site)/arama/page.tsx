@@ -13,12 +13,18 @@ type SearchPageProps = {
 };
 
 export function generateMetadata(): Metadata {
-  return withSocialMeta({
-    title: "Site içi arama",
-    description:
-      "Yalova medikal estetik ve bütüncül sağlık hizmet başlıklarında site içi arama.",
-    path: "/arama",
-  });
+  return {
+    ...withSocialMeta({
+      title: "Site içi arama",
+      description:
+        "Yalova medikal estetik ve bütüncül sağlık hizmet başlıklarında site içi arama.",
+      path: "/arama",
+    }),
+    robots: {
+      index: false,
+      follow: true,
+    },
+  };
 }
 
 export default async function SearchPage({ searchParams }: SearchPageProps) {

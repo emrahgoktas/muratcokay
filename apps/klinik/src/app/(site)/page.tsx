@@ -5,6 +5,7 @@ import { AppointmentSection } from "@/components/sections/AppointmentSection";
 import { ContactCTA } from "@/components/sections/ContactCTA";
 import { Hero } from "@/components/sections/Hero";
 import { ScopeStrip } from "@/components/sections/ScopeStrip";
+import { HomeLinks } from "@/components/sections/HomeLinks";
 import { ServicesGrid } from "@/components/sections/ServicesGrid";
 import { SignatureGallery } from "@/components/sections/SignatureGallery";
 import { TrustBadges } from "@/components/sections/TrustBadges";
@@ -43,6 +44,9 @@ export default function HomePage() {
       </div>
       <div data-reveal>
         <ServicesGrid />
+      </div>
+      <div data-reveal>
+        <HomeLinks />
       </div>
       <div data-reveal>
         <AppointmentSection />

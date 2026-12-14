@@ -36,6 +36,7 @@ import { targetH1 } from "@muratcokay/seo/target-h1";
 import { CrossSiteLink } from "@muratcokay/ui";
 
 import { serviceBlogGuides, serviceBlogTargets } from "@/lib/seo/internal-links";
+import { getatLinksForService, relatedServicesFor } from "@/lib/seo/related-services";
 import { withSocialMeta } from "@/lib/seo/metadata";
 import { servicePageGraph } from "@/lib/seo/schema";
 import { serviceAnswerLead } from "@/lib/service-answers";
@@ -124,13 +125,8 @@ export default async function ServiceDetailPage({
       ? "Varis desteği detay"
       : infoCardAnchor(blogLocal.url, blogLocal.title)
     : null;
-  const relatedServices = serviceCatalog
-    .filter(
-      (relatedService) =>
-        relatedService.kategori === service.kategori &&
-        relatedService.slug !== service.slug,
-    )
-    .slice(0, 3);
+  const relatedServices = relatedServicesFor(service.slug);
+  const getatLinks = getatLinksForService(service.slug);
   const serviceAreas = serviceLocationCombinations
     .filter((combination) => combination.serviceSlug === service.slug)
     .flatMap((combination) => {
@@ -397,6 +393,25 @@ export default async function ServiceDetailPage({
                   {targetH1(`/hizmetler/${relatedService.slug}`) ??
                     relatedService.baslik}
                 </span>
+                <span className="mt-auto flex items-center justify-end gap-2 text-sm font-medium text-primary">
+                  {siteContent.actions.detailedInformation}
+                  <ArrowRight
+                    aria-hidden="true"
+                    className="size-4 transition-transform group-hover:translate-x-1"
+                  />
+                </span>
+              </Link>
+            ))}
+            {getatLinks.map((article) => (
+              <Link
+                key={article.href}
+                href={article.href}
+                className="group flex min-h-36 flex-col rounded-2xl border bg-background p-5 transition-all hover:-translate-y-1 hover:shadow-md"
+              >
+                <span className="text-xs font-semibold tracking-wide text-secondary uppercase">
+                  GETAT
+                </span>
+                <span className="mt-2 font-semibold">{article.title}</span>
                 <span className="mt-auto flex items-center justify-end gap-2 text-sm font-medium text-primary">
                   {siteContent.actions.detailedInformation}
                   <ArrowRight

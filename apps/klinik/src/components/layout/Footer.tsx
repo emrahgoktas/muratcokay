@@ -3,14 +3,17 @@ import { CrossSiteLink } from "@muratcokay/ui";
 import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 
-import { serviceCatalog, siteContent } from "@/lib/content";
+import { serviceCatalog, serviceCategories, siteContent } from "@/lib/content";
+
+const serviceGroups = (
+  Object.keys(serviceCategories) as (keyof typeof serviceCategories)[]
+).map((category) => ({
+  category,
+  label: siteContent.services.ui.tabs[category],
+  services: serviceCatalog.filter((service) => service.kategori === category),
+}));
 
 export function Footer() {
-  const footerServices = serviceCatalog.filter((service) =>
-    ["botoks", "sivi-yuz-germe", "fibromiyalji", "hacamat"].includes(
-      service.slug,
-    ),
-  );
 
   return (
     <footer className="border-t border-[color:color-mix(in_srgb,var(--gold)_34%,transparent)] bg-[#efe8dc]">
@@ -52,18 +55,27 @@ export function Footer() {
           <h2 className="font-semibold text-primary">
             {siteContent.footer.servicesTitle}
           </h2>
-          <ul className="mt-4 space-y-2 text-sm text-mutedText">
-            {footerServices.map((service) => (
-              <li key={service.slug}>
-                <Link
-                  href={`/hizmetler/${service.slug}`}
-                  className="hover:text-primary"
-                >
-                  {service.baslik}
-                </Link>
-              </li>
+          <div className="mt-4 space-y-4">
+            {serviceGroups.map((group) => (
+              <div key={group.category}>
+                <h3 className="text-xs font-semibold tracking-wide text-secondary uppercase">
+                  {group.label}
+                </h3>
+                <ul className="mt-2 space-y-1.5 text-sm text-mutedText">
+                  {group.services.map((service) => (
+                    <li key={service.slug}>
+                      <Link
+                        href={`/hizmetler/${service.slug}`}
+                        className="hover:text-primary"
+                      >
+                        {service.baslik}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
-          </ul>
+          </div>
         </section>
 
         <section>

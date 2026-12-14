@@ -11,6 +11,7 @@ import { buildGraph, schemaIds, serializeJsonLd } from "@muratcokay/seo";
 import { CrossSiteLink } from "@muratcokay/ui";
 
 import { getatArticles, getGetatArticle } from "@/lib/getat/articles";
+import { canonicalUrl } from "@/lib/seo/metadata";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const article = getGetatArticle(slug);
   if (!article) return { title: "Yazı bulunamadı" };
-  const url = new URL(`/getat/${article.slug}`, siteUrl).toString();
+  const url = canonicalUrl(`/getat/${article.slug}`);
   return {
     title: { absolute: article.metaTitle },
     description: article.description,

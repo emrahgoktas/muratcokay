@@ -1,5 +1,5 @@
 import { siteContent } from "@/lib/content";
-import { absoluteMediaUrl, allMedia } from "@/lib/media/catalog";
+import { imageSitemapEntries } from "@/lib/seo/image-sitemap";
 
 function escapeXml(value: string) {
   return value
@@ -11,16 +11,21 @@ function escapeXml(value: string) {
 
 export function GET() {
   const siteUrl = siteContent.seo.siteUrl;
-  const urls = allMedia
-    .map((asset) => {
-      const loc = absoluteMediaUrl(siteUrl, asset);
+  const urls = imageSitemapEntries()
+    .map((entry) => {
+      const loc = entry.path === "/" ? siteUrl : `${siteUrl}${entry.path}`;
+      const images = entry.images
+        .map(
+          (image) => `    <image:image>
+      <image:loc>${escapeXml(image.loc)}</image:loc>
+      <image:title>${escapeXml(image.title)}</image:title>
+    </image:image>`,
+        )
+        .join("\n");
+
       return `  <url>
-    <loc>${escapeXml(siteUrl)}</loc>
-    <image:image>
-      <image:loc>${escapeXml(loc)}</image:loc>
-      <image:title>${escapeXml(asset.alt)}</image:title>
-      <image:caption>${escapeXml(asset.alt)}</image:caption>
-    </image:image>
+    <loc>${escapeXml(loc)}</loc>
+${images}
   </url>`;
     })
     .join("\n");
