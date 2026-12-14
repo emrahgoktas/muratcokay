@@ -25,6 +25,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { RelatedContent } from "@/components/seo/RelatedContent";
 import { ScientificSources } from "@/components/seo/ScientificSources";
 import { serviceBlogTargets } from "@/lib/seo/internal-links";
+import { relatedServicesFor } from "@/lib/seo/related-services";
 import { withSocialMeta } from "@/lib/seo/metadata";
 import { serviceLocationPageGraph } from "@/lib/seo/schema";
 
@@ -100,13 +101,7 @@ export default async function ServiceLocationPage({
   }
 
   const situations = serviceSituations[service.slug];
-  const relatedServices = serviceCatalog
-    .filter(
-      (relatedService) =>
-        relatedService.kategori === service.kategori &&
-        relatedService.slug !== service.slug,
-    )
-    .slice(0, 3);
+  const relatedServices = relatedServicesFor(service.slug);
   return (
     <>
       <JsonLd
