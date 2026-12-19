@@ -11,3 +11,4 @@ export {
   formatReviewDateNumeric,
 } from "./dates";
 export { contact, doctor, legalNotice, sites } from "./identity";
+export { blogHomeMarkdown, klinikHomeMarkdown } from "./geo-markdown";
