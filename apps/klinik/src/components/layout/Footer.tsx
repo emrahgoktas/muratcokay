@@ -122,6 +122,14 @@ export function Footer() {
           >
             {siteContent.navigation[3].label}
           </Link>
+          <Link
+            href="/en"
+            hrefLang="en"
+            lang="en"
+            className="mt-2 block text-sm text-mutedText hover:text-primary"
+          >
+            English information
+          </Link>
           <p
             id="yasal-bilgilendirme"
             className="mt-4 text-xs leading-relaxed text-mutedText"

@@ -34,6 +34,15 @@ export function Header() {
 
         <div className="ml-auto flex shrink-0 items-center gap-2">
           <Link
+            href="/en"
+            hrefLang="en"
+            lang="en"
+            className="hidden rounded-md px-2 py-1 text-xs font-semibold tracking-wide text-mutedText transition-colors hover:text-primary sm:inline"
+            aria-label="English information"
+          >
+            EN
+          </Link>
+          <Link
             href={siteContent.actions.appointmentHref}
             className={`${buttonVariants({ size: "lg" })} max-md:!hidden`}
           >

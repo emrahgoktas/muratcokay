@@ -49,6 +49,15 @@ export const pageLastModified = {
   "/bolgeler/koru": "2026-12-04T17:54:35Z",
   "/bolgeler/kaytazdere": "2026-12-04T19:06:59Z",
   "/bolgeler/gokcedere": "2026-12-04T19:06:59Z",
+  "/en": "2026-12-24T01:30:00Z",
+  "/en/treatments/botox": "2026-12-24T01:30:00Z",
+  "/en/treatments/dermal-fillers": "2026-12-24T01:30:00Z",
+  "/en/treatments/mesotherapy": "2026-12-24T01:30:00Z",
+  "/en/treatments/prp": "2026-12-24T01:30:00Z",
+  "/en/treatments/non-surgical-facial-rejuvenation": "2026-12-24T01:30:00Z",
+  "/en/treatments/ozone-therapy": "2026-12-24T01:30:00Z",
+  "/en/treatments/medical-cupping-hijama": "2026-12-24T01:30:00Z",
+  "/en/treatments/acupuncture": "2026-12-24T01:30:00Z",
 } as const;
 
 export type SitemapPath = keyof typeof pageLastModified;

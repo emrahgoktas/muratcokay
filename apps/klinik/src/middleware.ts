@@ -18,8 +18,10 @@ const knownExact = new Set([
   "/bolgeler",
   "/getat",
   "/arama",
+  "/en",
   "/llms.txt",
   "/llms-full.txt",
+  "/llms-en.txt",
   "/robots.txt",
   "/sitemap.xml",
   "/sitemap-images.xml",
@@ -39,6 +41,7 @@ function isKnownPath(pathname: string) {
   if (pathname.startsWith("/hizmetler/")) return true;
   if (pathname.startsWith("/bolgeler/")) return true;
   if (pathname.startsWith("/getat/")) return true;
+  if (pathname.startsWith("/en/")) return true;
   if (pathname.startsWith("/api/")) return true;
   if (pathname.startsWith("/og")) return true;
   if (pathname.startsWith("/opengraph-image")) return true;
