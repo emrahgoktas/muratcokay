@@ -47,6 +47,18 @@ export function MobileNav() {
               {item.label}
             </SheetClose>
           ))}
+          <SheetClose
+            render={
+              <Link
+                href="/en"
+                hrefLang="en"
+                lang="en"
+                className="rounded-lg px-3 py-3 text-base font-medium hover:bg-muted"
+              />
+            }
+          >
+            English (EN)
+          </SheetClose>
         </nav>
         <SheetFooter>
           <SheetClose
