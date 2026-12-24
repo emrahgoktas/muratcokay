@@ -73,7 +73,7 @@ export const clinicLinks: Record<
   },
   "hacamat-nedir-bilimsel-perspektif": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat",
-    anchor: "Yalova hacamat uygulaması hakkında bilgi",
+    anchor: "Yalova'da hacamat için hekim değerlendirmesi",
   },
   "hacamat-oncesi-hazirlik": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat",
@@ -185,7 +185,7 @@ export const clinicLinks: Record<
   },
   "ozon-tedavisinin-kullanim-alanlari": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/ozon-tedavisi",
-    anchor: "Yalova ozon uygulaması hakkında bilgi",
+    anchor: "Yalova ozon tedavisi bilgilendirme sayfası",
   },
   "yalovada-saglik-turizmi": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler",

@@ -98,7 +98,10 @@ export const articleToClinic: Record<string, { url: string; title: string }> = {
   "varis-hemoroid-suluk-tedavisi-bilimsel-perspektif": { url: clinicServiceUrls.suluk, title: "Yalova tıbbi sülük uygulaması" },
   "kilo-yonetiminde-ozon-hacamat-destegi": { url: clinicServiceUrls.kilo, title: "Yalova kilo yönetimi desteği" },
   "kilo-verme-surecinde-ozon-ve-hacamat-destegi": { url: clinicServiceUrls.kilo, title: "Yalova kilo yönetimi desteği" },
-  "hacamat-nedir-bilimsel-perspektif": { url: clinicServiceUrls.hacamat, title: "Yalova hacamat uygulaması" },
+  "hacamat-nedir-bilimsel-perspektif": {
+    url: clinicServiceUrls.hacamat,
+    title: "Yalova'da hacamat için hekim değerlendirmesi",
+  },
   "hacamat-oncesi-hazirlik": { url: clinicServiceUrls.hacamat, title: "Yalova hacamat uygulaması" },
   "hacamat-kimlere-uygulanmaz": { url: clinicServiceUrls.hacamat, title: "Yalova hacamat uygulaması" },
   "tibbi-kupa-getat-yonetmeligi": { url: `${CLINIC_URL}/getat`, title: "Yalova GETAT bilgilendirme" },
@@ -117,7 +120,10 @@ export const articleToClinic: Record<string, { url: string; title: string }> = {
   "ilk-kez-akupunktur-degerlendirmesi-hekim-notlari": { url: clinicServiceUrls.akupunktur, title: "Yalova akupunktur yaklaşımı" },
   "mezoterapi-ve-prp-kisiye-ozel-hekim-degerlendirmesi": { url: clinicServiceUrls.mezoterapi, title: "Yalova mezoterapi yaklaşımı" },
   "suluk-tedavisi-modern-yorumu": { url: clinicServiceUrls.suluk, title: "Yalova tıbbi sülük uygulaması" },
-  "ozon-tedavisinin-kullanim-alanlari": { url: clinicServiceUrls.ozon, title: "Yalova ozon uygulaması" },
+  "ozon-tedavisinin-kullanim-alanlari": {
+    url: clinicServiceUrls.ozon,
+    title: "Yalova ozon tedavisi bilgilendirme sayfası",
+  },
   "yalovada-saglik-turizmi": { url: clinicServiceUrls.services, title: "Yalova hizmetler" },
   "yalovada-butuncul-saglik-turizmi": { url: clinicServiceUrls.services, title: "Yalova hizmetler" },
   "yalovadaki-saglik-kuruluslari-rehberi": { url: clinicServiceUrls.contact, title: "Klinik iletişim" },

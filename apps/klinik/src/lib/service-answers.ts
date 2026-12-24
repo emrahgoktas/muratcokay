@@ -1,6 +1,6 @@
 import type { ServiceSlug } from "@/lib/content";
 
-/** H1 altındaki 30–45 kelimelik doğrudan yanıt. */
+/** H1 altındaki doğrudan yanıt / featured snippet bloğu (yaklaşık 40–55 kelime). */
 export const serviceAnswerLead: Record<ServiceSlug, string> = {
   botoks:
     "Botulinum toksini uygulaması, seçilen yüz kaslarının kasılma gücünü geçici olarak azaltmayı konuşan bir işlemdir. Hangi bölgede ve kimde değerlendirileceği muayenede belirlenir. Bu sayfa süreci ve sınırını anlatır; bir sonuç bildirmez.",
@@ -37,11 +37,11 @@ export const serviceAnswerLead: Record<ServiceSlug, string> = {
   "hemoroid-tedavisi-destegi":
     "Hemoroid desteği, yakınmanın kanama ve anemi riski açısından ayrıştırılması gerektiğini anlatır. Cerrahi adaylık ertelenmez. Tamamlayıcı seçenek ancak bu ayrımın ardından konuşulur. Sayfa genel bilgilendirmedir. Bu karar ancak muayeneden sonra kurulur.",
   hacamat:
-    "Hacamat, kupa ile cilt üzerinde uygulanan ve yetki koşullarına bağlı bir GETAT başlığıdır. Kimde erteleneceği bakanlık kılavuzundaki engellerle birlikte okunur. Bu sayfa tanımı ve sınırı anlatır. Etki vaadi kurmaz. Bu karar ancak muayeneden sonra kurulur.",
+    "Hacamat (tıbbi kupa), belirli anatomik noktalara vakum uygulanarak yapılan geleneksel ve tamamlayıcı tıp yöntemidir. Hekim değerlendirmesi sonrasında uygun bölgelerde, hijyen koşulları gözetilerek uygulanır. Kimlere uygulanacağı ve kimlere uygulanmayacağı muayene ile belirlenir. Bu metin genel bilgilendirmedir; tanı veya sonuç vaadi içermez.",
   "suluk-tedavisi":
     "Tıbbi sülük uygulaması, kaynağı belli sülükle ve hijyen koşullarında konuşulan bir GETAT başlığıdır. Her dolaşım yakınması için uygun değildir. Kanama riski önce ele alınır. Bu sayfa süreci anlatır, sonuç bildirmez.",
   akupunktur:
-    "Akupunktur, belirli noktalara ince iğnelerle uygulanan ve mevcut sağlık planına eşlik edebilen bir GETAT başlığıdır. Her yakınmada ilk adım değildir. Seans sayısı kilitlenmez. Sayfa çerçevenin sınırını anlatır. Bu karar ancak muayeneden sonra kurulur.",
+    "Akupunktur, belirli noktalara ince iğnelerle uygulanan ve mevcut sağlık planına eşlik edebilen bir geleneksel ve tamamlayıcı tıp yöntemidir. Her yakınmada ilk adım değildir. Seans sayısı sabitleştirilmez; yanıt ve tahammül izlenerek konuşulur. Uygunluk hekim değerlendirmesiyle belirlenir; bu metin genel bilgilendirmedir ve sonuç vaadi içermez.",
   "ozon-tedavisi":
-    "Ozon uygulaması, ozonun hekim ortamında ve seçilen yöntemle konuşulduğu bir GETAT başlığıdır. Ev tipi kullanım bu sayfanın konusu değildir. Uygunluk sağlık durumuna göre değişir. Metin sonuç vaadi içermez. Bu karar ancak muayeneden sonra kurulur.",
+    "Ozon tedavisi, tıbbi ozonun hekim denetiminde ve seçilen uygulama yoluyla konuşulduğu bir geleneksel ve tamamlayıcı tıp yaklaşımıdır. Farklı yollar aynı risk ve uygunluk profiline sahip değildir. Ev tipi kullanım bu bilgilendirmenin konusu değildir. Uygunluk sağlık geçmişine göre değişir; sonuç vaadi yoktur.",
 };

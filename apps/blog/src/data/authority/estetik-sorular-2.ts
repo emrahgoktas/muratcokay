@@ -149,12 +149,13 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "ip-aski-etkisi-ne-kadar-surer",
-    metaTitle: "İp Askısının Süresi",
+    metaTitle: "İp Askı Etkisi Ne Kadar Sürer? | Yalova Rehberi",
     title: "İp Askı Uygulamasının Etkisi Ne Kadar Sürer?",
     description:
-      "İp askıda kaldırma etkisi geçicidir. Derlemeler kalıcı bir sonuç göstermez. Süre kişiye ve ipe göre değişir.",
+      "İp askı uygulamasının etkisi ne kadar sürer? Kaldırma etkisi geçicidir; süre kişiye ve ipe göre değişir. Eriyen ve erimeyen ip farkı, kimlere uygulanmaz.",
     keywords: ["ip askı etkisi ne kadar sürer", "ip askı sonrası", "eriyen ip askı"],
     introduction: [
+      "İp askı uygulamasının kaldırma etkisi geçicidir; süre kişiye, dokuya ve kullanılan ip türüne göre değişir. Eriyen ve erimeyen ipler aynı takvimi paylaşmaz. Sistematik derlemeler kalıcı bir sonuç göstermez. Kimlere uygulanmayacağı muayenede belirlenir; bu metin genel bilgilendirmedir, tanı veya sonuç vaadi değildir.",
       "İp askı uygulamasının mekanik desteği, ipin erimesi ve dokunun verdiği yanıtla birlikte azalır. Sistematik bir derleme, askı dikişlerinin kalıcı bir kaldırma sağladığını göstermemiştir. Bu cümle, hiç etki olmadığı iddiası değil, sürenin vaade çevrilemeyeceği uyarısıdır.",
       "Eriyen ip ile erimeyen ip aynı takvimi paylaşmaz. Hangisinin konuşulacağı, yüz dokusu ve beklenti okunmadan seçilmez. Bu sayfa genel bilgilendirme amaçlıdır; tanı ve tedavi yerine geçmez.",
     ],

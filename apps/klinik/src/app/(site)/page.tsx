@@ -6,6 +6,7 @@ import { ContactCTA } from "@/components/sections/ContactCTA";
 import { Hero } from "@/components/sections/Hero";
 import { ScopeStrip } from "@/components/sections/ScopeStrip";
 import { HomeLinks } from "@/components/sections/HomeLinks";
+import { HomeTopicBlocks } from "@/components/sections/HomeTopicBlocks";
 import { ServicesGrid } from "@/components/sections/ServicesGrid";
 import { SignatureGallery } from "@/components/sections/SignatureGallery";
 import { TrustBadges } from "@/components/sections/TrustBadges";
@@ -19,10 +20,9 @@ import { homePageGraph } from "@/lib/seo/schema";
 
 export function generateMetadata(): Metadata {
   return withSocialMeta({
-    title: siteContent.pages.home.seo.title,
+    title: { absolute: siteContent.pages.home.seo.title },
     description: siteContent.pages.home.seo.description,
     path: "/",
-    imageTitle: siteContent.pages.home.hero.title,
   });
 }
 
@@ -48,6 +48,9 @@ export default function HomePage() {
       </div>
       <div data-reveal>
         <ServicesGrid />
+      </div>
+      <div data-reveal>
+        <HomeTopicBlocks />
       </div>
       <div data-reveal>
         <HomeLinks />

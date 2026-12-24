@@ -56,6 +56,9 @@ const clinicCta = pillarClinicCtas[pillar.slug];
 <BaseLayout
   title={pillar.title}
   description={pillar.description}
+  exactTitle={
+    pillar.slug === "medikal-estetik" || pillar.slug === "getat"
+  }
   ogType="article"
   datePublished={pillar.lastUpdated}
   dateModified={pillar.lastUpdated}
@@ -158,6 +161,18 @@ const clinicCta = pillarClinicCtas[pillar.slug];
                   ))}
                 </ul>
               )}
+              {
+                section.id === "botoks-ve-dolgu" && (
+                  <p>
+                    <CrossSiteLink
+                      href="https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks"
+                      label="Yalova'da botoks: süreç ve kimlere uygulanmaz"
+                      follow
+                      literal
+                    />
+                  </p>
+                )
+              }
             </section>
           ))
         }

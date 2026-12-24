@@ -52,9 +52,9 @@ const getatBase: readonly GetatArticle[] = [
   {
     slug: "kuru-yas-hacamat-farki",
     title: "Kuru Hacamat ile Yaş Hacamat Arasındaki Fark Nedir?",
-    metaTitle: "Kuru ve Yaş Hacamat Farkı",
+    metaTitle: "Kuru ve Yaş Hacamat Farkı | Yalova | Dr. Çokay",
     description:
-      "Kuru kupa cildi delmez; yaş kupa deriyi çizip kan alır. Hijyen, anemi ve enfeksiyon riski farklıdır. Uygunluk hekime aittir.",
+      "Kuru hacamat ile yaş hacamat arasındaki fark nedir? Kuru kupa cildi delmez, yaş kupa deriyi çizip kan alır. Hijyen ve risk farkları, hekim değerlendirmesi.",
     updated,
     keywords: ["kuru hacamat", "yaş hacamat nedir", "kuru hacamat kimlere uygulanmaz"],
     introduction: [
