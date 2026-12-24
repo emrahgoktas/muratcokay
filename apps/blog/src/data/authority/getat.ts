@@ -11,13 +11,16 @@ export const pillar = createPillar({
   clusterSlugs: [
     "hacamat-nedir-bilimsel-perspektif",
     "hacamat-oncesi-hazirlik",
+    "hacamat-oncesi-sonrasi-hekim-notlari",
     "hacamat-kimlere-uygulanmaz",
     "tibbi-kupa-getat-yonetmeligi",
     "akupunktur-hangi-durumlarda-tercih-edilir",
     "akupunktur-seans-sureci",
+    "ilk-kez-akupunktur-degerlendirmesi-hekim-notlari",
     "suluk-tedavisi-modern-yorumu",
     "ozon-tedavisinin-kullanim-alanlari",
     "ozon-tedavisi-uygulama-yontemleri",
+    "ozon-tedavisi-en-sik-sorulan-7-soru-hekim-notlari",
   ],
   introduction: [
     "GETAT, hacamat, akupunktur, tıbbi sülük ve ozon gibi başlıkların yetkili hekim ortamında konuşulmasıdır. Mevcut tanı ve ilaç takibinin yerine geçmez. Bu rehber her başlığın sınırını ayırır ve sonuç bildirmez. Bu karar ancak muayeneden sonra kurulur.",

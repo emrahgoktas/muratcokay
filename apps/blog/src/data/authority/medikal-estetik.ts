@@ -30,6 +30,8 @@ export const pillar = createPillar({
     "sivi-yuz-germe-kimlere-uygulanmaz",
     "leke-uygulamasi-sonrasi",
     "yalovada-medikal-estetik-getat-10-soru",
+    "dogal-gorunum-botoks-hekim-degerlendirmesi",
+    "mezoterapi-ve-prp-kisiye-ozel-hekim-degerlendirmesi",
   ],
   introduction: [
     "Medikal estetik, yüz ve cilt görünümüne yönelik uygulamaların hekim değerlendirmesiyle planlanmasıdır. Botulinum toksini, dolgu, lazer ve ip askı aynı işlem değildir. Bu rehber farkı ve sınırı anlatır. Bir sonuç bildirmez.",

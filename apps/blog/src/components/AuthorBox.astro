@@ -1,11 +1,28 @@
 ---
+import { doctor } from "@muratcokay/content";
+
 import { site } from "../data/site";
+import { mediaCatalog } from "../lib/media";
 import CrossSiteLink from "./CrossSiteLink.astro";
+import OptimizedImage from "./OptimizedImage.astro";
 ---
 
-<aside class="author-box" aria-labelledby="author-box-title">
-  <h2 id="author-box-title">Yazar ve Yasal Bilgilendirme</h2>
-  <p>{site.authorText}</p>
-  <a href="/yazar/">Yazar profili →</a>
-  <CrossSiteLink href={site.authorProfile.url} label={site.authorProfile.label} />
+<aside class="author-box" aria-labelledby="author-box-title" data-eeat="physician">
+  <div class="author-box__layout">
+    <div class="author-box__media">
+      <OptimizedImage
+        media={mediaCatalog.portrait}
+        sizes="112px"
+        class="author-box__photo"
+      />
+    </div>
+    <div class="author-box__copy">
+      <p class="author-box__eyebrow">Hekimin Kaleminden</p>
+      <h2 id="author-box-title">{doctor.name}</h2>
+      <p class="author-box__role">{doctor.jobTitle}</p>
+      <p>{site.authorText}</p>
+      <a href="/yazar/">Yazar profili →</a>
+      <CrossSiteLink href={site.authorProfile.url} label={site.authorProfile.label} />
+    </div>
+  </div>
 </aside>

@@ -8,7 +8,7 @@ import estetik from "../assets/media/yalova-kapak-estetik.jpg";
 import getat from "../assets/media/yalova-kapak-getat.jpg";
 import hero from "../assets/media/yalova-editorial-hero.jpg";
 import kent from "../assets/media/yalova-kapak-kent.jpg";
-import portrait from "../assets/media/yalova-kapak-yazar.jpg";
+import physicianPortrait from "../assets/media/yalova-uzm-dr-murat-cokay-muayene-masasi.webp";
 import stillAkupunktur from "../assets/media/yalova-kart-akupunktur.jpg";
 import stillBel from "../assets/media/yalova-kart-bel.jpg";
 import stillBotoks from "../assets/media/yalova-kart-botoks.jpg";
@@ -53,11 +53,12 @@ function asset(
   alt: string,
   role: MediaAsset["role"],
   objectPosition?: string,
+  ext: "jpg" | "webp" = "jpg",
 ): MediaAsset {
   return {
     id,
     src,
-    publicPath: `/media/${id}.jpg`,
+    publicPath: `/media/${id}.${ext}`,
     alt,
     role,
     placeholder: false,
@@ -98,10 +99,12 @@ export const mediaCatalog = {
     "supporting",
   ),
   portrait: asset(
-    "yalova-kapak-yazar",
-    portrait,
-    "Stetoskop ve reçete masası — yazar profili",
+    "yalova-uzm-dr-murat-cokay-muayene-masasi",
+    physicianPortrait,
+    "Uzm. Dr. Yaşar Murat Çokay — Yalova Merkez muayenehanesinde hekim değerlendirmesi",
     "supporting",
+    "center 18%",
+    "webp",
   ),
   botoks: asset(
     "yalova-kart-botoks",

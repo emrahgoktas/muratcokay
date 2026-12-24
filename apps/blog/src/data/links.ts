@@ -115,6 +115,30 @@ export const clinicLinks: Record<
     url: "https://www.uzmdrmuratcokay.com.tr/getat",
     anchor: "Yalova GETAT ve medikal estetik bilgilendirme",
   },
+  "hacamat-oncesi-sonrasi-hekim-notlari": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat",
+    anchor: "Yalova hacamat uygulaması hakkında bilgi",
+  },
+  "fibromiyalji-butuncul-degerlendirme-hekim-notlari": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/fibromiyalji",
+    anchor: "Yalova fibromiyalji bütüncül destek yaklaşımı",
+  },
+  "dogal-gorunum-botoks-hekim-degerlendirmesi": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks",
+    anchor: "Botulinum toksini bilgilendirme yazısı",
+  },
+  "ozon-tedavisi-en-sik-sorulan-7-soru-hekim-notlari": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/ozon-tedavisi",
+    anchor: "Yalova ozon uygulaması hakkında bilgi",
+  },
+  "ilk-kez-akupunktur-degerlendirmesi-hekim-notlari": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/akupunktur",
+    anchor: "Yalova akupunktur yaklaşımı hakkında bilgi",
+  },
+  "mezoterapi-ve-prp-kisiye-ozel-hekim-degerlendirmesi": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/mezoterapi",
+    anchor: "Yalova mezoterapi yaklaşımı hakkında bilgi",
+  },
   "sivi-yuz-germe-hacim-vermeden-sikilasma": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/sivi-yuz-germe",
     anchor: "Yalova sıvı yüz germe yaklaşımı hakkında bilgi",
