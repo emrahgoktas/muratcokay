@@ -17,6 +17,7 @@ import { clusters as questionClusters2 } from "./estetik-sorular-2";
 import { clusters as questionClusters3 } from "./estetik-sorular-3";
 import { clusters as growthGetatClusters } from "./seo-growth-getat";
 import { clusters as growthEstetikClusters } from "./seo-growth-estetik";
+import { clusters as hekimKalemindenClusters } from "./hekim-kaleminden";
 import {
   clusters as yalovaClusters,
   pillar as yalovaPillar,
@@ -40,6 +41,7 @@ export const clusters = [
   ...questionClusters3,
   ...growthGetatClusters,
   ...growthEstetikClusters,
+  ...hekimKalemindenClusters,
 ].map(applyExpansion);
 
 export function getPillar(slug: string) {

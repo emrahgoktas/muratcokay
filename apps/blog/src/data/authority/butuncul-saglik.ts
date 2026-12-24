@@ -12,6 +12,7 @@ export const pillar = createPillar({
     "fibromiyalji-ile-yasam",
     "kronik-yorgunluk-nedenleri-yonetimi",
     "kronik-yorgunluk-fibromiyalji-butuncul-destek",
+    "fibromiyalji-butuncul-degerlendirme-hekim-notlari",
     "bel-fitiklarinda-tamamlayici-tip",
     "diyabet-hipertansiyon-butuncul-destek",
     "varis-hemoroid-suluk-tedavisinin-yeri",

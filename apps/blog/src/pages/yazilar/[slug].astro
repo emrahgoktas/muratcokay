@@ -15,7 +15,7 @@ import { editorialCards } from "../../data/authority/editorial-cards";
 import { articleToClinic, clusterTwins } from "../../lib/seo/internal-links";
 import { site } from "../../data/site";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import { mediaForCluster, mediaForPath } from "../../lib/media";
+import { mediaCatalog, mediaForCluster, mediaForPath } from "../../lib/media";
 import { formatDateTr, guideWordCount, readingMinutes } from "../../lib/reading";
 import { createRelatedContentLinker } from "../../lib/related-content";
 import { articlePageGraph, serializeJsonLd } from "../../lib/seo/schema";
@@ -115,10 +115,18 @@ const cards = editorialCards[post.slug] ?? [];
         <h1>{post.title}</h1>
         <HealthReview updatedOn={clusterPost.lastUpdated} />
         <p>{post.description}</p>
-        <div class="byline">
-          <span>{site.authorName}</span>
-          <time datetime={clusterPost.lastUpdated}>{lastUpdatedLabel}</time>
-          <span>{minutes} dakikalık okuma</span>
+        <div class="byline byline--author">
+          <div class="byline__avatar" aria-hidden="true">
+            <OptimizedImage
+              media={mediaCatalog.portrait}
+              sizes="40px"
+            />
+          </div>
+          <div class="byline__meta">
+            <span>{site.authorName}</span>
+            <time datetime={clusterPost.lastUpdated}>{lastUpdatedLabel}</time>
+            <span>{minutes} dakikalık okuma</span>
+          </div>
         </div>
       </div>
       {
