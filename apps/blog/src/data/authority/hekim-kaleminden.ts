@@ -99,13 +99,13 @@ function sayfa(input: Omit<ClusterContent, "lastUpdated">): ClusterContent {
   return { ...input, lastUpdated: updated };
 }
 
-function hekimNotu(hizmetPath: string, hizmetTitle: string): ContentSection {
+function hekimNotu(hizmetTitle: string): ContentSection {
   return {
     id: "hekim-notu",
     title: "Hekim notu",
     paragraphs: [
       `Her birey farklıdır; uygunluk yüz yüze değerlendirme ile belirlenir. Muayenehanem ${adres} adresindedir. Randevu ve bilgi için ${telefon} numarasını arayabilirsiniz.`,
-      `Muayene öncesi hazırlık için ${clinic}/hazirlik sayfasını ve ${hizmetTitle} bilgilendirmesini (${clinic}${hizmetPath}) okumanızı öneririm. Bu içerik bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez. Karar, metinden değil hekim muayenesinden ve bilgilendirilmiş rızadan sonra konuşulur.`,
+      `Muayene öncesi hazırlık için klinik sitemizdeki hazırlık sayfasını (uzmdrmuratcokay.com.tr/hazirlik) ve ${hizmetTitle} bilgilendirmesini okumanızı öneririm. Bu yazının altındaki ilgili sayfa bağlantıları bu iki adresi de içerir. Bu içerik bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez. Karar, metinden değil hekim muayenesinden ve bilgilendirilmiş rızadan sonra konuşulur.`,
     ],
   };
 }
@@ -219,7 +219,7 @@ export const clusters: ClusterContent[] = [
           "Sonuç olarak hazırlık ve sonrası bakım, uygulamanın süsü değil omurgasıdır. Karar, metinden değil yüz yüze değerlendirmeden çıkar.",
         ],
       },
-      hekimNotu("/hizmetler/hacamat", "Hacamat"),
+      hekimNotu("Hacamat"),
     ],
     sources: [kaynak.cupping, kaynak.cuppingReview, kaynak.getat, kaynak.tanitim],
     faqs: [
@@ -361,7 +361,7 @@ export const clusters: ClusterContent[] = [
           "Bu yazı, fibromiyalji ve kronik yorgunluk hizmet sayfalarının yerine geçmez. Omurgayı genişletir. Karar muayeneden ve gerektiğinde ekip iş birliğinden çıkar.",
         ],
       },
-      hekimNotu("/hizmetler/fibromiyalji", "Fibromiyalji"),
+      hekimNotu("Fibromiyalji"),
     ],
     sources: [kaynak.fibro, kaynak.nindsMecfs, kaynak.nicePain, kaynak.getat, kaynak.tanitim],
     faqs: [
@@ -517,7 +517,7 @@ export const clusters: ClusterContent[] = [
           "Doğal ifadeyi korumak bazen daha az müdahale, bazen erteleme, bazen de red demektir. Bu kararlar hekimlik sınırının parçasıdır. Bu yazı kişisel plan değildir; yüz yüze değerlendirme gerekir.",
         ],
       },
-      hekimNotu("/hizmetler/botoks", "Botulinum toksini uygulaması"),
+      hekimNotu("Botulinum toksini uygulaması"),
     ],
     sources: [kaynak.aadToxin, kaynak.aadFaq, kaynak.ttbEtik, kaynak.tanitim],
     faqs: [
@@ -690,7 +690,7 @@ export const clusters: ClusterContent[] = [
           "Kişi, «başka yerde yapıldı» gerekçesiyle yeni onayı varsaymamalıdır. Her plan, güncel öyküyle yeniden kurulur. Güvenlik, tekrarlayan işlemlerde de ilk sorudur.",
         ],
       },
-      hekimNotu("/hizmetler/ozon-tedavisi", "Ozon tedavisi"),
+      hekimNotu("Ozon tedavisi"),
     ],
     sources: [kaynak.ozoneSafety, kaynak.ozoneReview, kaynak.getat, kaynak.tanitim],
     faqs: [
@@ -842,7 +842,7 @@ export const clusters: ClusterContent[] = [
           "Akupunktur, mevcut tedavinin yerine geçmez. GETAT çerçevesi, diğer tedavileri aksatmayı yasaklar. Bu sınırı muayene odasında da korurum.",
         ],
       },
-      hekimNotu("/hizmetler/akupunktur", "Akupunktur"),
+      hekimNotu("Akupunktur"),
     ],
     sources: [kaynak.acupuncture, kaynak.whoAcupuncture, kaynak.getat, kaynak.tanitim],
     faqs: [
@@ -995,7 +995,7 @@ export const clusters: ClusterContent[] = [
           "Bu yazı hizmet sayfalarının yerine geçmez. Kişiye özel karar, yüz yüze muayene ve bilgilendirilmiş rızadan sonra konuşulur.",
         ],
       },
-      hekimNotu("/hizmetler/mezoterapi", "Mezoterapi"),
+      hekimNotu("Mezoterapi"),
     ],
     sources: [kaynak.aadAging, kaynak.meso, kaynak.prpFace, kaynak.tanitim, kaynak.ttbEtik],
     faqs: [
