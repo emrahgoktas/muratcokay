@@ -15,7 +15,7 @@ Yeni veya güncellenen sağlık sayfaları için tekrar kullanılabilir liste. D
 
 ## GEO
 
-- Üç sitede `llms.txt` değişen sayfayı tek satırlık nötr özet ve kanonik adresle listeler. 301 olan adresler listeden çıkar. `llms-full.txt` bu depoda yoktur.
+- Üç sitede `llms.txt` değişen sayfayı tek satırlık nötr özet ve kanonik adresle listeler. 301 olan adresler listeden çıkar. `llms-full.txt` ajan özetidir; `llms.txt` buna pointer verir.
 - H1 altında 2–3 cümlelik düz tanım. Soru biçimli H2’ler. Kısa paragraflar. İddia, doğrulanmış kaynağa bağlanır.
 - `FAQPage`, `dateModified` ve gözden geçiren hekim şemada vardır. NAP ve hekim kimliği sayfalar arasında aynıdır.
 - `robots.txt` şunları engellemez: GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended, ClaudeBot.
@@ -48,6 +48,6 @@ Lighthouse mobil, yerel üretim derlemesi. INP laboratuvar koşusunda ölçülme
 | /hizmetler/ozon-tedavisi | Title ve meta sahip metni, og/twitter aynı, sonek yok | geçti |
 | /hizmetler/akupunktur | Title ve meta sahip metni, og/twitter aynı, sonek yok | geçti |
 | Üç site | robots.txt AI botlarına Allow | geçti |
-| Üç site | llms.txt güncel; llms-full.txt yok | geçti |
+| Üç site | llms.txt güncel; llms-full.txt port edildi | kontrol et |
 
 Erişilebilirlik notu: klinik sayfalarında metin içi bağlantılar yalnızca renkle ayrılıyor (`link-in-text-block`). Blogda bir kontrast uyarısı var. Performans, SEO, CLS ve LCP eşikleri geçildi.

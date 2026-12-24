@@ -22,6 +22,8 @@ import {
 import { CrossSiteCta } from "@/components/seo/CrossSiteCta";
 import { HealthReviewNotice } from "@/components/seo/HealthReviewNotice";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { PhysicianCard } from "@/components/seo/PhysicianCard";
+import { PriorityAuthority } from "@/components/seo/PriorityAuthority";
 import { RelatedContent } from "@/components/seo/RelatedContent";
 import { ScientificSources } from "@/components/seo/ScientificSources";
 import { serviceBlogTargets } from "@/lib/seo/internal-links";
@@ -301,6 +303,10 @@ export default async function ServiceLocationPage({
           </details>
         </div>
       </section>
+
+      <PriorityAuthority slug={service.slug} />
+
+      <PhysicianCard />
 
       <ScientificSources slug={service.slug} />
 

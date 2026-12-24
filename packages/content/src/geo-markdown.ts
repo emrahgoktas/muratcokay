@@ -73,3 +73,37 @@ ${nap} — ${contact.phone.display}
 - llms-full.txt: ${sites.blog}/llms-full.txt
 `;
 }
+
+export function nisHomeMarkdown() {
+  return `# Yalova Bütüncül Sağlık — yönlendirme
+
+> Bu alan adı klinik sitesindeki GETAT bilgilendirme kapısına yönlenir. Tanı veya sonuç vaadi yoktur.
+
+## Özet
+
+«Yalova bütüncül sağlık» araması için kanonik kapı: ${getatUrl}
+
+## NAP
+
+- Adres: ${nap}
+- Telefon: ${contact.phone.display}
+
+## Ne zaman bu siteyi kullanın
+
+- Eski niş URL’ler → klinik GETAT / ilgili hizmet sayfası
+- Derin rehber → ${sites.blog}/rehberler/butuncul-saglik/
+- Randevu → ${sites.klinik}/iletisim
+
+## Sınırlar
+
+- Branş takibinin yerine geçmez.
+- Fiyat, yorum, önce-sonra yoktur.
+
+## Güven
+
+- Kanonik GETAT: ${getatUrl}
+- Klinik: ${sites.klinik}
+- llms.txt: ${sites.nis}/llms.txt
+- llms-full.txt: ${sites.nis}/llms-full.txt
+`;
+}

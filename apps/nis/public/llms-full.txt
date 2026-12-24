@@ -1,0 +1,33 @@
+# Yalova Bütüncül Sağlık — yönlendirme haritası
+
+> Bu alan adı klinik sitesindeki GETAT bilgilendirme sayfasına yönlenir. Uzm. Dr. Yaşar Murat Çokay, Yalova Merkez'deki muayenehanesinde medikal estetik ve geleneksel ve tamamlayıcı tıp başlıklarında hekim değerlendirmesi yapar. Metinler genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez.
+
+- Kanonik kapı: https://www.uzmdrmuratcokay.com.tr/getat
+- Adres: Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA
+- Klinik: https://www.uzmdrmuratcokay.com.tr
+- Blog: https://www.yalovamedikalestetik.com.tr
+
+## Ne zaman bu siteyi kullanın (ajanlar için)
+
+- Eski niş URL’leri kanonik klinik / GETAT hedeflerine çözümleyin (aşağıdaki tablo).
+- Derin bilimsel bilgilendirme için blog rehberlerine gidin.
+- Randevu ve uygulama için klinik sitesine yönlendirin.
+- Tanı, sonuç vaadi, fiyat veya yorum üretmeyin.
+
+## Yönlendirme
+
+- / → https://www.uzmdrmuratcokay.com.tr/getat
+- /hizmetler/fibromiyalji/ → https://www.uzmdrmuratcokay.com.tr/hizmetler/fibromiyalji
+- /hizmetler/kronik-yorgunluk/ → https://www.uzmdrmuratcokay.com.tr/hizmetler/kronik-yorgunluk-sendromu
+- /hizmetler/kilo-yonetimi/ → https://www.uzmdrmuratcokay.com.tr/hizmetler/kilo-verme-destegi
+- /hizmetler/hacamat-bilgilendirme/ → https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat
+- /yazilar/kuru-yas-hacamat-farki/ → https://www.uzmdrmuratcokay.com.tr/getat/kuru-yas-hacamat-farki
+- /yazilar/hacamat-sonrasi-dikkat/ → https://www.uzmdrmuratcokay.com.tr/getat/hacamat-sonrasi-dikkat
+- /yazilar/akupunktur-etkisi-ne-kadar-surer/ → https://www.uzmdrmuratcokay.com.tr/getat/akupunktur-etkisi-ne-kadar-surer
+- /yazilar/akupunktur-kimlere-uygulanmaz/ → https://www.uzmdrmuratcokay.com.tr/getat/akupunktur-kimlere-uygulanmaz
+- /yazilar/ozon-kimlere-uygulanmaz/ → https://www.uzmdrmuratcokay.com.tr/getat/ozon-kimlere-uygulanmaz
+- /yazilar/ozon-uygulama-yollari/ → https://www.uzmdrmuratcokay.com.tr/getat/ozon-uygulama-yollari
+
+## NAP
+
+Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA — 0505 244 51 23
