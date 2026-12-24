@@ -1201,9 +1201,27 @@ export const serviceDocumentTitles: Partial<
 > = {
   botoks: {
     title: "Botulinum Toksini Uygulaması",
-    metaTitle: "Botulinum Toksini Uygulaması Yalova: Süreç ve SSS",
+    metaTitle: "Yalova Botoks (Botulinum Toksin): Süreç, SSS | Dr. Çokay",
     description:
-      "Botulinum toksini uygulaması nedir, hangi bölgelerde değerlendirilir, etkisi ne kadar sürer, kimlere uygulanmaz? Yalova Merkez'de hekim değerlendirmesi ve SSS.",
+      "Yalova Merkez'de botulinum toksini uygulaması: hangi bölgelerde değerlendirilir, etki süresi nasıl konuşulur, kimlere uygulanmaz? Hekim değerlendirmesi ve SSS. Sonuç vaadi yoktur.",
+  },
+  dolgu: {
+    title: "Dolgu ile Yüzde Hacimlendirme",
+    metaTitle: "Yalova Dolgu Uygulaması: Anatomi, Güvenlik ve SSS",
+    description:
+      "Yalova Merkez'de hyaluronik asit dolgu hakkında bilgilendirme: yüz anatomisi, hekim değerlendirmesi, kimlere uygulanmaz ve sık sorulan sorular. Tanı veya sonuç vaadi yoktur.",
+  },
+  mezoterapi: {
+    title: "Mezoterapi",
+    metaTitle: "Yalova Mezoterapi: Cilt ve Saç Destek Planı | SSS",
+    description:
+      "Yalova Merkez'de mezoterapi nedir, cilt ve saçta nasıl değerlendirilir, kimler için uygun olmayabilir? Hekim değerlendirmesi ve SSS. Sonuç vaadi yoktur.",
+  },
+  fibromiyalji: {
+    title: "Fibromiyalji Tedavisi Desteği",
+    metaTitle: "Yalova Fibromiyalji Desteği: Uyku, Ağrı ve Takip",
+    description:
+      "Yalova Merkez'de fibromiyalji bütüncül destek çerçevesi: yaygın ağrı, uyku ve yaşam alışkanlıkları. GETAT katmanı yalnızca uygunsa konuşulur; sonuç vaadi yoktur.",
   },
   "cilt-alti-subdermal-lazer": {
     title: "Cilt Altı (Subdermal) Lazer",
@@ -1225,9 +1243,9 @@ export const serviceDocumentTitles: Partial<
   },
   hacamat: {
     title: "Hacamat Nedir?",
-    metaTitle: "Hacamat Yalova: Nasıl Yapılır, Kimlere Uygun Değildir?",
+    metaTitle: "Yalova Hacamat: Nasıl Yapılır, Kimlere Uygun Değil?",
     description:
-      "Hacamat nedir, nasıl uygulanır, kimlere uygulanmaz? GETAT kapsamında Yalova Merkez'de hekim değerlendirmesi, uygulama sonrası bakım ve sık sorulan sorular.",
+      "Yalova Merkez'de hacamat (tıbbi kupa): nasıl uygulanır, kimlere uygulanmaz, hazırlık ve güvenlik. GETAT kapsamında hekim değerlendirmesi ve SSS. Sonuç vaadi yoktur.",
   },
 };
 
@@ -1312,9 +1330,9 @@ export const siteContent = {
   pages: {
     home: {
       seo: {
-        title: "Yalova Medikal Estetik ve GETAT",
+        title: "Yalova Medikal Estetik & GETAT | Uzm. Dr. Murat Çokay",
         description:
-          "Uzm. Dr. Yaşar Murat Çokay'ın Yalova'daki medikal estetik ve GETAT uygulamaları hakkında bilimsel ve genel bilgilendirme sitesi.",
+          "Uzm. Dr. Yaşar Murat Çokay — Yalova Merkez'de botulinum toksini, dolgu, hacamat, akupunktur ve bütüncül sağlık hakkında hekim bilgilendirmesi. Tanı veya sonuç vaadi yoktur.",
       },
       hero: {
         eyebrow: "Uzm. Dr. Yaşar Murat Çokay",

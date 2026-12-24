@@ -393,15 +393,40 @@ export function getatPageGraph(): JsonLdSchema {
   return buildGraph(
     ...coreNodes(),
     healthWebPage({
-      name: "GETAT bilgilendirme",
+      name: "Yalova'da GETAT bilgilendirme",
       description:
-        "Hacamat, akupunktur, tıbbi sülük ve ozon başlıklarının sınırı. Tanı veya sonuç vaadi yoktur.",
+        "Yalova Merkez'de hacamat, akupunktur, ozon, tıbbi sülük ve fibromiyalji desteği hakkında GETAT bilgilendirme. Tanı veya sonuç vaadi yoktur.",
       path: "/getat",
     }),
     generateBreadcrumbSchema([
       { name: "Ana Sayfa", path: "/" },
       { name: "GETAT", path: "/getat" },
     ]),
+    generateFAQSchema(
+      [
+        {
+          question: "GETAT nedir, ilaç tedavisinin yerini alır mı?",
+          answer:
+            "Geleneksel ve tamamlayıcı tıp (GETAT), yetkili hekim ortamında konuşulabilen destek yaklaşımlarını kapsar. Mevcut tanı, ilaç veya branş takibinin yerine geçmez.",
+        },
+        {
+          question: "Hacamat herkese uygulanır mı?",
+          answer:
+            "Hayır. Anemi, kanama eğilimi, kan sulandırıcı kullanım, gebelik ve aktif cilt enfeksiyonu planı erteleyebilir. Karar muayeneye aittir.",
+        },
+        {
+          question: "Akupunktur kaç seans sürer?",
+          answer:
+            "Sabit seans paketi yoktur. Yanıt ve tahammül izlenerek plan konuşulur. Sonuç vaadi kurulmaz.",
+        },
+        {
+          question: "Bu sayfa kişisel tedavi planı mıdır?",
+          answer:
+            "Değildir. Genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez. Uygunluk hekim değerlendirmesiyle belirlenir.",
+        },
+      ],
+      "/getat",
+    ),
   );
 }
 
