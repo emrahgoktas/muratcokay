@@ -28,11 +28,20 @@ export function relatedServicesFor(slug: string, limit = 3) {
   return ordered.slice(0, limit);
 }
 
+const getatLinkAnchors: Record<string, string> = {
+  "kuru-yas-hacamat-farki": "Kuru ve yaş hacamat farkı",
+};
+
 export function getatLinksForService(slug: string) {
   return (getatArticlesByService[slug] ?? []).flatMap((articleSlug) => {
     const article = getatArticles.find((item) => item.slug === articleSlug);
     return article
-      ? [{ href: `/getat/${article.slug}`, title: article.title }]
+      ? [
+          {
+            href: `/getat/${article.slug}`,
+            title: getatLinkAnchors[article.slug] ?? article.title,
+          },
+        ]
       : [];
   });
 }

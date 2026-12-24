@@ -14,6 +14,7 @@ import { notFound } from "next/navigation";
 import { OptimizedImage } from "@/components/media/OptimizedImage";
 import { buttonVariants } from "@/components/ui/button";
 import {
+  botoksEvaluationSteps,
   locationCatalog,
   serviceCatalog,
   serviceDetailTemplate,
@@ -200,6 +201,18 @@ export default async function ServiceDetailPage({
           <p className="mt-6 max-w-3xl text-lg leading-8 text-foreground">
             {serviceAnswerLead[service.slug]}
           </p>
+          {service.slug === "hacamat" ? (
+            <p className="mt-4 max-w-3xl text-base leading-7 text-mutedText">
+              Ayrıntılı ayrım için{" "}
+              <Link
+                href="/getat/kuru-yas-hacamat-farki"
+                className="font-semibold text-primary hover:underline"
+              >
+                Kuru ve yaş hacamat farkı
+              </Link>{" "}
+              yazısını okuyabilirsiniz.
+            </p>
+          ) : null}
           <HealthReviewNotice updatedOn={service.sonGuncelleme} />
           <EvidenceBox slug={service.slug} />
           {longform ? (
@@ -468,6 +481,35 @@ export default async function ServiceDetailPage({
           </div>
         </div>
       </section>
+
+      {service.slug === "botoks" ? (
+        <section
+          aria-labelledby="botoks-evaluation-title"
+          className="bg-white/55 py-16 sm:py-20"
+        >
+          <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+            <h2
+              id="botoks-evaluation-title"
+              className="text-3xl font-bold tracking-tight text-primary"
+            >
+              Yalova&apos;da botoks için hekim değerlendirmesi nasıl ilerler?
+            </h2>
+            <ol className="mt-8 space-y-4">
+              {botoksEvaluationSteps.map((step, index) => (
+                <li
+                  key={step}
+                  className="flex gap-4 rounded-2xl border bg-surface p-5"
+                >
+                  <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">
+                    {index + 1}
+                  </span>
+                  <p className="leading-7 text-mutedText">{step}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      ) : null}
 
       <section
         aria-labelledby="faq-title"

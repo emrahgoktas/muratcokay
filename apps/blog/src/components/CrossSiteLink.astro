@@ -8,11 +8,18 @@ interface Props {
   label?: string;
   class?: string;
   follow?: boolean;
+  /** true ise etiket olduğu gibi kullanılır (Yalova ile başlayan editoryal çapalar için). */
+  literal?: boolean;
 }
 
-const { href, label, class: className, follow = false } = Astro.props;
+const { href, label, class: className, follow = false, literal = false } =
+  Astro.props;
 const rel = crossSiteRel(href, site.url, { follow });
-const text = label ? neutralBrandAnchor(label, href) : undefined;
+const text = label
+  ? literal
+    ? label
+    : neutralBrandAnchor(label, href)
+  : undefined;
 ---
 
 <a href={href} rel={rel} class={className}>{text ?? <slot />}</a>

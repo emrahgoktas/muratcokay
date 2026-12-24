@@ -4,9 +4,9 @@ import { commonSources, createCluster, createPillar } from "./compose";
 
 export const pillar = createPillar({
   slug: "medikal-estetik",
-  title: "Yalova Medikal Estetik Rehberi: Botoks, Dolgu, PRP",
+  title: "Yalova Medikal Estetik: Botoks, Dolgu ve PRP Rehberi",
   description:
-    "Yalova'da botulinum toksini, dolgu, mezoterapi, PRP ve cilt yaklaşımları: hekim değerlendirmesi, güvenlik ve SSS. Sonuç vaadi yoktur; kapsamlı medikal estetik rehberi.",
+    "Yalova'da medikal estetik hakkında kapsamlı rehber: botoks, dolgu, mezoterapi, PRP ve cilt yaklaşımları; hekim değerlendirmesi, güvenlik ve SSS.",
   lastUpdated: contentReviewDate,
   clusterSlugs: [
     "sivi-yuz-germe-hacim-vermeden-sikilasma",
@@ -57,6 +57,7 @@ export const pillar = createPillar({
         "Botulinum toksini, belirli kasların kasılma gücünü geçici olarak azaltmak üzere kullanılır. Dolgu ise hacim ve kontur için farklı bir araçtır. Birinin uygun olduğu yerde diğeri gereksiz, hatta zararlı olabilir. Bu ayrım, 'estetik iğne' diye tekilleştirilen anlatıları bozar.",
         "Doğal görünümlü dolgu, yüze yabancı bir maske eklemek değil; kaybolan desteği ölçülü biçimde konuşmaktır. Aşırı hacim, ışıkta ve hareket halinde daha belirgin durur. Bu yüzden plan anatomik bölgelere ve kişinin yaşına göre sınırlanır.",
         "Kimler için uygun olmadığı en az kimler için konuşulabileceği kadar önemlidir. Gebelik, emzirme, aktif enfeksiyon, bazı nöromüsküler hastalıklar veya gerçekçi olmayan beklenti, işlemi erteletebilir. Ayrıntılar ilgili cluster yazılardadır.",
+        "Klinik süreç ve kimlere uygulanmayacağı için hekim bilgilendirme sayfasına bakabilirsiniz.",
       ],
     },
     {

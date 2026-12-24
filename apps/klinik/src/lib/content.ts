@@ -1250,9 +1250,9 @@ export const serviceDocumentTitles: Partial<
 > = {
   botoks: {
     title: "Botulinum Toksini Uygulaması",
-    metaTitle: "Yalova Botoks (Botulinum Toksin): Süreç, SSS | Dr. Çokay",
+    metaTitle: "Yalova Botoks Yapan Yerler: Hekim Değerlendirmesi",
     description:
-      "Yalova Merkez'de botulinum toksini uygulaması: hangi bölgelerde değerlendirilir, etki süresi nasıl konuşulur, kimlere uygulanmaz? Hekim değerlendirmesi ve SSS. Sonuç vaadi yoktur.",
+      "Yalova'da botoks (botulinum toksini) yaptırmayı düşünenler için: hangi bölgelerde değerlendirilir, etki süresi, kimlere uygulanmaz ve muayene süreci.",
   },
   dolgu: {
     title: "Dolgu ile Yüzde Hacimlendirme",
@@ -1292,11 +1292,45 @@ export const serviceDocumentTitles: Partial<
   },
   hacamat: {
     title: "Hacamat Nedir?",
-    metaTitle: "Yalova Hacamat: Nasıl Yapılır, Kimlere Uygun Değil?",
+    metaTitle: "Yalova Hacamat: Hekim Değerlendirmesi ve Uygulama Süreci",
     description:
-      "Yalova Merkez'de hacamat (tıbbi kupa): nasıl uygulanır, kimlere uygulanmaz, hazırlık ve güvenlik. GETAT kapsamında hekim değerlendirmesi ve SSS. Sonuç vaadi yoktur.",
+      "Yalova'da hacamat (tıbbi kupa) hakkında hekim bilgilendirmesi: nasıl uygulanır, kimlere uygulanmaz, hazırlık ve hijyen. Uzm. Dr. Yaşar Murat Çokay.",
   },
 };
+
+/** Ana sayfa — Bilgilendirme alanları altındaki kısa konu blokları. */
+export const homeTopicBlocks = [
+  {
+    title: "Ozon tedavisi",
+    summary:
+      "Ozon tedavisi, hekim ortamında ve seçilen yöntemle konuşulan bir GETAT başlığıdır. Uygulama yolları birbirinin yerine geçmez; uygunluk kişiye göre değişir.",
+    href: "/hizmetler/ozon-tedavisi",
+    anchor: "Yalova'da ozon tedavisi: uygulama yolları ve uygunluk",
+  },
+  {
+    title: "Akupunktur",
+    summary:
+      "Akupunktur, belirli noktalara ince iğnelerle uygulanan tamamlayıcı bir yaklaşımdır. Seans süreci ve uygunluk hekim değerlendirmesiyle belirlenir.",
+    href: "/hizmetler/akupunktur",
+    anchor: "Yalova'da akupunktur: seans süreci",
+  },
+  {
+    title: "Hacamat (tıbbi kupa)",
+    summary:
+      "Hacamat (tıbbi kupa), belirli noktalara vakum uygulanarak konuşulan bir GETAT yöntemidir. Hijyen, uygunluk ve sınırlar muayenede ele alınır.",
+    href: "/hizmetler/hacamat",
+    anchor: "Yalova hacamat hekim değerlendirmesi",
+  },
+] as const;
+
+/** Botoks sayfası — SSS öncesi hekim değerlendirme süreci. */
+export const botoksEvaluationSteps = [
+  "Şikâyet, beklenti ve yüz mimik alışkanlığı dinlenir; işlem talebi tek başına plan sayılmaz.",
+  "Hedeflenen bölgeler, kas hareketi ve yüz dengesi muayenede birlikte değerlendirilir.",
+  "İlaçlar, gebelik-emzirme, enfeksiyon ve nöromüsküler hastalık gibi uygunluğu etkileyen başlıklar sorulur.",
+  "Uygulamanın kapsamı, sınırları, olası etkileri ve izlem çerçevesi açıkça anlatılır.",
+  "Karar ve bilgilendirilmiş rıza sonrasında plan netleştirilir; metin kişiye özel tavsiye yerine geçmez.",
+] as const;
 
 export const siteContent = {
   brand: {
@@ -1379,9 +1413,9 @@ export const siteContent = {
   pages: {
     home: {
       seo: {
-        title: "Yalova Medikal Estetik & GETAT | Uzm. Dr. Murat Çokay",
+        title: "Yalova Medikal Estetik ve GETAT | Uzm. Dr. Yaşar Murat Çokay",
         description:
-          "Uzm. Dr. Yaşar Murat Çokay — Yalova Merkez'de botulinum toksini, dolgu, hacamat, akupunktur ve bütüncül sağlık hakkında hekim bilgilendirmesi. Tanı veya sonuç vaadi yoktur.",
+          "Uzm. Dr. Yaşar Murat Çokay'ın Yalova Merkez muayenehanesi: botoks, dolgu, hacamat, akupunktur ve ozon hakkında hekim bilgilendirmesi. Randevu ve ulaşım.",
       },
       hero: {
         eyebrow: "Uzm. Dr. Yaşar Murat Çokay",
@@ -1501,9 +1535,9 @@ export const siteContent = {
     about: {
       title: doctor.nameLong,
       seo: {
-        title: doctor.nameLong,
+        title: "Uzm. Dr. Yaşar Murat Çokay | Yalova Hekim Profili",
         description:
-          "Uzman Doktor Yaşar Murat Çokay'ın mesleki geçmişi ve Yalova Merkez muayenehanesi hakkında bilgi. Sertifika, uzmanlık dalı unvanı değildir.",
+          "Uzm. Dr. Yaşar Murat Çokay kimdir? Mesleki geçmişi, Yalova Merkez muayenehanesi, medikal estetik ve GETAT alanındaki hekim değerlendirmesi ve iletişim.",
       },
       introduction: doctor.biographyParagraphs[0],
       detail: doctor.biographyParagraphs.slice(1).join(" "),

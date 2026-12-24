@@ -14,7 +14,7 @@ import { aboutPageGraph } from "@/lib/seo/schema";
 
 export function generateMetadata(): Metadata {
   return withSocialMeta({
-    title: { absolute: doctor.nameLong },
+    title: { absolute: siteContent.pages.about.seo.title },
     description: siteContent.pages.about.seo.description,
     path: "/hakkimda",
   });

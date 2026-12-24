@@ -4,7 +4,7 @@ import { commonSources, createCluster, createPillar } from "./compose";
 
 export const pillar = createPillar({
   slug: "getat",
-  title: "Yalova GETAT Rehberi: Hacamat, Akupunktur, Ozon",
+  title: "Yalova GETAT Rehberi: Hacamat, Akupunktur ve Ozon",
   description:
     "Yalova'da hacamat, akupunktur, sülük ve ozon: yasal çerçeve, güvenlik, hazırlık ve hekim değerlendirmesi. Sonuç vaadi yoktur; kapsamlı GETAT bilgilendirme rehberi.",
   lastUpdated: contentReviewDate,
@@ -149,10 +149,11 @@ export const clusters = [
   createCluster({
     slug: "hacamat-nedir-bilimsel-perspektif",
     title: "Hacamat Nedir? Bilimsel Perspektif",
+    metaTitle: "Yalova'da Hacamat: Hacamat Nedir, Nasıl Değerlendirilir?",
     pillarSlug: "getat",
     category: "getat",
     description:
-      "Hacamatın geleneksel kullanımı, modern tartışma alanı, hijyen, adaylık ve Yalova'da değerlendirme sırası.",
+      "Yalova'da hacamat arayanlar için: hacamat nedir, geleneksel kullanım ve bilimsel tartışma, hijyen, kimlere uygulanmaz ve hekim değerlendirmesi sırası.",
     lastUpdated: contentReviewDate,
     keywords: ["hacamat", "kupa"],
     introduction: [
@@ -440,10 +441,11 @@ export const clusters = [
   createCluster({
     slug: "ozon-tedavisinin-kullanim-alanlari",
     title: "Ozon Tedavisinin Kullanım Alanları",
+    metaTitle: "Yalova'da Ozon Tedavisi: Kullanım Alanları ve Sınırları",
     pillarSlug: "getat",
     category: "getat",
     description:
-      "Ozon yaklaşımlarının farklı uygulama yolları, güvenlik sınırları ve Yalova'da değerlendirme sırası.",
+      "Yalova'da ozon tedavisi hakkında: farklı uygulama yolları, güvenlik sınırları, kimlere uygulanmaz ve hekim değerlendirmesi sırası. Dr. Yaşar Murat Çokay.",
     lastUpdated: contentReviewDate,
     keywords: ["ozon", "ozon tedavisi"],
     introduction: [

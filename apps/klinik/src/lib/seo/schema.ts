@@ -89,6 +89,11 @@ export function generatePhysicianSchema(): JsonLdNode {
     "@type": "Physician",
     "@id": schemaIds.physician,
     name: doctor.fullName,
+    alternateName: [
+      "Murat Yaşar Çokay",
+      "Dr. Murat Çokay",
+      "Uzm. Dr. Murat Çokay",
+    ],
     honorificPrefix: doctor.honorificPrefix,
     url: `${siteUrl}/hakkimda`,
     image: absoluteMediaUrl(siteUrl, mediaCatalog.portrait),
