@@ -45,10 +45,10 @@ export default function EnglishHomePage() {
             {enSite.brand.name}
           </p>
           <h1 className="mt-4 max-w-3xl text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-            {enSite.home.title}
+            Physician information in English — Yalova, Türkiye
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-7 text-mutedText sm:text-lg">
-            {enSite.brand.tagline} · Yalova City Center, Turkey
+            {enSite.brand.tagline} · Yalova City Center, Türkiye
           </p>
           <p className="mt-6 max-w-3xl rounded-xl border border-[color:color-mix(in_srgb,var(--gold)_30%,transparent)] bg-white/70 px-4 py-3 text-sm leading-6 text-mutedText">
             {enSite.disclaimer}
@@ -133,7 +133,7 @@ export default function EnglishHomePage() {
         </div>
       </section>
 
-      <section className="py-14 sm:py-16">
+      <section id="topics" className="scroll-mt-28 py-14 sm:py-16 md:scroll-mt-24">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-serif text-2xl font-semibold text-primary">
             {enSite.treatmentsNavTitle}
@@ -187,7 +187,10 @@ export default function EnglishHomePage() {
         </div>
       </section>
 
-      <section className="bg-gradient-to-br from-primary/10 via-background to-secondary/10 py-14 sm:py-16">
+      <section
+        id="contact"
+        className="scroll-mt-28 bg-gradient-to-br from-primary/10 via-background to-secondary/10 py-14 sm:py-16 md:scroll-mt-24"
+      >
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-serif text-2xl font-semibold text-primary">
             {enSite.contactCta.title}

@@ -8,7 +8,7 @@ import { RevealObserver } from "@/components/motion/Reveal";
 import { GoogleAnalytics } from "@/components/seo/GoogleAnalytics";
 import { siteMetadata } from "@/lib/seo/metadata";
 
-import "./globals.css";
+import "../globals.css";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
