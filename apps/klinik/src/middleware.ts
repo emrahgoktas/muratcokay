@@ -14,6 +14,7 @@ const knownExact = new Set([
   "/",
   "/hakkimda",
   "/iletisim",
+  "/hazirlik",
   "/hizmetler",
   "/bolgeler",
   "/getat",

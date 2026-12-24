@@ -763,21 +763,21 @@ export const locationCatalog = [
     locativeName: "Yalova Merkez'de",
     fromName: "Yalova Merkez'den",
     summary:
-      "Merkez içinden kliniğe kısa mesafede ulaşım ve şehir içi seçenekler hakkında bilgi.",
+      "Merkez içinden Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresine kısa ulaşım, park ve randevu planı.",
     introduction:
-      "Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindeki kliniğimiz, Yalova Merkez'de medikal estetik ve bütüncül sağlık alanlarında genel bilgilendirme ve hekim değerlendirmesi sunar. Randevu planı kişinin sağlık geçmişi ve ihtiyaçları ele alındıktan sonra oluşturulur.",
+      "Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindeki kliniğimiz, Yalova Merkez'de medikal estetik ve bütüncül sağlık alanlarında genel bilgilendirme ve hekim değerlendirmesi sunar. GETAT başlıkları (hacamat, akupunktur, ozon), fibromiyalji / bütüncül sağlık ve medikal estetik değerlendirmesi randevu ile ele alınır. Randevu planı kişinin sağlık geçmişi ve ihtiyaçları incelendikten sonra oluşturulur; bu metin tanı veya sonuç vaadi içermez.",
     access:
-      "Merkezde yaşayanlar için klinik, şehir içi ana ulaşım noktalarından Bora Sk. yönüne ilerlenerek erişilebilecek konumdadır. Kısa mesafe, randevu günündeki gidiş ve dönüş planını kolaylaştırır.",
+      "Merkezde yaşayanlar için klinik, şehir içi ana ulaşım noktalarından Bora Sk. yönüne ilerlenerek erişilebilecek konumdadır. Kısa mesafe, randevu günündeki gidiş ve dönüş planını kolaylaştırır. Görüşme öncesi hazırlık maddeleri için Hazırlık sayfası kullanılabilir.",
     transport:
-      "Merkez içi otobüs, minibüs ve taksi seçenekleri kullanılabilir; yürüyüş mesafesi çıkış noktasına göre değişir.",
+      "Merkez içi otobüs, minibüs ve taksi seçenekleri kullanılabilir; yürüyüş mesafesi çıkış noktasına göre değişir. Yoğun saatlerde toplu taşıma veya kısa taksi bağlantısı zaman kazandırabilir.",
     parking:
-      "Bora Sk. ve yakın çevresindeki park koşulları günün saatine göre değişebilir. Araçla gelecek kişilerin güncel otopark bilgisi için randevu öncesinde iletişim kurması önerilir.",
+      "Bora Sk. ve yakın çevresindeki park koşulları günün saatine göre değişebilir. Kliniğin ayrılmış bir otoparkı yoktur; araçla gelecek kişilerin güncel otopark bilgisi için randevu öncesinde iletişim kurması önerilir.",
     travelTime: "Yalova Merkez içinden yaklaşık 5–10 dakika",
     travelNote:
       "Tahmini süre başlangıç noktasına ve merkez trafiğine göre değişebilir.",
     popularServiceSlugs: ["botoks", "dolgu", "hacamat", "akupunktur"],
     faqAnswer:
-      "Yalova Merkez'den randevu almak için telefon veya WhatsApp üzerinden kliniğe ulaşabilirsiniz. Görüşmede talep edilen konu paylaşılır ve uygun değerlendirme zamanı planlanır.",
+      "Yalova Merkez'den randevu almak için telefon, WhatsApp veya İletişim formu kullanılabilir. Görüşmede talep edilen konu paylaşılır ve uygun değerlendirme zamanı planlanır. Hazırlık için Hazırlık sayfasına bakılabilir.",
   },
   {
     slug: "cinarcik",
@@ -812,13 +812,13 @@ export const locationCatalog = [
     locativeName: "Termal'de",
     fromName: "Termal'den",
     summary:
-      "Termal güzergâhından kliniğe erişim, toplu taşıma ve randevu planlama bilgileri.",
+      "Termal'den Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresine yaklaşık 20 dk erişim, park ve randevu planı.",
     introduction:
-      "Termal'den Yalova Merkez'e gelen kişiler, medikal estetik ve bütüncül sağlık yaklaşımları hakkında kliniğimizde bilgi alabilir. Her uygulama veya destek yaklaşımı öncesinde sağlık durumu ve uygunluk değerlendirilir.",
+      "Termal'den Yalova Merkez'e gelen kişiler, Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindeki kliniğimizde medikal estetik ve bütüncül sağlık yaklaşımları hakkında bilgi alabilir. GETAT (hacamat, akupunktur, ozon), fibromiyalji bilgilendirmesi ve hekim değerlendirmesi randevu ile ele alınır. Her yaklaşım öncesinde sağlık durumu ve uygunluk incelenir; tanı veya sonuç vaadi verilmez.",
     access:
-      "Termal–Yalova yolu üzerinden merkeze doğrudan ulaşım mümkündür. İlçenin turizm hareketliliği nedeniyle özellikle tatil dönemlerinde yola çıkış saatinin önceden planlanması önerilir.",
+      "Termal–Yalova yolu üzerinden merkeze doğrudan ulaşım mümkündür. İlçenin turizm hareketliliği nedeniyle özellikle tatil ve kaplıca dönemlerinde yola çıkış saatinin önceden planlanması önerilir. Görüşme öncesi sorular için Hazırlık sayfası kullanılabilir.",
     transport:
-      "Termal ile Yalova Merkez arasında çalışan minibüsler ve bölgesel toplu taşıma seçenekleri kullanılabilir.",
+      "Termal ile Yalova Merkez arasında çalışan minibüsler ve bölgesel toplu taşıma seçenekleri kullanılabilir. Sefer saatleri yolculuk öncesi güncel kaynaklardan doğrulanmalıdır.",
     parking:
       "Merkeze ulaşıldığında Bora Sk. çevresindeki güncel park imkânları değerlendirilebilir; kliniğin ayrılmış bir otoparkı bulunmamaktadır.",
     travelTime: "Termal'den yaklaşık 20 dakika",
@@ -831,7 +831,7 @@ export const locationCatalog = [
       "ozon-tedavisi",
     ],
     faqAnswer:
-      "Termal'den randevu için kliniğe telefonla veya WhatsApp üzerinden ulaşılır. Değerlendirme konusu belirtildikten sonra yol süresine uygun bir görüşme saati belirlenir.",
+      "Termal'den randevu için telefon, WhatsApp veya İletişim formu kullanılabilir. Değerlendirme konusu belirtildikten sonra yol süresine uygun bir görüşme saati belirlenir.",
   },
   {
     slug: "armutlu",
@@ -839,15 +839,15 @@ export const locationCatalog = [
     locativeName: "Armutlu'da",
     fromName: "Armutlu'dan",
     summary:
-      "Armutlu'dan kıyı güzergâhıyla kliniğe ulaşım ve uzun mesafeli randevu planlaması.",
+      "Armutlu'dan kıyı güzergâhıyla Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresine yaklaşık 75 dk plan.",
     introduction:
-      "Armutlu'dan gelen kişiler için değerlendirmeler Yalova Merkez'deki kliniğimizde randevulu olarak yürütülür. Uzun yol planı göz önünde bulundurularak bilgilendirme ve kontrol gereksinimleri görüşme sırasında açıklanır.",
+      "Armutlu'dan gelen kişiler için değerlendirmeler Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindeki kliniğimizde randevulu olarak yürütülür. GETAT bilgilendirmesi, fibromiyalji / bütüncül sağlık ve medikal estetik hekim değerlendirmesi hakkında genel bilgi alınabilir. Uzun yol planı göz önünde bulundurularak bilgilendirme görüşme sırasında yapılır; tanı veya sonuç vaadi yoktur.",
     access:
-      "Armutlu'dan Çınarcık üzerinden Yalova yönüne uzanan kıyı güzergâhı kullanılabilir. Mesafe diğer ilçelere göre daha uzun olduğundan randevu saatinden önce yeterli yol payı bırakılması önemlidir.",
+      "Armutlu'dan Çınarcık üzerinden Yalova yönüne uzanan kıyı güzergâhı kullanılabilir. Mesafe diğer ilçelere göre daha uzun olduğundan randevu saatinden önce yeterli yol payı bırakılması önemlidir. Hazırlık maddeleri için Hazırlık sayfasına bakılabilir.",
     transport:
       "İlçeler arası minibüs ve otobüs seferleri kullanılabilir; sefer saatlerinin yolculuk öncesinde güncel kaynaklardan kontrol edilmesi gerekir.",
     parking:
-      "Yalova Merkez'e araçla varıldığında klinik çevresindeki genel park ve otopark seçenekleri değerlendirilebilir.",
+      "Yalova Merkez'e araçla varıldığında klinik çevresindeki genel park ve otopark seçenekleri değerlendirilebilir; ayrılmış klinik otoparkı yoktur.",
     travelTime: "Armutlu'dan yaklaşık 75 dakika",
     travelNote:
       "Kıyı yolu, mevsimsel yoğunluk ve hava koşulları tahmini süreyi etkileyebilir.",
@@ -858,7 +858,7 @@ export const locationCatalog = [
       "suluk-tedavisi",
     ],
     faqAnswer:
-      "Armutlu'dan gelecek kişiler randevu talebinde yolculuk süresini belirtmelidir. Telefon veya WhatsApp görüşmesinde uygun saat ve varsa değerlendirme öncesi hazırlanması gereken bilgiler paylaşılır.",
+      "Armutlu'dan gelecek kişiler randevu talebinde yolculuk süresini belirtmelidir. Telefon, WhatsApp veya İletişim formu ile uygun saat ve görüşme öncesi hazırlık bilgileri paylaşılabilir.",
   },
   {
     slug: "ciftlikkoy",
@@ -920,11 +920,11 @@ export const locationCatalog = [
     locativeName: "Orhangazi'de",
     fromName: "Orhangazi'den",
     summary:
-      "Bursa Orhangazi'den Yalova Merkez'e yakın bölgesel ulaşım ve randevu bilgileri.",
+      "Orhangazi'den Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresine yaklaşık 35 dk bölgesel ulaşım.",
     introduction:
-      "Bursa sınırındaki Orhangazi'den gelen kişiler için kliniğimiz Yalova Merkez'de değerlendirme imkânı sunar. Medikal estetik ve bütüncül sağlık konuları sonuç vaadi olmadan, bilgilendirme ve uygunluk incelemesi temelinde ele alınır.",
+      "Bursa sınırındaki Orhangazi'den gelen kişiler için Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindeki kliniğimiz değerlendirme imkânı sunar. GETAT (hacamat, akupunktur, ozon), fibromiyalji / bütüncül sağlık ve medikal estetik konuları sonuç vaadi olmadan, bilgilendirme ve uygunluk incelemesi temelinde ele alınır.",
     access:
-      "Orhangazi'den Yalova yönüne kara yolu bağlantısı kullanılarak merkeze ulaşılır. İl sınırı geçişi kısa olmakla birlikte hafta sonu ve tatil trafiği randevu planına eklenmelidir.",
+      "Orhangazi'den Yalova yönüne kara yolu bağlantısı kullanılarak merkeze ulaşılır. İl sınırı geçişi kısa olmakla birlikte hafta sonu ve tatil trafiği randevu planına eklenmelidir. Görüşme öncesi hazırlık için Hazırlık sayfası kullanılabilir.",
     transport:
       "Orhangazi–Yalova yönündeki otobüs ve minibüs seferleri kullanılabilir; güncel saatler ilgili taşıyıcılardan doğrulanmalıdır.",
     parking:
@@ -939,7 +939,7 @@ export const locationCatalog = [
       "ozon-tedavisi",
     ],
     faqAnswer:
-      "Orhangazi'den başvuran kişiler telefon veya WhatsApp ile randevu oluşturabilir. Şehirler arası yol süresi hesaba katılarak değerlendirme saati karşılıklı belirlenir.",
+      "Orhangazi'den başvuran kişiler telefon, WhatsApp veya İletişim formu ile randevu oluşturabilir. Şehirler arası yol süresi hesaba katılarak değerlendirme saati karşılıklı belirlenir.",
   },
   {
     slug: "gemlik",
@@ -947,11 +947,11 @@ export const locationCatalog = [
     locativeName: "Gemlik'te",
     fromName: "Gemlik'ten",
     summary:
-      "Gemlik'ten Yalova Merkez'deki kliniğe bölgesel ulaşım ve zamanlama önerileri.",
+      "Gemlik'ten Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresine yaklaşık 55 dk bölgesel ulaşım.",
     introduction:
-      "Gemlik'ten Yalova'ya gelen kişiler, medikal estetik ve bütüncül sağlık yaklaşımlarını hekimle görüşmek üzere randevu planlayabilir. Mevcut sağlık takibi ve kişisel ihtiyaçlar değerlendirilmeden herhangi bir uygulama kararı verilmez.",
+      "Gemlik'ten Yalova'ya gelen kişiler, Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindeki kliniğimizde medikal estetik ve bütüncül sağlık yaklaşımlarını hekimle görüşmek üzere randevu planlayabilir. GETAT bilgilendirmesi ve medikal estetik değerlendirmesi mevcut sağlık takibi incelenmeden uygulama kararı verilmeden ele alınır.",
     access:
-      "Gemlik'ten Orhangazi bağlantısı üzerinden Yalova yönüne kara yoluyla ulaşım sağlanabilir. Bölgesel trafik ve yol çalışmaları olabileceği için hareket öncesinde güzergâh kontrolü yapılması yararlıdır.",
+      "Gemlik'ten Orhangazi bağlantısı üzerinden Yalova yönüne kara yoluyla ulaşım sağlanabilir. Bölgesel trafik ve yol çalışmaları olabileceği için hareket öncesinde güzergâh kontrolü yapılması yararlıdır. Hazırlık listesi için Hazırlık sayfasına bakılabilir.",
     transport:
       "Gemlik–Yalova yönünde hizmet veren şehirler arası otobüs seçenekleri kullanılabilir; terminalden kliniğe şehir içi ulaşım gerekir.",
     parking:
@@ -966,7 +966,56 @@ export const locationCatalog = [
       "suluk-tedavisi",
     ],
     faqAnswer:
-      "Gemlik'ten randevu almak isteyen kişiler telefon veya WhatsApp üzerinden iletişim kurabilir. Şehirler arası yolculuk dikkate alınarak uygun saat ve değerlendirme süreci hakkında bilgi verilir.",
+      "Gemlik'ten randevu almak isteyen kişiler telefon, WhatsApp veya İletişim formu üzerinden iletişim kurabilir. Şehirler arası yolculuk dikkate alınarak uygun saat hakkında bilgi verilir.",
+  },
+  {
+    slug: "karamursel",
+    name: "Karamürsel",
+    locativeName: "Karamürsel'de",
+    fromName: "Karamürsel'den",
+    summary:
+      "Karamürsel'den Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresine kara yolu / bölgesel bağlantı planı.",
+    introduction:
+      "Kocaeli Karamürsel'den gelen kişiler, Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindeki kliniğimizde GETAT (hacamat, akupunktur, ozon), fibromiyalji / bütüncül sağlık ve medikal estetik hekim değerlendirmesi hakkında genel bilgi alabilir. Uygunluk, sağlık geçmişi incelendikten sonra planlanır; tanı veya sonuç vaadi yoktur.",
+    access:
+      "Karamürsel'den Yalova Merkez'e kara yolu veya dönemsel deniz / bölgesel bağlantılar kullanılabilir. Çıkış noktası, beklemeler ve trafik süreyi değiştirdiği için randevu saatinden önce güncel güzergâh kontrolü önerilir. Görüşme öncesi Hazırlık sayfası kullanılabilir.",
+    transport:
+      "Kara yolu bağlantıları ile birlikte, güne ve sefere bağlı olarak deniz veya bölgesel aktarma seçenekleri değerlendirilebilir. Sefer ve hat bilgileri ilgili işletmelerden doğrulanmalıdır.",
+    parking:
+      "Yalova Merkez'e varıldığında Bora Sk. çevresindeki genel park ve otopark koşulları saate göre değişir; ayrılmış klinik otoparkı yoktur.",
+    travelTime: "Karamürsel'den yaklaşık 45–70 dakika",
+    travelNote:
+      "Tahmini süre çıkış noktası, trafik ve varsa iskele / aktarma beklemelerine göre değişir.",
+    popularServiceSlugs: [
+      "hacamat",
+      "akupunktur",
+      "ozon-tedavisi",
+      "fibromiyalji",
+    ],
+    faqAnswer:
+      "Karamürsel'den randevu için telefon, WhatsApp veya İletişim formu kullanılabilir. Yol planı belirtildiğinde uygun görüşme saati birlikte seçilir.",
+  },
+  {
+    slug: "istanbul-feribot",
+    name: "Pendik–Kartal Feribot / İstanbul Anadolu Yakası",
+    locativeName: "İstanbul Anadolu Yakası'nda",
+    fromName: "Pendik–Kartal feribot hattından",
+    summary:
+      "Pendik–Kartal feribot hattından Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresine deniz + kara yolu planı.",
+    introduction:
+      "İstanbul Anadolu Yakası'ndan (Pendik–Kartal feribot hattı ve yakın iskeleler) Yalova'ya gelen kişiler, Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresindeki kliniğimizde GETAT bilgilendirmesi, fibromiyalji / bütüncül sağlık ve medikal estetik hekim değerlendirmesi hakkında genel bilgi alabilir. Süreç bilgilendirme ve uygunluk incelemesiyle sınırlıdır; tanı veya sonuç vaadi yoktur.",
+    access:
+      "Pendik veya Kartal iskelelerinden Yalova feribot hatları kullanıldığında, deniz yolculuğu sonrası merkeze kısa bir kara yolu / taksi / toplu taşıma bağlantısı gerekir. Feribot saatinin randevu talebinde belirtilmesi planlamayı kolaylaştırır. Hazırlık için Hazırlık sayfasına bakılabilir.",
+    transport:
+      "Feribot sonrası Yalova iskele / terminal bölgesinden merkez yönüne taksi, minibüs veya kısa mesafeli özel araç kullanılabilir. Sefer saatleri ve iskele duyuruları yolculuk öncesi doğrulanmalıdır.",
+    parking:
+      "Özel araçla devam edenler için Yalova Merkez'deki genel otopark ve sokak parkı koşulları saate göre değişir; klinik otoparkı ayrılmamıştır.",
+    travelTime: "Feribot + aktarma ile yaklaşık 60–100 dakika",
+    travelNote:
+      "Toplam süre feribot seferi, iskele beklemesi, deniz yolculuğu ve şehir içi aktarmaya göre değişir.",
+    popularServiceSlugs: ["botoks", "dolgu", "hacamat", "akupunktur"],
+    faqAnswer:
+      "Pendik–Kartal feribot hattından gelecek kişiler telefon, WhatsApp veya İletişim formu ile randevu talebi oluşturabilir. Feribot saati paylaşıldığında uygun görüşme zamanı birlikte planlanır.",
   },
   {
     slug: "esenkoy",
@@ -1039,7 +1088,7 @@ export const locationPageContent = {
     eyebrow: "Hizmet Bölgeleri",
     title: "Yalova Merkez, İlçeler ve Yakın Bölgeler",
     description:
-      "Yalova Merkez'deki kliniğimize ulaşım bilgilerini ve bölgelere göre genel hizmet başlıklarını inceleyin.",
+      "Yalova Merkez, ilçeler, Karamürsel ve Pendik–Kartal feribot hattından kliniğimize ulaşım bilgilerini ve bölgelere göre genel hizmet başlıklarını inceleyin.",
   },
   travelTimeTitle: "Tahmini Ulaşım Süresi",
   popularServicesTitle: "Bu Bölgeden İncelenen Hizmet Başlıkları",
