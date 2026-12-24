@@ -75,6 +75,46 @@ export const clinicLinks: Record<
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat",
     anchor: "Yalova hacamat uygulaması hakkında bilgi",
   },
+  "hacamat-oncesi-hazirlik": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat",
+    anchor: "Yalova hacamat uygulaması hakkında bilgi",
+  },
+  "hacamat-kimlere-uygulanmaz": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat",
+    anchor: "Yalova hacamat uygulaması hakkında bilgi",
+  },
+  "tibbi-kupa-getat-yonetmeligi": {
+    url: "https://www.uzmdrmuratcokay.com.tr/getat",
+    anchor: "Yalova GETAT bilgilendirme",
+  },
+  "akupunktur-seans-sureci": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/akupunktur",
+    anchor: "Yalova akupunktur yaklaşımı hakkında bilgi",
+  },
+  "ozon-tedavisi-uygulama-yontemleri": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/ozon-tedavisi",
+    anchor: "Yalova ozon uygulaması hakkında bilgi",
+  },
+  "kronik-yorgunluk-fibromiyalji-butuncul-destek": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/fibromiyalji",
+    anchor: "Yalova fibromiyalji bütüncül destek yaklaşımı",
+  },
+  "botulinum-toksini-oncesi-ve-sonrasi": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks",
+    anchor: "Botulinum toksini bilgilendirme yazısı",
+  },
+  "hyaluronik-asit-dolgu-mezoterapi-farki": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/dolgu",
+    anchor: "Yalova dolgu uygulaması hakkında bilgi",
+  },
+  "yuz-sac-prp-hazirlik-seans": {
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/sac-dokulmesi-tedavisi",
+    anchor: "Yalova saç dökülmesi destek yaklaşımları",
+  },
+  "yalovada-medikal-estetik-getat-10-soru": {
+    url: "https://www.uzmdrmuratcokay.com.tr/getat",
+    anchor: "Yalova GETAT ve medikal estetik bilgilendirme",
+  },
   "sivi-yuz-germe-hacim-vermeden-sikilasma": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/sivi-yuz-germe",
     anchor: "Yalova sıvı yüz germe yaklaşımı hakkında bilgi",

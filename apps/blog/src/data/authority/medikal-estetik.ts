@@ -4,9 +4,9 @@ import { commonSources, createCluster, createPillar } from "./compose";
 
 export const pillar = createPillar({
   slug: "medikal-estetik",
-  title: "Medikal Estetik Rehberi",
+  title: "Yalova Medikal Estetik Rehberi: Botoks, Dolgu, PRP",
   description:
-    "Yalova'da botulinum toksini uygulaması, dolgu, sıvı yüz germe, lazer, mezoterapi ve saç dökülmesi yaklaşımlarını bilimsel sınırlar ve etik bilgilendirme dilinde anlatan kapsamlı rehber.",
+    "Yalova'da botulinum toksini, dolgu, mezoterapi, PRP ve cilt yaklaşımları: hekim değerlendirmesi, güvenlik ve SSS. Sonuç vaadi yoktur; kapsamlı medikal estetik rehberi.",
   lastUpdated: contentReviewDate,
   clusterSlugs: [
     "sivi-yuz-germe-hacim-vermeden-sikilasma",
@@ -18,14 +18,18 @@ export const pillar = createPillar({
     "ip-aski-uygulamasi-oncesi-bilgiler",
     "botulinum-toksini-etkisi-ne-kadar-surer",
     "botulinum-toksini-sonrasi-dikkat",
+    "botulinum-toksini-oncesi-ve-sonrasi",
     "dolgu-sonrasi-nelere-dikkat-edilir",
     "dolgu-kimlere-uygulanmaz",
+    "hyaluronik-asit-dolgu-mezoterapi-farki",
     "cilt-alti-lazer-sonrasi",
     "ip-aski-etkisi-ne-kadar-surer",
     "lazer-sonrasi-gunes",
     "sacta-prp-kac-seans",
+    "yuz-sac-prp-hazirlik-seans",
     "sivi-yuz-germe-kimlere-uygulanmaz",
     "leke-uygulamasi-sonrasi",
+    "yalovada-medikal-estetik-getat-10-soru",
   ],
   introduction: [
     "Medikal estetik, yüz ve cilt görünümüne yönelik uygulamaların hekim değerlendirmesiyle planlanmasıdır. Botulinum toksini, dolgu, lazer ve ip askı aynı işlem değildir. Bu rehber farkı ve sınırı anlatır. Bir sonuç bildirmez.",

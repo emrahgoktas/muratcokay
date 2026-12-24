@@ -11,6 +11,7 @@ export const pillar = createPillar({
   clusterSlugs: [
     "fibromiyalji-ile-yasam",
     "kronik-yorgunluk-nedenleri-yonetimi",
+    "kronik-yorgunluk-fibromiyalji-butuncul-destek",
     "bel-fitiklarinda-tamamlayici-tip",
     "diyabet-hipertansiyon-butuncul-destek",
     "varis-hemoroid-suluk-tedavisinin-yeri",

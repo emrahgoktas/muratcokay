@@ -4,15 +4,20 @@ import { commonSources, createCluster, createPillar } from "./compose";
 
 export const pillar = createPillar({
   slug: "getat",
-  title: "Geleneksel ve Tamamlayıcı Tıp Rehberi",
+  title: "Yalova GETAT Rehberi: Hacamat, Akupunktur, Ozon",
   description:
-    "Yalova'da hacamat, akupunktur, sülük ve ozon yaklaşımlarını bilimsel sınırlar, yasal çerçeve ve etik bilgilendirme dilinde anlatan kapsamlı GETAT rehberi.",
+    "Yalova'da hacamat, akupunktur, sülük ve ozon: yasal çerçeve, güvenlik, hazırlık ve hekim değerlendirmesi. Sonuç vaadi yoktur; kapsamlı GETAT bilgilendirme rehberi.",
   lastUpdated: contentReviewDate,
   clusterSlugs: [
     "hacamat-nedir-bilimsel-perspektif",
+    "hacamat-oncesi-hazirlik",
+    "hacamat-kimlere-uygulanmaz",
+    "tibbi-kupa-getat-yonetmeligi",
     "akupunktur-hangi-durumlarda-tercih-edilir",
+    "akupunktur-seans-sureci",
     "suluk-tedavisi-modern-yorumu",
     "ozon-tedavisinin-kullanim-alanlari",
+    "ozon-tedavisi-uygulama-yontemleri",
   ],
   introduction: [
     "GETAT, hacamat, akupunktur, tıbbi sülük ve ozon gibi başlıkların yetkili hekim ortamında konuşulmasıdır. Mevcut tanı ve ilaç takibinin yerine geçmez. Bu rehber her başlığın sınırını ayırır ve sonuç bildirmez. Bu karar ancak muayeneden sonra kurulur.",
