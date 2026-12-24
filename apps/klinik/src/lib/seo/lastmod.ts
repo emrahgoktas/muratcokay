@@ -58,6 +58,12 @@ export const pageLastModified = {
   "/en/treatments/ozone-therapy": "2026-12-24T01:30:00Z",
   "/en/treatments/medical-cupping-hijama": "2026-12-24T01:30:00Z",
   "/en/treatments/acupuncture": "2026-12-24T01:30:00Z",
+  "/ar": "2026-12-24T00:00:00Z",
+  "/ar/treatments/hijama-cupping": "2026-12-24T00:00:00Z",
+  "/ar/treatments/ozone-therapy": "2026-12-24T00:00:00Z",
+  "/ar/treatments/acupuncture": "2026-12-24T00:00:00Z",
+  "/ar/treatments/botox-dermal-fillers": "2026-12-24T00:00:00Z",
+  "/ar/treatments/mesotherapy-prp": "2026-12-24T00:00:00Z",
 } as const;
 
 export type SitemapPath = keyof typeof pageLastModified;
