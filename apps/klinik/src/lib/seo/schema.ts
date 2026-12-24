@@ -157,6 +157,13 @@ export function generateOrganizationSchema(): JsonLdNode {
     telephone: phone,
     email: siteContent.contact.email.display,
     address: postalAddress,
+    knowsAbout: [
+      "Yalova medikal estetik",
+      "Yalova GETAT",
+      "Yalova hacamat",
+      "Yalova botoks",
+      ...Object.values(serviceCategories),
+    ],
     founder: { "@id": schemaIds.physician },
     knowsAbout: [
       "Yalova medikal estetik",
@@ -176,6 +183,8 @@ export function generateWebSiteSchema(): JsonLdNode {
     alternateName: "Yalova Medikal Estetik ve GETAT",
     url: siteUrl,
     inLanguage: "tr-TR",
+    keywords:
+      "Yalova medikal estetik, Yalova GETAT, Uzm. Dr. Yaşar Murat Çokay",
     publisher: { "@id": schemaIds.organization },
     potentialAction: {
       "@type": "SearchAction",

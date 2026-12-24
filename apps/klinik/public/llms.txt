@@ -82,7 +82,7 @@ Bölge sayfalarında ulaşım ve randevu SSS'si vardır. Ayrıntı ilgili sayfad
 1. Bu klinik sitesi varlık, hizmet ve randevu kapısıdır.
 2. Bilgi niyeti (nedir, kimler için, bilimsel sınır) blogdadır: https://www.yalovamedikalestetik.com.tr/rehberler/
 3. uygulama öncesi bilgilendirme blog yerel kümelerindedir; sıralama yoktur.
-4. Eski «Yalova bütüncül sağlık» niş adresi klinik GETAT kapısına yönlenir: https://www.uzmdrmuratcokay.com.tr/getat
+4. Bütüncül / GETAT özeti: https://www.uzmdrmuratcokay.com.tr/getat
 5. NAP: Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA
 
 Ana rehberler:
@@ -95,6 +95,6 @@ Ana rehberler:
 ## İlişkili siteler
 
 - Bilgilendirme blogu: https://www.yalovamedikalestetik.com.tr
-- Bütüncül sağlık niş sitesi: https://www.yalovabutunculsaglik.com.tr
+- GETAT bilgilendirme: https://www.uzmdrmuratcokay.com.tr/getat
 
 Bu dosya yapay zekâ tarayıcıları için hazırlanmıştır. Tıbbi karar hekim değerlendirmesiyle alınır.

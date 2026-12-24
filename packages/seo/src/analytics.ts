@@ -13,6 +13,7 @@ export function isGtmContainerId(id: string | undefined | null): id is string {
  * - phone_click / whatsapp_click / contact_click
  * - form_submit (GET arama formları hariç)
  * - ai_referral (yalnızca host / utm_source)
+ * gtag yoksa dataLayer.push; ikisi de yoksa no-op.
  */
 export function conversionListenerInlineScript() {
   return `function __mcSend(name,params){

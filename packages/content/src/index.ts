@@ -16,3 +16,4 @@ export {
   nisHomeMarkdown,
 } from "./geo-markdown";
 export { contact, doctor, legalNotice, sites } from "./identity";
+export { blogHomeMarkdown, klinikHomeMarkdown } from "./geo-markdown";

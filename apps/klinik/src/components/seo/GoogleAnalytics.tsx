@@ -1,5 +1,6 @@
 import Script from "next/script";
 import {
+  conversionListenerInlineScript,
   gtagConfigInlineScript,
   isGaMeasurementId,
   isGtmContainerId,
@@ -8,10 +9,6 @@ import {
 const gaId = process.env.NEXT_PUBLIC_GA_ID?.trim() ?? "";
 const gtmId = process.env.NEXT_PUBLIC_GTM_ID?.trim() ?? "";
 
-/**
- * Ölçüm iskeleti: env boşken yüklenmez.
- * lazyOnload — mobil Lighthouse’u bloklamamak için.
- */
 export function GoogleAnalytics() {
   const hasGa = isGaMeasurementId(gaId);
   const hasGtm = isGtmContainerId(gtmId);
@@ -50,7 +47,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             {gtagConfigInlineScript(gaId)}
           </Script>
         </>
-      ) : null}
+      ) : (
+        <Script id="google-conversion-listener" strategy="lazyOnload">
+          {conversionListenerInlineScript()}
+        </Script>
+      )}
     </>
   );
 }

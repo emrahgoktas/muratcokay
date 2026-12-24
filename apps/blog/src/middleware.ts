@@ -28,10 +28,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
     );
   }
 
-  if (
-    prefersMarkdown(accept) &&
-    response.headers.get("Content-Type")?.includes("text/html")
-  ) {
+  if (prefersMarkdown(accept) && response.headers.get("Content-Type")?.includes("text/html")) {
     response.headers.set("Vary", "Accept");
   }
 

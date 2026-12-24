@@ -43,14 +43,11 @@ export function markdownResponse(
   });
 }
 
-export function agentNotFoundMarkdown(
-  siteName: string,
-  links: {
-    home: string;
-    llms: string;
-    sitemap?: string;
-  },
-) {
+export function agentNotFoundMarkdown(siteName: string, links: {
+  home: string;
+  llms: string;
+  sitemap?: string;
+}) {
   return [
     `# 404 — Sayfa bulunamadı`,
     ``,
