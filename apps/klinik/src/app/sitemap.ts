@@ -70,5 +70,47 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
       });
     }),
+    entry("/ar", "monthly", 0.7, {
+      languages: {
+        ar: `${siteUrl}/ar`,
+        tr: siteUrl,
+        "x-default": siteUrl,
+      },
+    }),
+    entry("/ar/treatments/hijama-cupping", "monthly", 0.65, {
+      languages: {
+        ar: `${siteUrl}/ar/treatments/hijama-cupping`,
+        tr: `${siteUrl}/hizmetler/hacamat`,
+        "x-default": `${siteUrl}/hizmetler/hacamat`,
+      },
+    }),
+    entry("/ar/treatments/ozone-therapy", "monthly", 0.65, {
+      languages: {
+        ar: `${siteUrl}/ar/treatments/ozone-therapy`,
+        tr: `${siteUrl}/hizmetler/ozon-tedavisi`,
+        "x-default": `${siteUrl}/hizmetler/ozon-tedavisi`,
+      },
+    }),
+    entry("/ar/treatments/acupuncture", "monthly", 0.65, {
+      languages: {
+        ar: `${siteUrl}/ar/treatments/acupuncture`,
+        tr: `${siteUrl}/hizmetler/akupunktur`,
+        "x-default": `${siteUrl}/hizmetler/akupunktur`,
+      },
+    }),
+    entry("/ar/treatments/botox-dermal-fillers", "monthly", 0.65, {
+      languages: {
+        ar: `${siteUrl}/ar/treatments/botox-dermal-fillers`,
+        tr: `${siteUrl}/hizmetler/botoks`,
+        "x-default": `${siteUrl}/hizmetler/botoks`,
+      },
+    }),
+    entry("/ar/treatments/mesotherapy-prp", "monthly", 0.65, {
+      languages: {
+        ar: `${siteUrl}/ar/treatments/mesotherapy-prp`,
+        tr: `${siteUrl}/hizmetler/mezoterapi`,
+        "x-default": `${siteUrl}/hizmetler/mezoterapi`,
+      },
+    }),
   ];
 }
