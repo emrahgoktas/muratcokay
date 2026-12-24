@@ -46,6 +46,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/hizmetler", "weekly", 0.9),
     entry("/iletisim", "monthly", 0.7),
     entry("/hakkimda", "monthly", 0.7),
+    entry("/hazirlik", "monthly", 0.75),
     entry("/bolgeler", "monthly", 0.8),
     ...serviceCatalog.map((service) =>
       entry(`/hizmetler/${service.slug}`, "monthly", 0.8),

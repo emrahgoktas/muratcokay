@@ -575,30 +575,59 @@ export function locationsIndexGraph(): JsonLdSchema {
   );
 }
 
-export function locationPageGraph(location: {
-  name: string;
-  slug: string;
-  faqAnswer: string;
-}): JsonLdSchema {
+export function locationPageGraph(
+  location: {
+    name: string;
+    slug: string;
+    faqAnswer: string;
+  },
+  faqs?: readonly FaqItem[],
+): JsonLdSchema {
   const path = `/bolgeler/${location.slug}`;
+  const faqItems =
+    faqs && faqs.length > 0
+      ? faqs
+      : [
+          {
+            question: `${location.name}'den kliniğe nasıl ulaşılır?`,
+            answer: location.faqAnswer,
+          },
+        ];
   return buildGraph(
     ...coreNodes(),
     generateLocalBusinessSchema(location),
-    generateFAQSchema(
-      [
-        {
-          question: `${location.name}'den kliniğe nasıl ulaşılır?`,
-          answer: location.faqAnswer,
-        },
-      ],
-      path,
-    ),
+    generateFAQSchema(faqItems, path),
     generateBreadcrumbSchema([
       { name: "Ana Sayfa", path: "/" },
       { name: "Bölgeler", path: "/bolgeler" },
       { name: location.name, path },
     ]),
     generateImageObjectSchema(mediaCatalog.termal, path),
+  );
+}
+
+export function hazirlikPageGraph(): JsonLdSchema {
+  const path = "/hazirlik";
+  const url = new URL(path, siteUrl).toString();
+  return buildGraph(
+    ...coreNodes(),
+    generateWebSiteSchema(),
+    generateMedicalClinicSchema(),
+    {
+      "@type": "WebPage",
+      "@id": pageId(path, "webpage"),
+      name: "Muayene Öncesi Hazırlık ve Randevu Bilgilendirmesi",
+      description:
+        "Yalova Merkez klinik ziyareti öncesi hazırlık akışı ve kibar randevu / bilgi mesajı taslağı. Tanı veya sonuç vaadi yoktur.",
+      url,
+      inLanguage: "tr-TR",
+      isPartOf: { "@id": schemaIds.website },
+      about: { "@id": schemaIds.clinic },
+    },
+    generateBreadcrumbSchema([
+      { name: "Ana Sayfa", path: "/" },
+      { name: "Hazırlık", path },
+    ]),
   );
 }
 

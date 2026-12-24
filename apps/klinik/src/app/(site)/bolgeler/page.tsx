@@ -13,7 +13,7 @@ export function generateMetadata(): Metadata {
   return withSocialMeta({
     title: "Yalova Hizmet Bölgeleri",
     description:
-      "Yalova Merkez, Çınarcık, Termal, Armutlu, Çiftlikköy, Altınova, Orhangazi ve Gemlik'ten kliniğe ulaşım bilgileri.",
+      "Yalova Merkez, Çınarcık, Termal, Armutlu, Çiftlikköy, Altınova, Orhangazi, Gemlik, Karamürsel ve Pendik–Kartal feribot hattından kliniğe ulaşım bilgileri.",
     path: "/bolgeler",
   });
 }

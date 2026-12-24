@@ -218,7 +218,8 @@ const blogRecords: InternalLink[] = [
 const pageRecords: InternalLink[] = [
   { id: "clinic-home", title: "Ana Sayfa", url: `${CLINIC_URL}/`, path: "/", site: "clinic", kind: "page", category: "site", keywords: [] },
   { id: "clinic-about", title: "Hakkımda", url: `${CLINIC_URL}/hakkimda`, path: "/hakkimda", site: "clinic", kind: "page", category: "site", keywords: ["hakkımda"] },
-  { id: "clinic-contact", title: "İletişim", url: `${CLINIC_URL}/iletisim`, path: "/iletisim", site: "clinic", kind: "page", category: "site", keywords: [] },
+  { id: "clinic-contact", title: "İletişim", url: `${CLINIC_URL}/iletisim`, path: "/iletisim", site: "clinic", kind: "page", category: "site", keywords: ["randevu"] },
+  { id: "clinic-hazirlik", title: "Muayene Öncesi Hazırlık", url: `${CLINIC_URL}/hazirlik`, path: "/hazirlik", site: "clinic", kind: "page", category: "local", keywords: ["hazırlık", "randevu", "Yalova Merkez"] },
   { id: "clinic-services", title: "Hizmetler", url: `${CLINIC_URL}/hizmetler`, path: "/hizmetler", site: "clinic", kind: "page", category: "site", keywords: [] },
   { id: "clinic-locations", title: "Bölgeler", url: `${CLINIC_URL}/bolgeler`, path: "/bolgeler", site: "clinic", kind: "page", category: "local", keywords: [] },
   { id: "clinic-search", title: "Arama", url: `${CLINIC_URL}/arama`, path: "/arama", site: "clinic", kind: "page", category: "site", keywords: [] },
@@ -430,6 +431,7 @@ export function clinicKnownPaths() {
     "/",
     "/hakkimda",
     "/iletisim",
+    "/hazirlik",
     "/hizmetler",
     "/bolgeler",
     "/arama",

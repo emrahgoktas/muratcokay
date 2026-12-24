@@ -19,6 +19,7 @@ import {
   serviceLocationCombinations,
   siteContent,
 } from "@/lib/content";
+import { locationAccessGuide } from "@/lib/location-access";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { RelatedContent } from "@/components/seo/RelatedContent";
 import { withSocialMeta } from "@/lib/seo/metadata";
@@ -84,6 +85,13 @@ export default async function LocationPage({ params }: LocationPageProps) {
   const popularServices = location.popularServiceSlugs
     .map((slug) => serviceCatalog.find((service) => service.slug === slug))
     .filter((service) => service !== undefined);
+  const accessGuide = locationAccessGuide(location.slug);
+  const locationFaqs = accessGuide?.faqs ?? [
+    {
+      question: `${location.fromName} gelen ziyaretçiler için randevu nasıl alınır?`,
+      answer: location.faqAnswer,
+    },
+  ];
   const locationServicePages = serviceLocationCombinations
     .filter((combination) => combination.locationSlug === location.slug)
     .flatMap((combination) => {
@@ -97,7 +105,7 @@ export default async function LocationPage({ params }: LocationPageProps) {
     });
   return (
     <>
-      <JsonLd data={locationPageGraph(location)} />
+      <JsonLd data={locationPageGraph(location, locationFaqs)} />
 
       <nav
         aria-label="Sayfa yolu"
@@ -165,6 +173,43 @@ export default async function LocationPage({ params }: LocationPageProps) {
           </div>
         </div>
       </section>
+
+      {accessGuide ? (
+        <section
+          aria-labelledby="location-clinic-focus-title"
+          className="bg-surface py-16 sm:py-20"
+        >
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <h2
+              id="location-clinic-focus-title"
+              className="text-3xl font-bold tracking-tight text-primary"
+            >
+              Yalova Merkez&apos;de bilgilendirme kapsamı
+            </h2>
+            <p className="mt-5 leading-8 text-mutedText">
+              {accessGuide.clinicFocus}
+            </p>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <Link
+                href="/hazirlik"
+                className={buttonVariants({ size: "lg", className: "justify-center" })}
+              >
+                Muayene öncesi hazırlık
+              </Link>
+              <Link
+                href="/iletisim"
+                className={buttonVariants({
+                  variant: "outline",
+                  size: "lg",
+                  className: "justify-center",
+                })}
+              >
+                İletişim ve randevu
+              </Link>
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       <section
         aria-labelledby="travel-time-title"
@@ -268,14 +313,20 @@ export default async function LocationPage({ params }: LocationPageProps) {
           >
             {locationPageContent.faqTitle}
           </h2>
-          <details className="mt-8 rounded-2xl border bg-background p-6" open>
-            <summary className="cursor-pointer font-semibold">
-              {location.fromName} gelen hastalar için randevu nasıl alınır?
-            </summary>
-            <p className="mt-4 leading-7 text-mutedText">
-              {location.faqAnswer}
-            </p>
-          </details>
+          <div className="mt-8 space-y-4">
+            {locationFaqs.map((faq, index) => (
+              <details
+                key={faq.question}
+                className="rounded-2xl border bg-background p-6"
+                open={index === 0}
+              >
+                <summary className="cursor-pointer font-semibold">
+                  {faq.question}
+                </summary>
+                <p className="mt-4 leading-7 text-mutedText">{faq.answer}</p>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -288,9 +339,17 @@ export default async function LocationPage({ params }: LocationPageProps) {
             <p className="mt-2 text-primary-foreground/80">
               {locationPageContent.appointmentDescription}
             </p>
+            <div className="mt-4 flex flex-wrap gap-3 text-sm">
+              <Link href="/hazirlik" className="underline underline-offset-4">
+                Hazırlık rehberi
+              </Link>
+              <Link href="/iletisim" className="underline underline-offset-4">
+                İletişim
+              </Link>
+            </div>
           </div>
           <a
-            href={siteContent.actions.appointmentHref}
+            href={siteContent.contact.phone.href}
             className={buttonVariants({
               variant: "secondary",
               size: "lg",
@@ -298,7 +357,7 @@ export default async function LocationPage({ params }: LocationPageProps) {
             })}
           >
             <Phone aria-hidden="true" />
-            {siteContent.actions.appointment}
+            {siteContent.contact.phone.display}
           </a>
         </div>
       </section>
