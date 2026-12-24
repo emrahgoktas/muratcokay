@@ -10,4 +10,9 @@ export {
   formatReviewDate,
   formatReviewDateNumeric,
 } from "./dates";
+export {
+  blogHomeMarkdown,
+  klinikHomeMarkdown,
+  nisHomeMarkdown,
+} from "./geo-markdown";
 export { contact, doctor, legalNotice, sites } from "./identity";

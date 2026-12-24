@@ -2,6 +2,7 @@
 
 > Uzm. Dr. Yaşar Murat Çokay, Yalova Merkez'deki muayenehanesinde medikal estetik ve geleneksel ve tamamlayıcı tıp başlıklarında hekim değerlendirmesi yapar. Metinler genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez. Bu site medikal estetik, bütüncül sağlık ve GETAT konularında bilimsel ve tarafsız bilgilendirme platformudur.
 
+- Ayrıntılı ajan özeti: /llms-full.txt
 - Site: https://www.yalovamedikalestetik.com.tr
 - Rehberler: https://www.yalovamedikalestetik.com.tr/rehberler/
 - Konu haritası: https://www.yalovamedikalestetik.com.tr/harita/

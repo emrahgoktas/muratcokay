@@ -28,6 +28,8 @@ import { EvidenceBox } from "@/components/seo/EvidenceBox";
 import { HealthReviewNotice } from "@/components/seo/HealthReviewNotice";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { LinkifiedText } from "@/components/seo/LinkifiedText";
+import { PhysicianCard } from "@/components/seo/PhysicianCard";
+import { PriorityAuthority } from "@/components/seo/PriorityAuthority";
 import { ServiceClinicMedia } from "@/components/sections/ServiceClinicMedia";
 import { RelatedContent } from "@/components/seo/RelatedContent";
 import { ScientificSources } from "@/components/seo/ScientificSources";
@@ -502,6 +504,10 @@ export default async function ServiceDetailPage({
           </div>
         </div>
       </section>
+
+      <PriorityAuthority slug={service.slug} />
+
+      <PhysicianCard />
 
       <ScientificSources slug={service.slug} />
 

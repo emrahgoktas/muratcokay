@@ -1,5 +1,6 @@
 ---
 import ArticleCard from "../components/ArticleCard.astro";
+import GeoCiteSummary from "../components/GeoCiteSummary.astro";
 import PillarTile from "../components/PillarTile.astro";
 import RelatedContent from "../components/RelatedContent.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
@@ -64,6 +65,8 @@ const featured = featuredClusters();
         </div>
       </div>
     </section>
+
+    <GeoCiteSummary />
 
     <section id="rehberler" class="posts-section guides-section" data-reveal>
       <div class="container">

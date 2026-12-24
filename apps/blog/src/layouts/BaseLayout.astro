@@ -2,6 +2,12 @@
 import cormorantLatinExt from "@fontsource/cormorant-garamond/files/cormorant-garamond-latin-ext-500-normal.woff2?url";
 import interLatinExt from "@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2?url";
 
+import {
+  gtagConfigInlineScript,
+  isGaMeasurementId,
+  isGtmContainerId,
+} from "@muratcokay/seo";
+
 import SiteFooter from "../components/SiteFooter.astro";
 import { site } from "../data/site";
 import { mediaCatalog, mediaForPath } from "../lib/media";
@@ -35,8 +41,11 @@ const pageTitle =
 const canonical = new URL(canonicalPath ?? Astro.url.pathname, site.url);
 const pageMedia = mediaForPath(Astro.url.pathname)[0] ?? mediaCatalog.hero;
 const ogImage = new URL(pageMedia.publicPath, site.url);
-const gaId = import.meta.env.PUBLIC_GA_ID?.trim();
-const gtmId = import.meta.env.PUBLIC_GTM_ID?.trim();
+const rawGaId = import.meta.env.PUBLIC_GA_ID?.trim() ?? "";
+const rawGtmId = import.meta.env.PUBLIC_GTM_ID?.trim() ?? "";
+const gaId = isGaMeasurementId(rawGaId) ? rawGaId : "";
+const gtmId = isGtmContainerId(rawGtmId) ? rawGtmId : "";
+const gtagBootstrap = gaId ? gtagConfigInlineScript(gaId) : "";
 const currentPath = Astro.url.pathname;
 ---
 
@@ -104,26 +113,27 @@ const currentPath = Astro.url.pathname;
     <meta name="twitter:image:alt" content={pageMedia.alt} />
     {
       (gtmId || gaId) && (
-        <script is:inline define:vars={{ gtmId, gaId }}>
+        <script is:inline define:vars={{ gtmId, gaId, gtagBootstrap }}>
           window.addEventListener("load", function () {
             window.dataLayer = window.dataLayer || [];
             if (gtmId) {
-              window.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+              window.dataLayer.push({
+                "gtm.start": new Date().getTime(),
+                event: "gtm.js",
+              });
               var gtm = document.createElement("script");
               gtm.async = true;
               gtm.src = "https://www.googletagmanager.com/gtm.js?id=" + gtmId;
               document.head.appendChild(gtm);
             }
-            if (gaId) {
+            if (gaId && gtagBootstrap) {
               var ga = document.createElement("script");
               ga.async = true;
               ga.src = "https://www.googletagmanager.com/gtag/js?id=" + gaId;
               document.head.appendChild(ga);
-              function gtag() {
-                window.dataLayer.push(arguments);
-              }
-              gtag("js", new Date());
-              gtag("config", gaId);
+              var boot = document.createElement("script");
+              boot.text = gtagBootstrap;
+              document.head.appendChild(boot);
             }
           });
         </script>

@@ -147,12 +147,24 @@ export function generateOrganizationSchema(): JsonLdNode {
     "@type": "Organization",
     "@id": schemaIds.organization,
     name: siteContent.brand.siteName,
+    alternateName: [
+      "Yalova Medikal Estetik",
+      "Yalova GETAT",
+      siteContent.brand.tagline,
+    ],
     url: siteUrl,
     logo: `${siteUrl}/media/uzm-dr-yasar-murat-cokay-portre.jpg`,
     telephone: phone,
     email: siteContent.contact.email.display,
     address: postalAddress,
     founder: { "@id": schemaIds.physician },
+    knowsAbout: [
+      "Yalova medikal estetik",
+      "Yalova GETAT",
+      "Yalova hacamat",
+      "Yalova akupunktur",
+      "Yalova botulinum toksini uygulaması",
+    ],
   };
 }
 
@@ -161,6 +173,7 @@ export function generateWebSiteSchema(): JsonLdNode {
     "@type": "WebSite",
     "@id": schemaIds.website,
     name: siteContent.brand.siteName,
+    alternateName: "Yalova Medikal Estetik ve GETAT",
     url: siteUrl,
     inLanguage: "tr-TR",
     publisher: { "@id": schemaIds.organization },

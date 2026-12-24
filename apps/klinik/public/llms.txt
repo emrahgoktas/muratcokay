@@ -2,6 +2,7 @@
 
 > Uzm. Dr. Yaşar Murat Çokay, Yalova Merkez'deki muayenehanesinde medikal estetik ve geleneksel ve tamamlayıcı tıp başlıklarında hekim değerlendirmesi yapar. Metinler genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez.
 
+- Ayrıntılı ajan özeti: /llms-full.txt
 - Site: https://www.uzmdrmuratcokay.com.tr
 - Hakkımda: https://www.uzmdrmuratcokay.com.tr/hakkimda
 - İletişim: https://www.uzmdrmuratcokay.com.tr/iletisim
@@ -81,7 +82,7 @@ Bölge sayfalarında ulaşım ve randevu SSS'si vardır. Ayrıntı ilgili sayfad
 1. Bu klinik sitesi varlık, hizmet ve randevu kapısıdır.
 2. Bilgi niyeti (nedir, kimler için, bilimsel sınır) blogdadır: https://www.yalovamedikalestetik.com.tr/rehberler/
 3. uygulama öncesi bilgilendirme blog yerel kümelerindedir; sıralama yoktur.
-4. Bütüncül arama niş sitededir: https://www.yalovabutunculsaglik.com.tr
+4. Eski «Yalova bütüncül sağlık» niş adresi klinik GETAT kapısına yönlenir: https://www.uzmdrmuratcokay.com.tr/getat
 5. NAP: Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA
 
 Ana rehberler:

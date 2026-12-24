@@ -29,6 +29,9 @@ importers:
       '@muratcokay/content':
         specifier: workspace:*
         version: link:../../packages/content
+      '@muratcokay/seo':
+        specifier: workspace:*
+        version: link:../../packages/seo
       '@resvg/resvg-js':
         specifier: ^2.6.2
         version: 2.6.2

@@ -2,6 +2,7 @@
 
 > Bu alan adı klinik sitesindeki GETAT bilgilendirme sayfasına yönlenir. Uzm. Dr. Yaşar Murat Çokay, Yalova Merkez'deki muayenehanesinde medikal estetik ve geleneksel ve tamamlayıcı tıp başlıklarında hekim değerlendirmesi yapar. Metinler genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez.
 
+- Ayrıntılı ajan özeti: /llms-full.txt
 - Kanonik kapı: https://www.uzmdrmuratcokay.com.tr/getat
 - Adres: Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA
 
