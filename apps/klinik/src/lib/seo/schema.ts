@@ -157,13 +157,6 @@ export function generateOrganizationSchema(): JsonLdNode {
     telephone: phone,
     email: siteContent.contact.email.display,
     address: postalAddress,
-    knowsAbout: [
-      "Yalova medikal estetik",
-      "Yalova GETAT",
-      "Yalova hacamat",
-      "Yalova botoks",
-      ...Object.values(serviceCategories),
-    ],
     founder: { "@id": schemaIds.physician },
     knowsAbout: [
       "Yalova medikal estetik",
@@ -171,6 +164,8 @@ export function generateOrganizationSchema(): JsonLdNode {
       "Yalova hacamat",
       "Yalova akupunktur",
       "Yalova botulinum toksini uygulaması",
+      "Yalova botoks",
+      ...Object.values(serviceCategories),
     ],
   };
 }
