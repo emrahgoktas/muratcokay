@@ -71,10 +71,10 @@ const hubFaqs = [
 export function generateMetadata(): Metadata {
   return withSocialMeta({
     title: {
-      absolute: "Yalova GETAT Rehberi: Hacamat, Akupunktur, Ozon | Uzm. Dr. Çokay",
+      absolute: "Yalova GETAT: Hacamat, Akupunktur, Ozon",
     },
     description:
-      "Yalova Merkez'de hacamat, akupunktur, ozon, tıbbi sülük ve fibromiyalji desteği hakkında GETAT bilgilendirme. Hekim değerlendirmesi esastır; tanı veya sonuç vaadi yoktur.",
+      "Yalova'da hacamat, akupunktur, ozon ve tıbbi sülük hakkında GETAT bilgilendirme. Hekim değerlendirmesi esastır; sonuç vaadi yoktur.",
     path: "/getat",
   });
 }

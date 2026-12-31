@@ -67,7 +67,7 @@ const termal = {
 export const clusters: ClusterContent[] = [
   sayfa({
     slug: "botulinum-toksini-etkisi-ne-kadar-surer",
-    metaTitle: "Botulinum Toksininde Süre",
+    metaTitle: "Botulinum Toksininde Etki Süresi",
     title: "Botulinum Toksini Uygulamasının Etkisi Ne Kadar Sürer?",
     description:
       "Botulinum toksini uygulamasının etkisi geçicidir ve kişiden kişiye değişir. Süre vaadi yoktur; değerlendirme hekime aittir.",
@@ -188,7 +188,7 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "botulinum-toksini-sonrasi-dikkat",
-    metaTitle: "Botulinum Sonrası Dikkat",
+    metaTitle: "Botulinum Sonrası Dikkat Edilecekler",
     title: "Botulinum Toksini Uygulaması Sonrası Nelere Dikkat Edilir?",
     description:
       "Botulinum toksini uygulaması sonrası ovuşturma, spor ve erken ayna kararı hakkında genel bilgi. Kişisel talimat hekimden gelir.",
@@ -307,7 +307,7 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "dolgu-sonrasi-nelere-dikkat-edilir",
-    metaTitle: "Dolgu Sonrası Nelere Bakılır",
+    metaTitle: "Dolgu Sonrası Nelere Dikkat Edilir?",
     title: "Dolgu Uygulaması Sonrası Nelere Dikkat Edilir?",
     description:
       "Dolgu sonrası şişlik, morarma ve nadir damarsal uyarı bulguları. Acil işaretler beklenmeden bildirilir. Sonuç vaadi yoktur.",
@@ -424,7 +424,7 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "dolgu-kimlere-uygulanmaz",
-    metaTitle: "Dolgu Kimlere Uygulanmaz",
+    metaTitle: "Dolgu Kimlere Uygulanmaz? | Yalova",
     title: "Dolgu Uygulaması Kimlere Uygulanmaz?",
     description:
       "Dolgu; aktif enfeksiyon, ağır alerji, kanama eğilimi ve gebelikte rutin bir seçenek değildir. Uygunluk muayene ile belirlenir.",

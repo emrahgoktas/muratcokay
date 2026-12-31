@@ -63,7 +63,7 @@ const ortak = {
 export const clusters: ClusterContent[] = [
   sayfa({
     slug: "cilt-alti-lazer-sonrasi",
-    metaTitle: "Cilt Altı Lazer Sonrası",
+    metaTitle: "Cilt Altı Lazer Sonrası Bakım | Yalova",
     title: "Cilt Altı Lazer Uygulaması Sonrası Nelere Dikkat Edilir?",
     description:
       "Cilt altı lazer, yüzeysel lazerden farklıdır. Sonrası şişlik, ısı ve güneş konuşulur. Cihaz markası tanıtılmaz.",
@@ -236,7 +236,7 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "lazer-sonrasi-gunes",
-    metaTitle: "Lazer Sonrası Güneş",
+    metaTitle: "Lazer Sonrası Güneş Koruma | Yalova",
     title: "Lazer Uygulaması Sonrası Güneşten Nasıl Korunulur?",
     description:
       "Lazer sonrası güneş leke riskini artırabilir. Koruma; gölge, şapka ve hekimin önerdiği ürünle konuşulur.",

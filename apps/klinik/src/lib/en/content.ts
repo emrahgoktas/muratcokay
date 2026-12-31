@@ -41,9 +41,9 @@ export const enSite = {
     ],
   },
   home: {
-    title: "Physician information in English — Yalova, Turkey",
+    title: "Physician info in English | Yalova Clinic",
     description:
-      "Calm, physician-authored informational pages about medical aesthetics and GETAT topics at Specialist Dr. Yaşar Murat Çokay’s clinic in Yalova City Center. Not a promotional or medical-tourism offer.",
+      "Informational pages on medical aesthetics and GETAT at Specialist Dr. Çokay’s Yalova clinic. Not a promotional offer.",
     intro: [
       "This English section summarizes selected topics discussed at the clinic of Specialist Dr. Yaşar Murat Çokay in Yalova City Center, Turkey. It is written for readers who prefer English and need factual orientation before an in-person visit.",
       "International health tourism authorization status is not claimed on these pages. There are no commercial figures, offers, or outcome promises. Suitability for any application is decided only after face-to-face physician evaluation.",

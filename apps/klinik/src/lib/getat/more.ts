@@ -20,7 +20,7 @@ export const getatMore: readonly GetatArticle[] = [
   {
     slug: "ozon-kimlere-uygulanmaz",
     title: "Ozon Uygulaması Kimlere Uygulanmaz?",
-    metaTitle: "Ozon Uygulaması Kimlere Uygulanmaz",
+    metaTitle: "Ozon Uygulaması Kimlere Uygulanmaz? | Yalova",
     description:
       "Ozon uygulaması G6PD eksikliği, erken gebelik ve bazı kan tablolarında sınırlanır. Doz ve evde yöntem anlatılmaz.",
     updated,
@@ -108,7 +108,7 @@ export const getatMore: readonly GetatArticle[] = [
   {
     slug: "ozon-uygulama-yollari",
     title: "Ozon Uygulama Yolları Birbirinin Yerine Geçer mi?",
-    metaTitle: "Ozon Uygulama Yolları",
+    metaTitle: "Ozon Uygulama Yolları Nelerdir? | Yalova",
     description:
       "Majör otohemoterapi, yerel uygulama ve yağ aynı işlem değildir. Yollar birbirinin yerine konmaz. Doz anlatılmaz.",
     updated,

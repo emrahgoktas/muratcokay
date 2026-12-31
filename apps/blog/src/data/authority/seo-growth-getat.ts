@@ -82,7 +82,7 @@ function sayfa(input: Omit<ClusterContent, "lastUpdated">): ClusterContent {
 export const clusters: ClusterContent[] = [
   sayfa({
     slug: "hacamat-oncesi-hazirlik",
-    metaTitle: "Hacamat Öncesi Hazırlık",
+    metaTitle: "Hacamat Öncesi Hazırlık Rehberi | Yalova",
     title: "Hacamat Öncesi Hazırlık: Beslenme, İlaç Bildirimi ve Hekim Değerlendirmesi",
     pillarSlug: "getat",
     category: "getat",
@@ -218,7 +218,7 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "hacamat-kimlere-uygulanmaz",
-    metaTitle: "Hacamat Kimlere Uygulanmaz?",
+    metaTitle: "Hacamat Kimlere Uygulanmaz? | Yalova",
     title: "Hacamat Kimlere Uygulanmaz? Tıbbi Dışlama Ölçütleri ve Güvenlik",
     pillarSlug: "getat",
     category: "getat",
@@ -355,7 +355,7 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "tibbi-kupa-getat-yonetmeligi",
-    metaTitle: "Tıbbi Kupa ve GETAT Çerçevesi",
+    metaTitle: "Tıbbi Kupa ve GETAT Çerçevesi | Yalova",
     title: "Tıbbi Kupa ve Hacamat: GETAT Yönetmeliği ile Hekim Kontrolü",
     pillarSlug: "getat",
     category: "getat",
@@ -489,7 +489,7 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "akupunktur-seans-sureci",
-    metaTitle: "Akupunktur Seans Süreci",
+    metaTitle: "Akupunktur Seans Süreci Nasıl İşler?",
     title: "Akupunktur Seans Süreci: İlk Muayene, Sıklık ve Genel Beklentiler",
     pillarSlug: "getat",
     category: "getat",
@@ -628,7 +628,7 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "ozon-tedavisi-uygulama-yontemleri",
-    metaTitle: "Ozon Uygulama Yöntemleri",
+    metaTitle: "Ozon Uygulama Yöntemleri Nelerdir?",
     title: "Ozon Tedavisinde Uygulama Yöntemleri ve Hekim Değerlendirmesi",
     pillarSlug: "getat",
     category: "getat",

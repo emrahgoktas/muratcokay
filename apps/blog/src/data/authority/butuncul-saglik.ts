@@ -244,6 +244,7 @@ export const clusters = [
   }),
   createCluster({
     slug: "kronik-yorgunluk-nedenleri-yonetimi",
+    metaTitle: "Kronik Yorgunluk: Nedenleri ve Yönetim",
     title: "Kronik Yorgunluk Sendromu: Nedenleri ve Yönetimi",
     pillarSlug: "butuncul-saglik",
     category: "butuncul-saglik",
@@ -341,6 +342,7 @@ export const clusters = [
   }),
   createCluster({
     slug: "bel-fitiklarinda-tamamlayici-tip",
+    metaTitle: "Bel Fıtığında Tamamlayıcı Tıp | Yalova",
     title: "Bel Fıtıklarında Tamamlayıcı Tıp Yaklaşımları",
     pillarSlug: "butuncul-saglik",
     category: "butuncul-saglik",

@@ -3,6 +3,10 @@ dist/
 # generated types
 .astro/
 
+# generated Accept: text/markdown homepage for Vercel rewrites
+public/index.md
+
+
 # dependencies
 node_modules/
 

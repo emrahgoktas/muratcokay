@@ -8,7 +8,7 @@
   "scripts": {
     "dev": "astro dev",
     "generate:og": "tsx scripts/generate-og.mjs",
-    "prebuild": "tsx scripts/generate-og.mjs",
+    "prebuild": "tsx scripts/generate-og.mjs && tsx scripts/write-home-markdown.mjs",
     "lint": "astro check",
     "build": "astro build",
     "preview": "astro preview",

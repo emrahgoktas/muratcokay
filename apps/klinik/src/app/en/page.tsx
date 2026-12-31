@@ -12,12 +12,12 @@ import { enTreatmentPath, enTreatments } from "@/lib/en/treatments";
 export function generateMetadata(): Metadata {
   return withEnSocialMeta({
     title: {
-      absolute: `${enSite.home.title} | ${enSite.brand.name}`,
+      absolute: enSite.home.title,
     },
     description: enSite.home.description,
     path: "/en",
     trPath: "/",
-    imageTitle: enSite.brand.name,
+    imageTitle: enSite.home.title,
   });
 }
 

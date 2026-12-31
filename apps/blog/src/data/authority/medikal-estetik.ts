@@ -443,6 +443,7 @@ export const clusters = [
   }),
   createCluster({
     slug: "yuz-lekeleri-matlik-bilimsel-yaklasimlar",
+    metaTitle: "Yüz Lekeleri ve Matlık Yaklaşımları",
     title: "Yüz Lekeleri ve Matlık: Bilimsel Yaklaşımlar",
     pillarSlug: "medikal-estetik",
     category: "estetik",

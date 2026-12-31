@@ -10,15 +10,16 @@ import { clinicAddress, siteContent } from "@/lib/content";
 import { withSocialMeta } from "@/lib/seo/metadata";
 import { hazirlikPageGraph } from "@/lib/seo/schema";
 
-const pageTitle = "Muayene Öncesi Hazırlık ve Randevu Bilgilendirmesi";
+const pageTitle = "Muayene Öncesi Hazırlık | Yalova Klinik";
 const pageDescription =
-  "Yalova Merkez'deki klinik ziyareti öncesi sakin bir hazırlık akışı: ilgi alanı, ziyaretçi durumu ve tercih edilen zaman seçerek kibar bir randevu / bilgi mesajı oluşturun. Tanı veya sonuç vaadi yoktur.";
+  "Klinik ziyareti öncesi hazırlık: ilgi alanı ve tercih edilen zamanla bilgi mesajı oluşturun. Tanı veya sonuç vaadi yoktur.";
 
 export function generateMetadata(): Metadata {
   return withSocialMeta({
-    title: pageTitle,
+    title: { absolute: pageTitle },
     description: pageDescription,
     path: "/hazirlik",
+    imageTitle: pageTitle,
   });
 }
 
