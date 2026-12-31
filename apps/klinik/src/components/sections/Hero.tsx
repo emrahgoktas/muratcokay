@@ -29,6 +29,12 @@ export function Hero() {
           <p className="mt-6 max-w-lg text-base leading-7 text-mutedText sm:text-lg">
             {hero.description}
           </p>
+          <p className="mt-3 max-w-lg text-sm leading-6 text-mutedText sm:text-base">
+            <Link href="/hizmetler/ozon-tedavisi" className="font-semibold text-primary underline underline-offset-4 hover:text-secondary">Ozon tedavisi</Link>
+            {" tıbbi ozon kullanılarak, "}
+            <Link href="/hizmetler/akupunktur" className="font-semibold text-primary underline underline-offset-4 hover:text-secondary">akupunktur</Link>
+            {" ise belirli noktalara ince iğneler yerleştirilerek uygulanır. İkisi de tamamlayıcı yöntemlerdir; uygunluğu hekim muayenesi belirler."}
+          </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link
               href={siteContent.actions.appointmentHref}
