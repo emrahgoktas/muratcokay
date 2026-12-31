@@ -123,6 +123,12 @@ export function Footer() {
             {siteContent.navigation[3].label}
           </Link>
           <Link
+            href="/gizlilik"
+            className="mt-2 block text-sm text-mutedText hover:text-primary"
+          >
+            KVKK / Gizlilik
+          </Link>
+          <Link
             href="/en"
             hrefLang="en"
             lang="en"

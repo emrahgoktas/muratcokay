@@ -68,4 +68,25 @@ export function schemaIds(siteUrl: string) {
   };
 }
 
+/** schema.org ContactPoint — müşteri hizmeti ve randevu. */
+export function contactPoints() {
+  const telephone = contact.phone.href.replace("tel:", "");
+  return [
+    {
+      "@type": "ContactPoint",
+      contactType: "customer service",
+      telephone,
+      areaServed: "TR",
+      availableLanguage: "tr",
+    },
+    {
+      "@type": "ContactPoint",
+      contactType: "randevu",
+      telephone,
+      areaServed: "TR",
+      availableLanguage: "tr",
+    },
+  ];
+}
+
 export { sites };

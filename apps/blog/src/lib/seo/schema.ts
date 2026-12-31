@@ -101,6 +101,7 @@ export function generatePersonSchema(): JsonLdNode {
 }
 
 export function generateOrganizationSchema(): JsonLdNode {
+  const telephone = site.contact.phone.href.replace("tel:", "");
   return {
     "@type": "Organization",
     "@id": schemaIds.organization,
@@ -120,6 +121,22 @@ export function generateOrganizationSchema(): JsonLdNode {
     founder: { "@id": schemaIds.physician },
     telephone: site.contact.phone.display,
     email: site.contact.email.display,
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        contactType: "customer service",
+        telephone,
+        areaServed: "TR",
+        availableLanguage: "tr",
+      },
+      {
+        "@type": "ContactPoint",
+        contactType: "randevu",
+        telephone,
+        areaServed: "TR",
+        availableLanguage: "tr",
+      },
+    ],
     knowsAbout: [
       "Yalova medikal estetik",
       "Yalova bütüncül sağlık",

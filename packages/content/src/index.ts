@@ -16,3 +16,5 @@ export {
   nisHomeMarkdown,
 } from "./geo-markdown";
 export { contact, doctor, legalNotice, sites } from "./identity";
+export { privacyPolicy } from "./privacy";
+export type { PrivacySection } from "./privacy";

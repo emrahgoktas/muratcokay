@@ -18,6 +18,10 @@ export function lastmodForPath(pathname: string) {
     return clusters.find((cluster) => cluster.slug === parts[1])?.lastUpdated;
   }
 
+  if (parts[0] === "gizlilik") {
+    return "2026-12-31";
+  }
+
   if (
     parts.length === 0 ||
     parts[0] === "rehberler" ||
@@ -44,6 +48,7 @@ export function sitemapPriority(pathname: string) {
   ) {
     return 0.7;
   }
+  if (parts[0] === "gizlilik") return 0.3;
 
   return 0.5;
 }

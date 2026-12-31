@@ -1,0 +1,52 @@
+---
+import { privacyPolicy } from "@muratcokay/content";
+
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import CrossSiteLink from "../../components/CrossSiteLink.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { site } from "../../data/site";
+---
+
+<BaseLayout
+  title={privacyPolicy.seo.title}
+  description={privacyPolicy.seo.description}
+  canonicalPath="/gizlilik/"
+  exactTitle={false}
+>
+  <main>
+    <header class="article-header">
+      <div class="container">
+        <Breadcrumb
+          items={[
+            { name: "Ana Sayfa", path: "/" },
+            { name: privacyPolicy.title, path: "/gizlilik/" },
+          ]}
+        />
+        <p class="kicker">Yasal bilgilendirme</p>
+        <h1>{privacyPolicy.title}</h1>
+        <p>Son güncelleme: {privacyPolicy.updatedAtDisplay}</p>
+        <p>{privacyPolicy.intro}</p>
+      </div>
+    </header>
+
+    <article class="article">
+      {
+        privacyPolicy.sections.map((section) => (
+          <section aria-labelledby={section.id}>
+            <h2 id={section.id}>{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+          </section>
+        ))
+      }
+      <p>
+        Klinik başvuru:{" "}
+        <CrossSiteLink
+          href={`${site.sites.klinik}/iletisim`}
+          label="uzmdrmuratcokay.com.tr/iletisim"
+        />
+      </p>
+    </article>
+  </main>
+</BaseLayout>

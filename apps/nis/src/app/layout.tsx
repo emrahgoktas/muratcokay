@@ -33,6 +33,11 @@ const navigation = [
   { label: "İletişim", href: "/#iletisim" },
 ] as const;
 
+const footerLinks = [
+  ...navigation,
+  { label: "KVKK / Gizlilik", href: "/gizlilik/" },
+] as const;
+
 export const metadata: Metadata = {
   metadataBase: new URL(sites.nis),
   title: {
@@ -93,7 +98,7 @@ export default function RootLayout({
         <div className="page-enter">{children}</div>
         <Footer
           description={siteContent.site.description}
-          extraLinks={navigation}
+          extraLinks={footerLinks}
         />
         <StickyCta />
         <RevealObserver />

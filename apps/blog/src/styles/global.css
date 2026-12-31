@@ -671,6 +671,19 @@ a {
   line-height: 1.85;
 }
 
+.article h2 {
+  margin: 2.25rem 0 0.85rem;
+  color: var(--primary);
+  font-family: var(--serif);
+  font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.article section:first-of-type h2 {
+  margin-top: 0;
+}
+
 .author-box,
 .prepared-by,
 .cross-site-cta {
