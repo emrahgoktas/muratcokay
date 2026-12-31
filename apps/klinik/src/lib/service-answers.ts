@@ -41,7 +41,7 @@ export const serviceAnswerLead: Record<ServiceSlug, string> = {
   "suluk-tedavisi":
     "Tıbbi sülük uygulaması, kaynağı belli sülükle ve hijyen koşullarında konuşulan bir GETAT başlığıdır. Her dolaşım yakınması için uygun değildir. Kanama riski önce ele alınır. Bu sayfa süreci anlatır, sonuç bildirmez.",
   akupunktur:
-    "Akupunktur, belirli noktalara ince iğnelerle uygulanan ve mevcut sağlık planına eşlik edebilen bir geleneksel ve tamamlayıcı tıp yöntemidir. Her yakınmada ilk adım değildir. Seans sayısı sabitleştirilmez; yanıt ve tahammül izlenerek konuşulur. Uygunluk hekim değerlendirmesiyle belirlenir; bu metin genel bilgilendirmedir ve sonuç vaadi içermez.",
+    "Akupunktur, vücuttaki belirli noktalara ince iğneler yerleştirilerek uygulanan geleneksel ve tamamlayıcı bir tıp yöntemidir. Seans öncesinde hekim hastanın öyküsünü, kullandığı ilaçları ve mevcut takibini değerlendirir. Seans sayısı ve görülen etki kişiden kişiye değişir; herkes için uygun olmayabilir.",
   "ozon-tedavisi":
-    "Ozon tedavisi, tıbbi ozonun hekim denetiminde ve seçilen uygulama yoluyla konuşulduğu bir geleneksel ve tamamlayıcı tıp yaklaşımıdır. Farklı yollar aynı risk ve uygunluk profiline sahip değildir. Ev tipi kullanım bu bilgilendirmenin konusu değildir. Uygunluk sağlık geçmişine göre değişir; sonuç vaadi yoktur.",
+    "Ozon tedavisi, tıbbi ozonun hekim tarafından belirli yöntemlerle uygulandığı geleneksel ve tamamlayıcı bir tıp yaklaşımıdır. Uygulamadan önce hekim sağlık geçmişini ve kullanılan ilaçları değerlendirir; yöntem, olası yan etkiler ve kişiye uygunluk buna göre belirlenir. Herkes için uygun değildir ve standart tedavilerin yerine geçmez.",
 };

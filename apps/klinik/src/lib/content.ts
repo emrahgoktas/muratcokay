@@ -1280,15 +1280,15 @@ export const serviceDocumentTitles: Partial<
   },
   "ozon-tedavisi": {
     title: "Ozon Tedavisi Nedir?",
-    metaTitle: "Ozon Tedavisi Yalova: Nasıl Uygulanır, Kimlere Uygundur?",
+    metaTitle: "Ozon Tedavisi Nedir? Yöntemler ve Riskler | Yalova",
     description:
-      "Ozon tedavisi nedir, hangi yöntemlerle uygulanır, kimlere uygulanmaz? GETAT kapsamında Yalova Merkez'de hekim değerlendirmesi ve sık sorulan sorular.",
+      "Ozon tedavisi, tıbbi ozonla gerçekleştirilen tamamlayıcı bir uygulamadır. Yöntemler, olası yan etkiler ve kimlere uygulanmadığı hakkında bilgilere bakın.",
   },
   akupunktur: {
     title: "Akupunktur Nedir?",
-    metaTitle: "Akupunktur Yalova: Nasıl Yapılır, Seans Süreci ve SSS",
+    metaTitle: "Akupunktur Nedir? Seans Süreci ve Riskler | Yalova",
     description:
-      "Akupunktur nedir, bir seans nasıl ilerler, kimler için uygun değildir? GETAT kapsamında Yalova Merkez'de hekim değerlendirmesi ve sık sorulan sorular.",
+      "Akupunktur, belirli noktalara ince iğnelerle uygulanan tamamlayıcı bir yöntemdir. Seans süreci, etkinin süresi ve uygunluk değerlendirmesi hakkında bilgi.",
   },
   hacamat: {
     title: "Hacamat Nedir?",
@@ -1413,9 +1413,9 @@ export const siteContent = {
   pages: {
     home: {
       seo: {
-        title: "Yalova Medikal Estetik ve GETAT | Uzm. Dr. Yaşar Murat Çokay",
+        title: "Ozon Tedavisi, Akupunktur ve Hacamat | Yalova Dr. Çokay",
         description:
-          "Uzm. Dr. Yaşar Murat Çokay'ın Yalova Merkez muayenehanesi: botoks, dolgu, hacamat, akupunktur ve ozon hakkında hekim bilgilendirmesi. Randevu ve ulaşım.",
+          "Ozon tedavisi ve akupunktur nedir, nasıl uygulanır? Yalova Merkez'de Dr. Yaşar Murat Çokay; hacamat ve medikal estetik hakkında hekim bilgilendirmesi.",
       },
       hero: {
         eyebrow: "Uzm. Dr. Yaşar Murat Çokay",
