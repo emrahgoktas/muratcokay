@@ -59,13 +59,18 @@ export async function generateMetadata({
     });
   }
 
+  const locationTitle =
+    location.slug === "istanbul-feribot"
+      ? "İstanbul Feribot ile Yalova Klinik Ulaşım"
+      : `${location.name}: Klinik Ulaşım | Yalova`;
+
   return withSocialMeta({
     title: {
-      absolute: `${location.name} Medikal Estetik ve Bütüncül Sağlık | ${siteContent.brand.name}`,
+      absolute: locationTitle,
     },
-    description: `${location.fromName} Yalova Merkez'deki kliniğimize ulaşım. Botulinum toksini, dolgu, hacamat, akupunktur ve bütüncül sağlık hizmetleri.`,
+    description: `${location.fromName} Yalova Merkez kliniğine ulaşım. Botoks, dolgu, hacamat ve akupunktur hakkında bilgilendirme.`,
     path: `/bolgeler/${location.slug}`,
-    imageTitle: `${location.name} | Yalova Sağlık`,
+    imageTitle: `${location.name} | Yalova`,
   });
 }
 

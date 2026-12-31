@@ -29,7 +29,7 @@ export function arPageMetadata({
 
   return {
     title: {
-      absolute: `${title} | ${arPhysician.nameTr} | Yalova`,
+      absolute: `${title} | Yalova`,
     },
     description,
     alternates: {

@@ -36,9 +36,9 @@ export const enTreatments: readonly EnTreatment[] = [
     slug: "botox",
     category: "medical-aesthetics",
     title: "Botulinum Toxin (Botox) Evaluation & Information",
-    metaTitle: "Botulinum Toxin Information | Yalova | Specialist Dr. Yaşar Murat Çokay",
+    metaTitle: "Botulinum Toxin Info | Yalova Clinic",
     description:
-      "Neutral information on botulinum toxin evaluation at Specialist Dr. Yaşar Murat Çokay’s Yalova clinic. For general information only; suitability is assessed in person.",
+      "Botulinum toxin evaluation info at the Yalova clinic. General information only; suitability is assessed in person.",
     overview: [
       "Botulinum toxin type A is a prescription medicine used in selected facial muscles to temporarily reduce contraction intensity. Licensed dermatologic uses commonly discussed in public summaries include lines between the eyebrows, crow’s feet, and, in some settings, axillary hyperhidrosis.",
       "Effect duration in published summaries is often described as roughly three to four months, with individual variation. This page does not set a personal plan, dose, or expected appearance.",
@@ -111,7 +111,7 @@ export const enTreatments: readonly EnTreatment[] = [
     slug: "dermal-fillers",
     category: "medical-aesthetics",
     title: "Hyaluronic Acid Dermal Fillers Information",
-    metaTitle: "Dermal Fillers Information | Yalova | Specialist Dr. Yaşar Murat Çokay",
+    metaTitle: "Dermal Fillers Info | Yalova Clinic",
     description:
       "Informational overview of hyaluronic acid dermal filler evaluation in Yalova. General information only; not a diagnosis or outcome promise.",
     overview: [
@@ -186,7 +186,7 @@ export const enTreatments: readonly EnTreatment[] = [
     slug: "mesotherapy",
     category: "medical-aesthetics",
     title: "Mesotherapy & Skin Rejuvenation Information",
-    metaTitle: "Mesotherapy Information | Yalova | Specialist Dr. Yaşar Murat Çokay",
+    metaTitle: "Mesotherapy Info | Yalova Clinic",
     description:
       "General information on mesotherapy evaluation for skin-related concerns in Yalova. Suitability is determined by the physician in person.",
     overview: [
@@ -261,7 +261,7 @@ export const enTreatments: readonly EnTreatment[] = [
     slug: "prp",
     category: "medical-aesthetics",
     title: "Face & Hair PRP Application Information",
-    metaTitle: "PRP Information | Yalova | Specialist Dr. Yaşar Murat Çokay",
+    metaTitle: "PRP Information | Yalova Clinic",
     description:
       "Informational page on platelet-rich plasma (PRP) discussion for face and scalp at the Yalova clinic. General information only.",
     overview: [
@@ -336,8 +336,7 @@ export const enTreatments: readonly EnTreatment[] = [
     slug: "non-surgical-facial-rejuvenation",
     category: "medical-aesthetics",
     title: "Non-Surgical Facial Rejuvenation (Liquid Facelift) Information",
-    metaTitle:
-      "Non-Surgical Facial Rejuvenation Information | Yalova | Specialist Dr. Yaşar Murat Çokay",
+    metaTitle: "Non-Surgical Facial Rejuvenation | Yalova",
     description:
       "Neutral information on non-surgical facial rejuvenation concepts discussed in Yalova. Not a surgical alternative claim or promised result.",
     overview: [
@@ -412,7 +411,7 @@ export const enTreatments: readonly EnTreatment[] = [
     slug: "ozone-therapy",
     category: "getat",
     title: "Medical Ozone Therapy Information",
-    metaTitle: "Medical Ozone Therapy Information | Yalova | Specialist Dr. Yaşar Murat Çokay",
+    metaTitle: "Medical Ozone Therapy Info | Yalova",
     description:
       "Informational overview of medical ozone therapy evaluation under physician supervision in Yalova. Not a promotional health-tourism offer.",
     overview: [
@@ -487,7 +486,7 @@ export const enTreatments: readonly EnTreatment[] = [
     slug: "medical-cupping-hijama",
     category: "getat",
     title: "Medical Cupping (Hijama) under Physician Supervision",
-    metaTitle: "Medical Cupping (Hijama) Information | Yalova | Specialist Dr. Yaşar Murat Çokay",
+    metaTitle: "Medical Cupping (Hijama) Info | Yalova",
     description:
       "Physician-supervised medical cupping (hijama) information in Yalova. General orientation only; suitability is assessed in person.",
     overview: [
@@ -562,7 +561,7 @@ export const enTreatments: readonly EnTreatment[] = [
     slug: "acupuncture",
     category: "getat",
     title: "Medical Acupuncture Information",
-    metaTitle: "Medical Acupuncture Information | Yalova | Specialist Dr. Yaşar Murat Çokay",
+    metaTitle: "Medical Acupuncture Info | Yalova",
     description:
       "Informational page on medical acupuncture evaluation in Yalova. Complementary discussion only; not a diagnosis or promised result.",
     overview: [

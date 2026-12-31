@@ -14,7 +14,7 @@ export const privacyPolicy = {
   seo: {
     title: "KVKK ve Gizlilik Politikası",
     description:
-      "6698 sayılı KVKK kapsamında kişisel verilerin işlenmesi, saklanması, aktarımı ve ilgili kişi hakları. Uzm. Dr. Yaşar Murat Çokay muayenehanesi bilgilendirmesi.",
+      "Kişisel verilerin KVKK kapsamında işlenmesi, saklanması ve haklarınız. Uzm. Dr. Yaşar Murat Çokay muayenehanesi bilgilendirmesi.",
   },
   intro:
     "Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında genel bilgilendirme amaçlıdır. Tıbbi tavsiye, tanı veya sonuç vaadi içermez.",

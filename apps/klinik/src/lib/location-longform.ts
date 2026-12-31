@@ -18,7 +18,7 @@ export const locationLongform: Record<string, LocationLongform> = {
   esenkoy: {
     slug: "esenkoy",
     h1: "Esenköy'den Yalova Merkez'e Nasıl Gidilir?",
-    metaTitle: "Esenköy'den Merkeze Ulaşım",
+    metaTitle: "Esenköy'den Yalova Merkeze Ulaşım",
     description:
       "Esenköy, Çınarcık'a bağlı bir beldedir. Minibüs saatleri ve yaz nüfusu randevu saatini değiştirir. Tıbbi uygunluk bu sayfada yoktur.",
     updated,
@@ -99,7 +99,7 @@ export const locationLongform: Record<string, LocationLongform> = {
   koru: {
     slug: "koru",
     h1: "Koru Beldesinden Yalova Merkez'e Yol Nasıl Planlanır?",
-    metaTitle: "Koru'dan Merkeze Yol",
+    metaTitle: "Koru'dan Yalova Merkeze Yol Planı",
     description:
       "Koru, Çınarcık'ın sahil beldesidir. Belediye 13 km yazar. Yaz plaj trafiği randevu saatini değiştirir. Uygunluk ilanı yoktur.",
     updated,
@@ -181,7 +181,7 @@ export const locationLongform: Record<string, LocationLongform> = {
   kaytazdere: {
     slug: "kaytazdere",
     h1: "Kaytazdere'den Yalova Merkez'e Yol ve Vardiya Nasıl Planlanır?",
-    metaTitle: "Kaytazdere Yol Planı",
+    metaTitle: "Kaytazdere'den Yalova Klinik Yolu",
     description:
       "Kaytazdere, Altınova'da devlet yolu üzerindedir. Vardiya çıkışı ve Hat 700 saati randevuyu değiştirir. Tersane aynı sokak değildir.",
     updated,
@@ -262,7 +262,7 @@ export const locationLongform: Record<string, LocationLongform> = {
   gokcedere: {
     slug: "gokcedere",
     h1: "Gökçedere'den Yalova Merkez'e Termal Yolu Nasıl İşler?",
-    metaTitle: "Gökçedere Termal Yolu",
+    metaTitle: "Gökçedere'den Yalova Klinik Yolu",
     description:
       "Gökçedere, Termal ilçe merkezinin mahallesidir. Kaplıca tesisleri ayrı bölgedir. Ortak yol, sezon trafiğiyle randevuyu değiştirir.",
     updated,

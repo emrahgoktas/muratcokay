@@ -34,7 +34,7 @@ import { PriorityAuthority } from "@/components/seo/PriorityAuthority";
 import { ServiceClinicMedia } from "@/components/sections/ServiceClinicMedia";
 import { RelatedContent } from "@/components/seo/RelatedContent";
 import { ScientificSources } from "@/components/seo/ScientificSources";
-import { doctor, sites } from "@muratcokay/content";
+import { sites } from "@muratcokay/content";
 import { targetH1 } from "@muratcokay/seo/target-h1";
 import { CrossSiteLink } from "@muratcokay/ui";
 
@@ -81,7 +81,7 @@ export async function generateMetadata({
   const documentCopy = serviceDocumentTitles[service.slug];
   const titleCore = documentCopy?.title ?? service.baslik;
   const documentTitle =
-    documentCopy?.metaTitle ?? `${titleCore} | Yalova | ${doctor.name}`;
+    documentCopy?.metaTitle ?? `${titleCore} | Yalova`;
 
   return withSocialMeta({
     title: {

@@ -36,7 +36,7 @@ function sayfa(
 export const clusters: ClusterContent[] = [
   sayfa({
     slug: "sivi-yuz-germe-kimlere-uygulanmaz",
-    metaTitle: "Sıvı Yüz Germe Sınırları",
+    metaTitle: "Sıvı Yüz Germe Kimlere Uygulanmaz?",
     title: "Sıvı Yüz Germe Kimlere Uygulanmaz?",
     description:
       "Sıvı yüz germe cerrahi germe değildir. Enfeksiyon, alerji ve cerrahi deri fazlasında uygulanmaz. Hacim vaadi yoktur.",
@@ -122,7 +122,7 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "leke-uygulamasi-sonrasi",
-    metaTitle: "Leke Uygulaması Sonrası",
+    metaTitle: "Leke Uygulaması Sonrası Dikkat | Yalova",
     title: "Leke Görünümüne Yönelik Uygulama Sonrası Nelere Dikkat Edilir?",
     description:
       "Leke uygulaması sonrası güneş ve kabuk bakımı belirleyicidir. Melazma yineleyebilir. Silinme vaadi yoktur.",

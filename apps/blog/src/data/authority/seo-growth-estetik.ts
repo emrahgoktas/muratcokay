@@ -99,10 +99,10 @@ function sayfa(
 export const clusters: ClusterContent[] = [
   sayfa({
     slug: "botulinum-toksini-oncesi-ve-sonrasi",
-    metaTitle: "Botulinum Öncesi ve Sonrası",
+    metaTitle: "Botulinum Öncesi ve Sonrası: Hazırlık",
     title: "Botulinum Toksini Uygulaması Öncesi ve Sonrası Nelere Dikkat Edilir?",
     description:
-      "Botulinum toksini uygulamasında hazırlık, ilaç listesi ve sonrası bakım birlikte konuşulur. Kişisel talimat hekimden gelir. Bu metin genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez.",
+      "Botulinum toksini öncesi hazırlık ve sonrası bakım birlikte konuşulur. Kişisel talimat hekimden gelir; tanı veya sonuç vaadi yoktur.",
     keywords: [
       "botulinum toksini öncesi",
       "botulinum toksini sonrası dikkat",
@@ -232,10 +232,10 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "hyaluronik-asit-dolgu-mezoterapi-farki",
-    metaTitle: "Dolgu ve Mezoterapi Farkı",
+    metaTitle: "Dolgu ve Mezoterapi Farkı Nedir? | Yalova",
     title: "Hyaluronik Asit Dolgu ile Mezoterapi Arasındaki Fark Nedir?",
     description:
-      "Hyaluronik asit dolgu hacim ve kontura, mezoterapi ise cilt kalitesi veya saç desteğine yönelik ayrı yaklaşımlardır. Hekim değerlendirmesinde nelere bakıldığı anlatılır. Bu metin genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez.",
+      "Hyaluronik asit dolgu ile mezoterapi farklı yaklaşımlardır. Hekim değerlendirmesinde nelere bakıldığı anlatılır; tanı veya sonuç vaadi yoktur.",
     keywords: [
       "hyaluronik asit dolgu mezoterapi farkı",
       "dolgu mu mezoterapi mi",
@@ -362,10 +362,10 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "yuz-sac-prp-hazirlik-seans",
-    metaTitle: "Yüz ve Saç PRP Hazırlık",
+    metaTitle: "Yüz ve Saç PRP: Hazırlık ve Seans",
     title: "Yüz ve Saç PRP Uygulamasında Hazırlık ve Seans Aralığı Nasıl Konuşulur?",
     description:
-      "Yüz ve saç PRP uygulamasında hazırlık, kan alma ve seans aralığı kişiye göre konuşulur. Sabit kür vaadi yoktur. Bu metin genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez.",
+      "Yüz ve saç PRP hazırlığı, kan alma ve seans aralığı kişiye göre konuşulur. Sabit kür veya sonuç vaadi yoktur.",
     keywords: [
       "yüz PRP hazırlık",
       "saç PRP seans aralığı",
@@ -492,7 +492,7 @@ export const clusters: ClusterContent[] = [
   }),
   sayfa({
     slug: "yalovada-medikal-estetik-getat-10-soru",
-    metaTitle: "Yalova Görüşmesi İçin 10 Soru",
+    metaTitle: "Yalova Klinik Görüşmesi İçin 10 Soru",
     title: "Yalova'da Medikal Estetik ve GETAT Görüşmesine Hazırlanırken Hangi 10 Soru Sorulabilir?",
     description:
       "Yalova'da medikal estetik ve GETAT görüşmesine hazırlanırken sorulabilecek 10 soru. Amaç bilgilendirilmiş onamdır. Bu metin genel bilgilendirme amaçlıdır; tanı veya sonuç vaadi içermez.",

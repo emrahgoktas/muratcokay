@@ -210,7 +210,37 @@ const serviceCatalogBase = [
   },
 ] as const;
 
+/**
+ * Per-service content revision dates (YYYY-MM-DD), aligned with the
+ * klinik sitemap lastmod for each `/hizmetler/{slug}` page. Prefer these
+ * over the shared `contentReviewDate` constant so review badges and
+ * JSON-LD dateModified track real copy changes.
+ */
+const serviceUpdatedAt: Record<(typeof serviceCatalogBase)[number]["slug"], string> = {
+  botoks: "2026-12-04",
+  dolgu: "2026-12-31",
+  "sivi-yuz-germe": "2026-12-04",
+  "yuzde-matlik-kirisiklik-leke-tedavisi": "2026-12-04",
+  "sac-dokulmesi-tedavisi": "2026-12-31",
+  mezoterapi: "2026-12-31",
+  "cilt-alti-subdermal-lazer": "2026-12-04",
+  lazer: "2026-12-04",
+  "ip-aski": "2026-12-04",
+  fibromiyalji: "2026-12-04",
+  "kilo-verme-destegi": "2026-12-04",
+  "kronik-yorgunluk-sendromu": "2026-12-04",
+  "bel-fitiklari-omurga-sagligi": "2026-12-04",
+  "diyabet-yonetimi-destegi": "2026-12-04",
+  "hipertansiyon-destegi": "2026-12-04",
+  "varis-tedavisi-destegi": "2026-12-04",
+  "hemoroid-tedavisi-destegi": "2026-12-04",
+  hacamat: "2026-12-04",
+  "suluk-tedavisi": "2026-12-31",
+  akupunktur: "2026-12-04",
+  "ozon-tedavisi": "2026-12-04",
+};
+
 export const serviceCatalog = serviceCatalogBase.map((service) => ({
   ...service,
-  sonGuncelleme: contentReviewDate,
+  sonGuncelleme: serviceUpdatedAt[service.slug] ?? contentReviewDate,
 }));

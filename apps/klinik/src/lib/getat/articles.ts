@@ -140,7 +140,7 @@ const getatBase: readonly GetatArticle[] = [
   {
     slug: "hacamat-sonrasi-dikkat",
     title: "Hacamat Sonrası Nelere Dikkat Edilir?",
-    metaTitle: "Hacamat Sonrası Dikkat",
+    metaTitle: "Hacamat Sonrası Dikkat Edilecekler | Yalova",
     description:
       "Hacamat sonrası iz, pansuman, duş ve yorgunluk kişiden kişiye değişir. Ateş veya yayılan kızarıklık beklenmeden bildirilir.",
     updated,
@@ -314,7 +314,7 @@ const getatBase: readonly GetatArticle[] = [
   {
     slug: "akupunktur-kimlere-uygulanmaz",
     title: "Akupunktur Kimlere Uygulanmaz?",
-    metaTitle: "Akupunktur Kimlere Uygulanmaz",
+    metaTitle: "Akupunktur Kimlere Uygulanmaz? | Yalova",
     description:
       "Akupunktur; enfeksiyon, kontrolsüz kanama ve acil tabloda ertelenir. Steril olmayan iğne ciddi risk taşır. Uygunluk muayeneye aittir.",
     updated,

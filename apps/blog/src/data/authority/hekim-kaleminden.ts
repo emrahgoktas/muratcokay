@@ -567,7 +567,7 @@ export const clusters: ClusterContent[] = [
 
   sayfa({
     slug: "ozon-tedavisi-en-sik-sorulan-7-soru-hekim-notlari",
-    metaTitle: "Ozon Tedavisi 7 Soru",
+    metaTitle: "Ozon Tedavisi: En Sık Sorulan 7 Soru",
     title: "Ozon Tedavisi Hakkında Yalova'da Bana En Sık Sorulan 7 Soru",
     pillarSlug: "getat",
     category: "getat",

@@ -1256,21 +1256,33 @@ export const serviceDocumentTitles: Partial<
   },
   dolgu: {
     title: "Dolgu ile Yüzde Hacimlendirme",
-    metaTitle: "Yalova Dolgu Uygulaması: Anatomi, Güvenlik ve SSS",
+    metaTitle: "Yalova Dolgu: Hyaluronik Asit Bilgilendirme",
     description:
-      "Yalova Merkez'de hyaluronik asit dolgu hakkında bilgilendirme: yüz anatomisi, hekim değerlendirmesi, kimlere uygulanmaz ve sık sorulan sorular. Tanı veya sonuç vaadi yoktur.",
+      "Yalova'da hyaluronik asit dolgu nedir? Anatomi, güvenlik, kimlere uygulanmaz ve muayene süreci. Hekim değerlendirmesi esastır.",
   },
   mezoterapi: {
     title: "Mezoterapi",
-    metaTitle: "Yalova Mezoterapi: Cilt ve Saç Destek Planı | SSS",
+    metaTitle: "Yalova Mezoterapi: Cilt ve Saç Bilgilendirme",
     description:
-      "Yalova Merkez'de mezoterapi nedir, cilt ve saçta nasıl değerlendirilir, kimler için uygun olmayabilir? Hekim değerlendirmesi ve SSS. Sonuç vaadi yoktur.",
+      "Mezoterapi nedir, cilt ve saçta nasıl değerlendirilir? Yalova'da hekim bilgilendirmesi, uygunluk ve SSS. Sonuç vaadi yoktur.",
+  },
+  "sac-dokulmesi-tedavisi": {
+    title: "Saç Dökülmesi Tedavisi",
+    metaTitle: "Yalova Saç Dökülmesi: Değerlendirme ve Destek",
+    description:
+      "Saç dökülmesi nedenleri ve destek yaklaşımları hakkında Yalova bilgilendirmesi. Mezoterapi ve PRP seçenekleri muayenede ele alınır.",
+  },
+  "suluk-tedavisi": {
+    title: "Sülük Tedavisi",
+    metaTitle: "Yalova Sülük Tedavisi: Uygulama ve Uygunluk",
+    description:
+      "Tıbbi sülük tedavisi nedir, kimlere uygulanır? Yalova Merkez'de hekim değerlendirmesi, hijyen ve süreç bilgilendirmesi.",
   },
   fibromiyalji: {
     title: "Fibromiyalji Tedavisi Desteği",
     metaTitle: "Yalova Fibromiyalji Desteği: Uyku, Ağrı ve Takip",
     description:
-      "Yalova Merkez'de fibromiyalji bütüncül destek çerçevesi: yaygın ağrı, uyku ve yaşam alışkanlıkları. GETAT katmanı yalnızca uygunsa konuşulur; sonuç vaadi yoktur.",
+      "Yalova'da fibromiyalji desteği: yaygın ağrı, uyku ve yaşam alışkanlıkları. GETAT yalnızca uygunsa konuşulur; sonuç vaadi yoktur.",
   },
   "cilt-alti-subdermal-lazer": {
     title: "Cilt Altı (Subdermal) Lazer",
