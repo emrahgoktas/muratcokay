@@ -48,6 +48,23 @@ export type BreadcrumbItem = {
 const siteUrl = siteContent.seo.siteUrl;
 const phone = siteContent.contact.phone.href.replace("tel:", "");
 
+const contactPointNodes = [
+  {
+    "@type": "ContactPoint",
+    contactType: "customer service",
+    telephone: phone,
+    areaServed: "TR",
+    availableLanguage: "tr",
+  },
+  {
+    "@type": "ContactPoint",
+    contactType: "randevu",
+    telephone: phone,
+    areaServed: "TR",
+    availableLanguage: "tr",
+  },
+];
+
 export const schemaIds = {
   physician: `${siteUrl}/#physician`,
   person: `${siteUrl}/#person`,
@@ -139,6 +156,7 @@ export function generateMedicalClinicSchema(): JsonLdNode {
     geo,
     image: absoluteMediaUrl(siteUrl, mediaCatalog.hero),
     employee: { "@id": schemaIds.physician },
+    contactPoint: contactPointNodes,
     availableService: serviceCatalog.map((service) => ({
       "@id": pageId(`/hizmetler/${service.slug}`, "procedure"),
     })),
@@ -163,6 +181,7 @@ export function generateOrganizationSchema(): JsonLdNode {
     email: siteContent.contact.email.display,
     address: postalAddress,
     founder: { "@id": schemaIds.physician },
+    contactPoint: contactPointNodes,
     knowsAbout: [
       "Yalova medikal estetik",
       "Yalova GETAT",

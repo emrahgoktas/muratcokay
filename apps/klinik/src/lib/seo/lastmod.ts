@@ -15,6 +15,7 @@ export const pageLastModified = {
   "/hizmetler": "2026-10-06T04:07:58Z",
   "/iletisim": "2026-10-06T04:07:58Z",
   "/hakkimda": "2026-11-29T01:03:22Z",
+  "/gizlilik": "2026-12-31T19:55:00Z",
   "/hazirlik": "2026-12-24T01:30:00Z",
   "/bolgeler": "2026-12-24T01:30:00Z",
   "/hizmetler/botoks": "2026-12-04T19:24:34Z",

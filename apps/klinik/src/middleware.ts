@@ -13,6 +13,7 @@ const CANONICAL_HOST = "www.uzmdrmuratcokay.com.tr";
 const knownExact = new Set([
   "/",
   "/hakkimda",
+  "/gizlilik",
   "/iletisim",
   "/hazirlik",
   "/hizmetler",
