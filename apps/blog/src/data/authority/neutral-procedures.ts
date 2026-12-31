@@ -58,6 +58,16 @@ export const clusters = [
         answer: "Aynı amaç değildir. Karıştırmak risk üretir.",
       },
     ],
+    outgoing: [
+      {
+        href: "https://www.uzmdrmuratcokay.com.tr/hizmetler/lazer",
+        title: "Lazer uygulamaları hakkında bilgilendirme",
+      },
+      {
+        href: "/yazilar/lazer-sonrasi-gunes/",
+        title: "Lazer sonrası güneş koruma",
+      },
+    ],
   }),
   createCluster({
     slug: "ip-aski-uygulamasi-oncesi-bilgiler",

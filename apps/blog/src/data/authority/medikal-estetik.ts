@@ -343,6 +343,20 @@ export const clusters = [
           "İçermez. Fiyat bilgisi yasal olarak bu içerikte yer almaz.",
       },
     ],
+    outgoing: [
+      {
+        href: "https://www.uzmdrmuratcokay.com.tr/hizmetler/dolgu",
+        title: "Yalova dolgu uygulaması hakkında bilgilendirme",
+      },
+      {
+        href: "/yazilar/dolgu-kimlere-uygulanmaz/",
+        title: "Dolgu uygulaması kimlere uygulanmaz?",
+      },
+      {
+        href: "/yazilar/dolgu-sonrasi-nelere-dikkat-edilir/",
+        title: "Dolgu sonrası nelere dikkat edilir?",
+      },
+    ],
   }),
   createCluster({
     slug: "sac-dokulmesinde-mezoterapi-prp",

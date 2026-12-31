@@ -10,6 +10,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { RelatedContent } from "@/components/seo/RelatedContent";
 import { buttonVariants } from "@/components/ui/button";
 import { siteContent } from "@/lib/content";
+
 import { mediaCatalog } from "@/lib/media/catalog";
 import { withSocialMeta } from "@/lib/seo/metadata";
 import { contactPageGraph } from "@/lib/seo/schema";
@@ -106,6 +107,13 @@ export default function ContactPage() {
 
         <p className="mt-8 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm leading-6 text-amber-950">
           {page.legalWarning}
+        </p>
+        <p className="mt-4 text-sm leading-6 text-mutedText">
+          Randevu talebinde iletilen bilgilerin işlenmesi{" "}
+          <Link href="/gizlilik" className="font-semibold text-primary hover:underline">
+            KVKK ve gizlilik politikası
+          </Link>{" "}
+          sayfasında açıklanır.
         </p>
       </section>
       <RelatedContent

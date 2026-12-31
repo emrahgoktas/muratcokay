@@ -200,7 +200,10 @@ export const clusters: ClusterContent[] = [
       },
     ],
     outgoing: [
-      { href: `${clinic}/hizmetler/hacamat`, title: "Hacamat" },
+      {
+        href: `${clinic}/hizmetler/hacamat`,
+        title: "Yalova hacamat: hacamat nedir ve hekim değerlendirmesi",
+      },
       { href: `${clinic}/getat`, title: "Geleneksel ve Tamamlayıcı Tıp" },
       {
         href: `${blog}/yazilar/hacamat-nedir-bilimsel-perspektif/`,
@@ -337,11 +340,18 @@ export const clusters: ClusterContent[] = [
       },
     ],
     outgoing: [
-      { href: `${clinic}/hizmetler/hacamat`, title: "Hacamat" },
+      {
+        href: `${clinic}/hizmetler/hacamat`,
+        title: "Yalova hacamat: kimlere yapılmaz ve uygunluk",
+      },
       { href: `${clinic}/getat`, title: "Geleneksel ve Tamamlayıcı Tıp" },
       {
         href: `${blog}/yazilar/hacamat-oncesi-hazirlik/`,
         title: "Hacamat Öncesi Hazırlık",
+      },
+      {
+        href: `${clinic}/getat/hacamat-sonrasi-dikkat`,
+        title: "Hacamat sonrası nelere dikkat edilir?",
       },
       {
         href: `${blog}/yazilar/hacamat-nedir-bilimsel-perspektif/`,
@@ -474,7 +484,10 @@ export const clusters: ClusterContent[] = [
       },
     ],
     outgoing: [
-      { href: `${clinic}/hizmetler/hacamat`, title: "Hacamat" },
+      {
+        href: `${clinic}/hizmetler/hacamat`,
+        title: "Yalova hacamat hizmet sayfası: tıbbi kupa ve hekim kontrolü",
+      },
       { href: `${clinic}/getat`, title: "Geleneksel ve Tamamlayıcı Tıp" },
       {
         href: `${blog}/yazilar/hacamat-kimlere-uygulanmaz/`,
@@ -885,7 +898,10 @@ export const clusters: ClusterContent[] = [
       },
     ],
     outgoing: [
-      { href: `${clinic}/hizmetler/fibromiyalji`, title: "Fibromiyalji" },
+      {
+        href: `${clinic}/hizmetler/fibromiyalji`,
+        title: "Yalova fibromiyalji desteği: uyku, ağrı ve takip",
+      },
       {
         href: `${clinic}/hizmetler/kronik-yorgunluk-sendromu`,
         title: "Kronik Yorgunluk Sendromu",

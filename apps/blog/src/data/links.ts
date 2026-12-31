@@ -45,7 +45,7 @@ export const clinicLinks: Record<
   },
   "fibromiyalji-ile-yasam": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/fibromiyalji",
-    anchor: "Yalova fibromiyalji bütüncül destek yaklaşımı",
+    anchor: "Yalova fibromiyalji desteği: uyku, ağrı ve takip",
   },
   "kronik-yorgunluk-sendromunda-akupunktur": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/akupunktur",
@@ -73,19 +73,19 @@ export const clinicLinks: Record<
   },
   "hacamat-nedir-bilimsel-perspektif": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat",
-    anchor: "Yalova'da hacamat için hekim değerlendirmesi",
+    anchor: "Yalova hacamat: hacamat nedir ve hekim değerlendirmesi",
   },
   "hacamat-oncesi-hazirlik": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat",
-    anchor: "Yalova hacamat uygulaması hakkında bilgi",
+    anchor: "Yalova hacamat nasıl yapılır ve hazırlık çerçevesi",
   },
   "hacamat-kimlere-uygulanmaz": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat",
-    anchor: "Yalova hacamat uygulaması hakkında bilgi",
+    anchor: "Yalova hacamat: kimlere yapılmaz ve uygunluk",
   },
   "tibbi-kupa-getat-yonetmeligi": {
-    url: "https://www.uzmdrmuratcokay.com.tr/getat",
-    anchor: "Yalova GETAT bilgilendirme",
+    url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat",
+    anchor: "Yalova hacamat hizmet sayfası: tıbbi kupa ve hekim kontrolü",
   },
   "akupunktur-seans-sureci": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/akupunktur",
@@ -97,7 +97,7 @@ export const clinicLinks: Record<
   },
   "kronik-yorgunluk-fibromiyalji-butuncul-destek": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/fibromiyalji",
-    anchor: "Yalova fibromiyalji bütüncül destek yaklaşımı",
+    anchor: "Yalova fibromiyalji desteği hakkında bilgilendirme",
   },
   "botulinum-toksini-oncesi-ve-sonrasi": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks",
@@ -117,11 +117,11 @@ export const clinicLinks: Record<
   },
   "hacamat-oncesi-sonrasi-hekim-notlari": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat",
-    anchor: "Yalova hacamat uygulaması hakkında bilgi",
+    anchor: "Yalova hacamat sonrası bakım ve hekim bilgilendirmesi",
   },
   "fibromiyalji-butuncul-degerlendirme-hekim-notlari": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/fibromiyalji",
-    anchor: "Yalova fibromiyalji bütüncül destek yaklaşımı",
+    anchor: "Yalova fibromiyalji: destek süreci ve hekim değerlendirmesi",
   },
   "dogal-gorunum-botoks-hekim-degerlendirmesi": {
     url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/botoks",

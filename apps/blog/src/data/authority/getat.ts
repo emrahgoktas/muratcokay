@@ -149,11 +149,11 @@ export const clusters = [
   createCluster({
     slug: "hacamat-nedir-bilimsel-perspektif",
     title: "Hacamat Nedir? Bilimsel Perspektif",
-    metaTitle: "Yalova'da Hacamat: Hacamat Nedir, Nasıl Değerlendirilir?",
+    metaTitle: "Hacamat Nedir? Bilimsel Perspektif | Yalova",
     pillarSlug: "getat",
     category: "getat",
     description:
-      "Yalova'da hacamat arayanlar için: hacamat nedir, geleneksel kullanım ve bilimsel tartışma, hijyen, kimlere uygulanmaz ve hekim değerlendirmesi sırası.",
+      "Hacamat nedir, geleneksel kullanım ve bilimsel tartışma, hijyen ve kimlere uygulanmaz? Yerel uygulama sorusu klinik hizmet sayfasında toplanır.",
     lastUpdated: contentReviewDate,
     keywords: ["hacamat", "kupa"],
     introduction: [
@@ -241,6 +241,28 @@ export const clusters = [
         question: "Bu yazı kişiye özel midir?",
         answer:
           "Değildir. Plan yüz yüze değerlendirmeden sonra konuşulur.",
+      },
+    ],
+    outgoing: [
+      {
+        href: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat",
+        title: "Yalova hacamat: hekim değerlendirmesi ve uygulama süreci",
+      },
+      {
+        href: "https://www.uzmdrmuratcokay.com.tr/getat/kuru-yas-hacamat-farki",
+        title: "Kuru ve yaş hacamat farkı",
+      },
+      {
+        href: "https://www.uzmdrmuratcokay.com.tr/getat/hacamat-sonrasi-dikkat",
+        title: "Hacamat sonrası nelere dikkat edilir?",
+      },
+      {
+        href: "/yazilar/hacamat-kimlere-uygulanmaz/",
+        title: "Hacamat kimlere yapılmaz?",
+      },
+      {
+        href: "/yazilar/hacamat-oncesi-hazirlik/",
+        title: "Hacamat öncesi hazırlık",
       },
     ],
   }),
