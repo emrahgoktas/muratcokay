@@ -217,7 +217,7 @@ const serviceCatalogBase = [
  * JSON-LD dateModified track real copy changes.
  */
 const serviceUpdatedAt: Record<(typeof serviceCatalogBase)[number]["slug"], string> = {
-  botoks: "2026-12-04",
+  botoks: "2026-12-31",
   dolgu: "2026-12-31",
   "sivi-yuz-germe": "2026-12-04",
   "yuzde-matlik-kirisiklik-leke-tedavisi": "2026-12-04",
@@ -226,7 +226,7 @@ const serviceUpdatedAt: Record<(typeof serviceCatalogBase)[number]["slug"], stri
   "cilt-alti-subdermal-lazer": "2026-12-04",
   lazer: "2026-12-04",
   "ip-aski": "2026-12-04",
-  fibromiyalji: "2026-12-04",
+  fibromiyalji: "2026-12-31",
   "kilo-verme-destegi": "2026-12-04",
   "kronik-yorgunluk-sendromu": "2026-12-04",
   "bel-fitiklari-omurga-sagligi": "2026-12-04",
@@ -234,10 +234,10 @@ const serviceUpdatedAt: Record<(typeof serviceCatalogBase)[number]["slug"], stri
   "hipertansiyon-destegi": "2026-12-04",
   "varis-tedavisi-destegi": "2026-12-04",
   "hemoroid-tedavisi-destegi": "2026-12-04",
-  hacamat: "2026-12-04",
+  hacamat: "2026-12-31",
   "suluk-tedavisi": "2026-12-31",
-  akupunktur: "2026-12-04",
-  "ozon-tedavisi": "2026-12-04",
+  akupunktur: "2026-12-31",
+  "ozon-tedavisi": "2026-12-31",
 };
 
 export const serviceCatalog = serviceCatalogBase.map((service) => ({

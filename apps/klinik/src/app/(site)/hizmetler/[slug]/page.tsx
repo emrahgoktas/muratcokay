@@ -43,6 +43,7 @@ import { getatLinksForService, relatedServicesFor } from "@/lib/seo/related-serv
 import { withSocialMeta } from "@/lib/seo/metadata";
 import { servicePageGraph } from "@/lib/seo/schema";
 import { serviceAnswerLead } from "@/lib/service-answers";
+import { serviceFaqs } from "@/lib/service-faqs";
 import { serviceLongform } from "@/lib/service-longform";
 
 type ServiceDetailPageProps = {
@@ -113,10 +114,11 @@ export default async function ServiceDetailPage({
       : undefined;
   const faqs = longform
     ? longform.faqs
-    : serviceDetailTemplate.faqs.map((faq) => ({
+    : (serviceFaqs[service.slug] ??
+      serviceDetailTemplate.faqs.map((faq) => ({
         question: faq.question,
         answer: faq.answer.replace("{service}", service.baslik),
-      }));
+      })));
   const process = siteContent.pages.services.detail;
   const categoryLabel = siteContent.services.ui.badges[service.kategori];
   const situations = serviceSituations[service.slug];
@@ -507,6 +509,85 @@ export default async function ServiceDetailPage({
                 </li>
               ))}
             </ol>
+          </div>
+        </section>
+      ) : null}
+
+      {service.slug === "hacamat" || service.slug === "fibromiyalji" ? (
+        <section
+          aria-labelledby="cluster-links-title"
+          className="bg-surface py-16 sm:py-20"
+        >
+          <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+            <h2
+              id="cluster-links-title"
+              className="text-3xl font-bold tracking-tight text-primary"
+            >
+              {service.slug === "hacamat"
+                ? "Hacamat hakkında ilgili yazılar"
+                : "Fibromiyalji hakkında ilgili yazılar"}
+            </h2>
+            <ul className="mt-6 space-y-3">
+              {(service.slug === "hacamat"
+                ? [
+                    {
+                      href: "https://www.yalovamedikalestetik.com.tr/yazilar/hacamat-nedir-bilimsel-perspektif/",
+                      label: "Hacamat nedir? Bilimsel perspektif",
+                    },
+                    {
+                      href: "https://www.yalovamedikalestetik.com.tr/yazilar/hacamat-oncesi-hazirlik/",
+                      label: "Hacamat öncesi hazırlık",
+                    },
+                    {
+                      href: "https://www.yalovamedikalestetik.com.tr/yazilar/hacamat-kimlere-uygulanmaz/",
+                      label: "Hacamat kimlere yapılmaz?",
+                    },
+                    {
+                      href: "/getat/hacamat-sonrasi-dikkat",
+                      label: "Hacamat sonrası nelere dikkat edilir?",
+                    },
+                    {
+                      href: "/getat/kuru-yas-hacamat-farki",
+                      label: "Kuru ve yaş hacamat farkı",
+                    },
+                  ]
+                : [
+                    {
+                      href: "https://www.yalovamedikalestetik.com.tr/yazilar/fibromiyalji-ile-yasam/",
+                      label: "Fibromiyalji ile yaşam: bütüncül yaklaşım",
+                    },
+                    {
+                      href: "https://www.yalovamedikalestetik.com.tr/yazilar/kronik-yorgunluk-fibromiyalji-butuncul-destek/",
+                      label: "Kronik yorgunluk ve fibromiyaljide bütüncül destek",
+                    },
+                    {
+                      href: "https://www.yalovamedikalestetik.com.tr/yazilar/fibromiyalji-butuncul-degerlendirme-hekim-notlari/",
+                      label: "Fibromiyalji bütüncül değerlendirme hekim notları",
+                    },
+                  ]
+              ).map((item) => (
+                <li key={item.href}>
+                  {item.href.startsWith("http") ? (
+                    <CrossSiteLink
+                      href={item.href}
+                      currentSite={sites.klinik}
+                      follow
+                      literal
+                      className="font-semibold text-primary hover:underline"
+                    >
+                      {item.label}
+                    </CrossSiteLink>
+                  ) : (
+                    <Link
+                      href={item.href}
+                      className="font-semibold text-primary hover:underline"
+                    >
+                      {item.label}
+                    </Link>
+                  )}
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       ) : null}

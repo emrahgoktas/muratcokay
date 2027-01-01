@@ -190,10 +190,13 @@ export const keywordMap: KeywordRule[] = [
   { term: "kilo yönetimi", url: "/yazilar/kilo-yonetiminde-ozon-hacamat-destegi/" },
   { term: "yüz lekeleri", url: "/yazilar/yuz-lekeleri-matlik-bilimsel-yaklasimlar/" },
   { term: "sağlık turizmi", url: "/yazilar/yalovada-saglik-turizmi/" },
+  { term: "yalova fibromiyalji", url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/fibromiyalji" },
   { term: "fibromiyalji", url: "/yazilar/fibromiyalji-ile-yasam/" },
   { term: "hipertansiyon", url: "/yazilar/diyabet-hipertansiyon-butuncul-destek/" },
   { term: "mezoterapi", url: "/yazilar/sac-dokulmesinde-mezoterapi-prp/" },
   { term: "akupunktur", url: "/yazilar/akupunktur-hangi-durumlarda-tercih-edilir/" },
+  { term: "yalova hacamat", url: "https://www.uzmdrmuratcokay.com.tr/hizmetler/hacamat" },
+  { term: "hacamat nedir", url: "/yazilar/hacamat-nedir-bilimsel-perspektif/" },
   { term: "hacamat", url: "/yazilar/hacamat-nedir-bilimsel-perspektif/" },
   { term: "botoks", url: "/yazilar/botoks-kimler-icin-uygundur/" },
   { term: "diyabet", url: "/yazilar/diyabet-hipertansiyon-butuncul-destek/" },
@@ -381,7 +384,8 @@ export function validateInternalLinks() {
   }
 
   for (const rule of keywordMap) {
-    if (!known.has(normalizeUrl(rule.url))) {
+    const clinicTarget = rule.url.startsWith(`${CLINIC_URL}/`);
+    if (!clinicTarget && !known.has(normalizeUrl(rule.url))) {
       errors.push(`Anahtar kelime 404 riski: ${rule.term} → ${rule.url}`);
     }
   }

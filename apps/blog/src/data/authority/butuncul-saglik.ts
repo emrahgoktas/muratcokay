@@ -241,6 +241,20 @@ export const clusters = [
           "Koymaz. Yazı genel bilgidir. Tanı ve plan hekim değerlendirmesiyle belirlenir.",
       },
     ],
+    outgoing: [
+      {
+        href: "https://www.uzmdrmuratcokay.com.tr/hizmetler/fibromiyalji",
+        title: "Yalova fibromiyalji desteği: uyku, ağrı ve takip",
+      },
+      {
+        href: "/yazilar/kronik-yorgunluk-fibromiyalji-butuncul-destek/",
+        title: "Kronik yorgunluk ve fibromiyaljide bütüncül destek",
+      },
+      {
+        href: "/yazilar/fibromiyalji-butuncul-degerlendirme-hekim-notlari/",
+        title: "Fibromiyalji bütüncül değerlendirme hekim notları",
+      },
+    ],
   }),
   createCluster({
     slug: "kronik-yorgunluk-nedenleri-yonetimi",

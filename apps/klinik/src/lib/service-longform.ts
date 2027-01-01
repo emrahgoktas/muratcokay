@@ -269,7 +269,7 @@ export const serviceLongform = {
       },
       {
         id: "nasil",
-        title: "Nasıl uygulanır?",
+        title: "Hacamat nasıl yapılır?",
         subsections: [
           {
             title: "Hazırlık",
@@ -298,7 +298,7 @@ export const serviceLongform = {
       },
       {
         id: "uygulanmaz",
-        title: "Kimlere uygulanmaz?",
+        title: "Hacamat kimlere yapılmaz?",
         paragraphs: [
           "2025 kılavuzu gebelikte uygulamayı hem özel gruplarda hem mutlak engeller arasında sayar. Mutlak engeller arasında hemoglobin düzeyi 9 mg/dl altında olmak, cilt enfeksiyonu, apse, ülser, açık yara ve güneş yanığı, kooperasyon kurulamayan kişi, acil müdahale gerektiren tansiyon düşüklüğü veya yüksekliği, tromboflebit, ileri organ yetersizliği, kanama veya pıhtılaşma bozukluğu, kemoterapi, organ nakli ve tıbbi aciller vardır.",
           "Göreli başlıklar arasında kontrolsüz diyabet, kontrolsüz kalp-damar hastalığı ve pil, onkolojik hastalık, kan yoluyla bulaşan enfeksiyonlar, antiagregan ve antikoagülan kullanımı, yeni ameliyat, lohusalık ve âdet, yakın kan bağışı ve 74 yaş üzeri sayılır. Kılavuz bu gruplarda uzman görüşü veya erteleme çerçevesi kurar. Liste, muayene formunun yerine geçmez.",
@@ -327,6 +327,14 @@ export const serviceLongform = {
           "Uygulama sonrası bakım, kılavuzda izlem notu ve istenmeyen durum kaydıdır. NCCIH geçici iz, renk değişikliği, yanık ve enfeksiyonu sayar. Ateş, yayılan kızarıklık veya beklenenden uzun süren kanama bu metinde normal kabul edilmez; kişiye nasıl başvuracağı muayenede söylenir. Evde kupa, sterilizasyon uyarısı nedeniyle önerilmez.",
           "Kılavuz, kontrolsüz kalp-damar hastalığı ve pil kullanımını göreli başlıkta tutar. Onkolojik hastalık, kan yoluyla bulaşan enfeksiyon, yeni ameliyat ve yakın kan bağışı da aynı gruptadır. Bu başlıklar 'asla' diye tek cümlede kapanmaz; kılavuz uzman görüşü veya erteleme ister. Kemoterapi, organ nakli, kanama bozukluğu ve ileri organ yetersizliği ise mutlak listededir. İki listenin karıştırılması, bir ilacı kendiliğinden yasak veya serbest saymak olur.",
           "NCCIH, saçlı deride kupa sonrası kafatası içi kanama bildirimini nadir ağır etki olarak anar. Kılavuz boyun bölgesini zaten uygulama dışı bırakır. Bu iki kayıt, bölge seçiminin neden serbest bırakılmadığını gösterir. Yüz, saçlı deri veya boyun için bu sayfadan bir öneri çıkmaz.",
+        ],
+      },
+      {
+        id: "yalova",
+        title: "Yalova hacamat",
+        paragraphs: [
+          "Yalova hacamat araması bu hizmet sayfasında toplanır. Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresinde ilk adım hekim değerlendirmesidir. Kuru ve yaş ayrımı, ilaç listesi ve kan sayımı aynı görüşmede konuşulur. Telefonla uygunluk kilitlenmez.",
+          "Hazırlık, kimlere yapılmayacağı ve işlem sonrası bakım ayrı yazılarda durur. Bu sayfa o yazıların yerine geçmez; yerel sorunun yanıtını tek yerde tutar. Fiyat, yorum ve sıralama yoktur.",
         ],
       },
     ],
@@ -383,6 +391,80 @@ export const serviceLongform = {
         "Uygulama sırası ve sonrası izlem notu kılavuzda istenir. Geçici izler NCCIH'ye göre sağlık çalışanına açıklanmalıdır.",
       contraindication:
         "Gebelik, hemoglobin 9 mg/dl altı, cilt enfeksiyonu veya açık yara, kanama bozukluğu, antikoagülan kullanımı ve kılavuzdaki diğer mutlak ya da göreli başlıklar.",
+    },
+  },
+  fibromiyalji: {
+    lead: [
+      "Fibromiyalji, yaygın ağrı, dinlendirmeyen uyku ve yorgunlukla tarif edilen bir tablodur. Benzer yakınmalar başka hastalıklarda da görülebilir; bu yüzden ayırıcı değerlendirme tamamlayıcı seçenekten önce gelir.",
+      "Bu sayfa yönetim çerçevesini anlatır. Tanı koymaz, ilaç değiştirmez ve sonuç vaat etmez.",
+    ],
+    sections: [
+      {
+        id: "nedir",
+        title: "Fibromiyalji nedir?",
+        paragraphs: [
+          "Yaygın kas-iskelet ağrısı, sabah tutukluğu, uyku bölünmesi ve dikkat güçlüğü sık tarif edilir. Tablo tek bir laboratuvar sonucuyla kapanmaz. Benzer belirtiler tiroit hastalığı, vitamin eksikliği veya inflamatuvar romatizma ile de örtüşebilir.",
+          "NICE kronik ağrı kılavuzu, değerlendirmede kişinin işlevselliğini, uykusunu ve eşlik eden durumları birlikte ele almayı önerir. Bu sayfa o çerçeveyi genel dilde aktarır.",
+        ],
+      },
+      {
+        id: "nasil",
+        title: "Fibromiyalji desteği nasıl ilerler?",
+        paragraphs: [
+          "İlk adım öykü, mevcut tetkikler ve devam eden branş takibidir. Uyku, hareket ve günlük yük birlikte konuşulur. Tamamlayıcı bir seçenek ancak uygunluk ve kanıt sınırı anlatıldıktan sonra gündeme gelebilir.",
+          "Mevcut romatoloji, fizik tedavi veya psikiyatri izlemi varsa bu izlem bozulmaz. Sabit bir seans listesi veya herkese aynı program bu sayfada yoktur.",
+        ],
+      },
+      {
+        id: "uygulanmaz",
+        title: "Fibromiyalji desteğinde kimlere acele edilmez?",
+        paragraphs: [
+          "Ateş, açıklanamayan kilo kaybı, ilerleyici güç kaybı veya yeni nörolojik bulgu varsa önce ilgili branş gerekir. Tamamlayıcı başlık bu kırmızı bayrakların önüne geçmez.",
+          "Tanı netleşmeden 'hemen uygulama' dili kullanılmaz. Gebelik, kanama riski veya seçilen yönteme özgü engeller ayrıca sorulur.",
+        ],
+      },
+      {
+        id: "yalova",
+        title: "Yalova fibromiyalji",
+        paragraphs: [
+          "Yalova fibromiyalji araması bu hizmet sayfasında toplanır. Fevzi Çakmak Mah. Bora Sk. No:17/A Merkez YALOVA adresinde görüşme, yakınmanın süresini ve mevcut takibi sorarak başlar. Amaç eksik halkayı anlamaktır; herkese aynı uygulama önerilmez.",
+          "İlgili bilgilendirme yazıları uyku, yorgunluk ve günlük yaşam başlıklarını ayrı tutar. Bu sayfa onları iptal etmez; yerel destek sorusunun birincil yanıtıdır.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Fibromiyalji nedir?",
+        answer:
+          "Yaygın ağrı, uyku bozukluğu ve yorgunlukla tarif edilen bir tablodur. Benzer belirtiler başka hastalıklarda da görülebilir; ayırıcı değerlendirme gerekir.",
+      },
+      {
+        question: "Fibromiyalji desteği tanının yerine geçer mi?",
+        answer:
+          "Hayır. Destek, mevcut tıbbi takiple birlikte konuşulur. Tanı ve ilaç kararı bu sayfanın konusu değildir.",
+      },
+      {
+        question: "Tamamlayıcı yöntem herkese uygun mudur?",
+        answer:
+          "Hayır. Uygunluk, kırmızı bayraklar ve seçilen yöntemin kendi engelleri muayenede değerlendirilir.",
+      },
+      {
+        question: "Yalova'da fibromiyalji için ilk adım nedir?",
+        answer:
+          "İlk adım hekim görüşmesidir. Yakınma süresi, uyku, ilaçlar ve devam eden branş takibi birlikte okunur.",
+      },
+    ],
+    procedure: {
+      bodyLocation:
+        "Yaygın ağrı yakınması. Bölgesel bir işlem alanı bu sayfada sabitlenmez.",
+      howPerformed:
+        "Önce öykü ve mevcut takip okunur. Tamamlayıcı seçenek ancak uygunluk sonrası konuşulur.",
+      preparation:
+        "Eski tetkikler, ilaç listesi ve varsa branş notu görüşmeye getirilir.",
+      followup:
+        "İşlevsellik, uyku ve yük izlenir. Sonuç vaadi yoktur.",
+      contraindication:
+        "Kırmızı bayraklarda ilgili branş ertelenmez. Seçilen yöntemin kendi engelleri ayrıca değerlendirilir.",
     },
   },
 } as const satisfies Record<string, ServiceLongform>;

@@ -8,6 +8,7 @@ import {
   serviceDocumentTitles,
   siteContent,
 } from "@/lib/content";
+import { serviceFaqs } from "@/lib/service-faqs";
 import { serviceLongform } from "@/lib/service-longform";
 import {
   absoluteMediaUrl,
@@ -512,15 +513,21 @@ export function servicePageGraph(hizmet: {
       : undefined;
   const documentCopy =
     serviceDocumentTitles[hizmet.slug as keyof typeof serviceDocumentTitles];
+  const specificFaqs = serviceFaqs[hizmet.slug as keyof typeof serviceFaqs];
   const faqs = longform
     ? longform.faqs.map((faq) => ({
         question: faq.question,
         answer: faq.answer,
       }))
-    : serviceDetailTemplate.faqs.map((faq) => ({
-        question: faq.question,
-        answer: faq.answer.replace("{service}", hizmet.baslik),
-      }));
+    : specificFaqs
+      ? specificFaqs.map((faq) => ({
+          question: faq.question,
+          answer: faq.answer,
+        }))
+      : serviceDetailTemplate.faqs.map((faq) => ({
+          question: faq.question,
+          answer: faq.answer.replace("{service}", hizmet.baslik),
+        }));
   const media = mediaForService(hizmet.slug);
   return buildGraph(
     ...coreNodes(),

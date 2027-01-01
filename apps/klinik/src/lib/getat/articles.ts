@@ -132,7 +132,7 @@ const getatBase: readonly GetatArticle[] = [
       { question: "Evde uygulanır mı?", answer: "Hayır. Yetki, hijyen ve kayıt hekimlik ortamına aittir." },
     ],
     outgoing: [
-      { href: `${clinic}/hizmetler/hacamat`, title: "Hacamat Nedir?" },
+      { href: `${clinic}/hizmetler/hacamat`, title: "Yalova hacamat: hacamat nedir ve uygulama süreci" },
       { href: `${clinic}/getat/hacamat-sonrasi-dikkat`, title: "Hacamat Sonrası Nelere Dikkat Edilir?" },
       { href: `${blog}/yazilar/hacamat-nedir-bilimsel-perspektif/`, title: "Hacamat Nedir? Bilimsel Perspektif" },
     ],
@@ -218,7 +218,7 @@ const getatBase: readonly GetatArticle[] = [
       { question: "Evde ikinci seans yapılır mı?", answer: "Hayır. Evde kupa önerilmez. İz, yeni bir seansın gerekçesi değildir." },
     ],
     outgoing: [
-      { href: `${clinic}/hizmetler/hacamat`, title: "Hacamat Nedir?" },
+      { href: `${clinic}/hizmetler/hacamat`, title: "Yalova hacamat: kimlere yapılmaz ve hekim değerlendirmesi" },
       { href: `${clinic}/getat/kuru-yas-hacamat-farki`, title: "Kuru Hacamat ile Yaş Hacamat Arasındaki Fark Nedir?" },
       { href: `${clinic}/bolgeler/cinarcik`, title: "Çınarcık'ta Medikal Estetik ve Bütüncül Sağlık Hizmeti" },
     ],

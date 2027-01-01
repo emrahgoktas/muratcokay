@@ -250,7 +250,10 @@ export const clusters: ClusterContent[] = [
       },
     ],
     outgoing: [
-      { href: `${clinic}/hizmetler/hacamat`, title: "Hacamat" },
+      {
+        href: `${clinic}/hizmetler/hacamat`,
+        title: "Yalova hacamat nasıl yapılır ve hekim değerlendirmesi",
+      },
       { href: `${clinic}/hazirlik`, title: "Muayene öncesi hazırlık" },
       { href: `${clinic}/getat`, title: "Geleneksel ve Tamamlayıcı Tıp" },
       {
@@ -392,7 +395,10 @@ export const clusters: ClusterContent[] = [
       },
     ],
     outgoing: [
-      { href: `${clinic}/hizmetler/fibromiyalji`, title: "Fibromiyalji" },
+      {
+        href: `${clinic}/hizmetler/fibromiyalji`,
+        title: "Yalova fibromiyalji: destek süreci ve hekim değerlendirmesi",
+      },
       {
         href: `${clinic}/hizmetler/kronik-yorgunluk-sendromu`,
         title: "Kronik Yorgunluk Sendromu",
