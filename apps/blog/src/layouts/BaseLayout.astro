@@ -2,6 +2,8 @@
 import cormorantLatinExt from "@fontsource/cormorant-garamond/files/cormorant-garamond-latin-ext-500-normal.woff2?url";
 import interLatinExt from "@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2?url";
 
+import { conversionListenerInlineScript } from "@muratcokay/seo";
+
 import SiteFooter from "../components/SiteFooter.astro";
 import { site } from "../data/site";
 import { mediaCatalog, mediaForPath } from "../lib/media";
@@ -37,6 +39,7 @@ const pageMedia = mediaForPath(Astro.url.pathname)[0] ?? mediaCatalog.hero;
 const ogImage = new URL(pageMedia.publicPath, site.url);
 const gaId = import.meta.env.PUBLIC_GA_ID?.trim();
 const gtmId = import.meta.env.PUBLIC_GTM_ID?.trim();
+const conversionListener = conversionListenerInlineScript();
 const currentPath = Astro.url.pathname;
 ---
 
@@ -104,7 +107,7 @@ const currentPath = Astro.url.pathname;
     <meta name="twitter:image:alt" content={pageMedia.alt} />
     {
       (gtmId || gaId) && (
-        <script is:inline define:vars={{ gtmId, gaId }}>
+        <script is:inline define:vars={{ gtmId, gaId, conversionListener }}>
           window.addEventListener("load", function () {
             window.dataLayer = window.dataLayer || [];
             if (gtmId) {
@@ -126,41 +129,10 @@ const currentPath = Astro.url.pathname;
               gtag("js", new Date());
               gtag("config", gaId);
             }
-            document.addEventListener("click", function (e) {
-              var a = e.target && e.target.closest ? e.target.closest("a") : null;
-              if (!a) return;
-              var href = (a.getAttribute("href") || "").trim();
-              if (!href) return;
-              function send(name, params) {
-                if (typeof window.gtag === "function") {
-                  window.gtag("event", name, params);
-                  return;
-                }
-                window.dataLayer = window.dataLayer || [];
-                window.dataLayer.push(Object.assign({ event: name }, params));
-              }
-              if (href.indexOf("tel:") === 0) {
-                send("phone_click", { event_category: "conversion", link_url: href });
-                return;
-              }
-              if (
-                href.indexOf("wa.me") !== -1 ||
-                href.indexOf("whatsapp") !== -1 ||
-                href.indexOf("api.whatsapp.com") !== -1
-              ) {
-                send("whatsapp_click", { event_category: "conversion", link_url: href });
-                return;
-              }
-              try {
-                var u = new URL(href, window.location.origin);
-                if (u.pathname.replace(/\/$/, "") === "/iletisim" || u.hash === "#iletisim") {
-                  send("contact_click", {
-                    event_category: "conversion",
-                    link_url: u.pathname + u.hash,
-                  });
-                }
-              } catch (_) {}
-            }, true);
+            // Klinik ile aynı: phone/whatsapp/contact/form + ai_referral
+            var tracker = document.createElement("script");
+            tracker.textContent = conversionListener;
+            document.head.appendChild(tracker);
           });
         </script>
       )
